@@ -1,6 +1,6 @@
 ---
 title: "LPN and LVN Jobs in New Jersey (2027)"
-description: "366 open LPN and LVN jobs in New Jersey, at Supplemental Health Care, Monarch Communities, BAYADA Home Health Care and others, with the pay each posting states. Updated every day."
+description: "366 open LPN and LVN jobs in New Jersey, at Monarch Communities, Nursa, BAYADA Home Health Care and others, with the pay each posting states. Updated every day."
 ---
 
 # LPN and LVN Jobs in New Jersey (2027)

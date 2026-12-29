@@ -1,6 +1,6 @@
 ---
 title: "LPN and LVN Jobs in North Carolina (2027)"
-description: "541 open LPN and LVN jobs in North Carolina, at Maxim Healthcare Services, UnitedHealth Group, Liberty Healthcare Management and others, with the pay each posting states. Updated every day."
+description: "541 open LPN and LVN jobs in North Carolina, at Maxim Healthcare Services, UnitedHealth Group, Angels of Care Pediatric Home Health and others, with the pay each posting states. Updated every day."
 ---
 
 # LPN and LVN Jobs in North Carolina (2027)

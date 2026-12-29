@@ -1,6 +1,6 @@
 ---
 title: "LPN and LVN Jobs in Massachusetts (2027)"
-description: "309 open LPN and LVN jobs in Massachusetts, at Maxim Healthcare Services, TotalMed, Benchmark Senior Living and others, with the pay each posting states. Updated every day."
+description: "309 open LPN and LVN jobs in Massachusetts, at Maxim Healthcare Services, Venture Community Services, Benchmark Senior Living and others, with the pay each posting states. Updated every day."
 ---
 
 # LPN and LVN Jobs in Massachusetts (2027)

@@ -1,6 +1,6 @@
 ---
 title: "LPN and LVN Jobs in Mississippi (2027)"
-description: "150 open LPN and LVN jobs in Mississippi, at Baptist Memorial Health Care, Humana, UnitedHealth Group and others, with the pay each posting states. Updated every day."
+description: "150 open LPN and LVN jobs in Mississippi, at Baptist Memorial Health Care, Humana, ARMStaffing and others, with the pay each posting states. Updated every day."
 ---
 
 # LPN and LVN Jobs in Mississippi (2027)

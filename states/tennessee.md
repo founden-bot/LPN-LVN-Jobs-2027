@@ -1,6 +1,6 @@
 ---
 title: "LPN and LVN Jobs in Tennessee (2027)"
-description: "406 open LPN and LVN jobs in Tennessee, at Maxim Healthcare Services, UnitedHealth Group, Life Care Centers of America and others, with the pay each posting states. Updated every day."
+description: "406 open LPN and LVN jobs in Tennessee, at Maxim Healthcare Services, UnitedHealth Group, LifePoint Health and others, with the pay each posting states. Updated every day."
 ---
 
 # LPN and LVN Jobs in Tennessee (2027)
