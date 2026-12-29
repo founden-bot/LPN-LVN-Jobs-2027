@@ -1,6 +1,6 @@
 ---
 title: "LPN and LVN Jobs in New Jersey (2027)"
-description: "366 open LPN and LVN jobs in New Jersey, at Supplemental Health Care, Monarch Communities, Nursa and others, with the pay each posting states. Updated every day."
+description: "366 open LPN and LVN jobs in New Jersey, at Monarch Communities, Supplemental Health Care, Nursa and others, with the pay each posting states. Updated every day."
 ---
 
 # LPN and LVN Jobs in New Jersey (2027)
@@ -10,6 +10,8 @@ Jobs whose page takes you straight to the application come first, then the newes
 "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
 
 [New LPN and LVN jobs in New Jersey by email, once a week](https://nursingjobs.now/job-alerts?alert=licensed-practical-nurse%2Frole&state=NJ&utm_source=github&utm_medium=lpn-jobs-list) · [All LPN and LVN jobs](../README.md) · [Other states](../README.md#by-state)
+
+By city: [Freehold](../cities/freehold-nj.md) (7)
 
 **366 open in New Jersey. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $33.00 and $37.00, with $35.00 in the middle. The 43 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/licensed-practical-nurse/new-jersey?utm_source=github&utm_medium=lpn-jobs-list).
 

@@ -11,6 +11,8 @@ Jobs whose page takes you straight to the application come first, then the newes
 
 [New LPN and LVN jobs in Georgia by email, once a week](https://nursingjobs.now/job-alerts?alert=licensed-practical-nurse%2Frole&state=GA&utm_source=github&utm_medium=lpn-jobs-list) · [All LPN and LVN jobs](../README.md) · [Other states](../README.md#by-state)
 
+By city: [Duluth](../cities/duluth-ga.md) (10), [Atlanta](../cities/atlanta-ga.md) (7), [Augusta](../cities/augusta-ga.md) (5)
+
 **343 open in Georgia. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $27.99 and $32.44, with $30.00 in the middle. The 52 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/licensed-practical-nurse/georgia?utm_source=github&utm_medium=lpn-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |

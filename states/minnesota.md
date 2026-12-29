@@ -11,6 +11,8 @@ Jobs whose page takes you straight to the application come first, then the newes
 
 [New LPN and LVN jobs in Minnesota by email, once a week](https://nursingjobs.now/job-alerts?alert=licensed-practical-nurse%2Frole&state=MN&utm_source=github&utm_medium=lpn-jobs-list) · [All LPN and LVN jobs](../README.md) · [Other states](../README.md#by-state)
 
+By city: [Brainerd](../cities/brainerd-mn.md) (6), [Pine River](../cities/pine-river-mn.md) (5)
+
 **408 open in Minnesota. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $29.18 and $32.06, with $30.10 in the middle. The 47 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/licensed-practical-nurse/minnesota?utm_source=github&utm_medium=lpn-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |

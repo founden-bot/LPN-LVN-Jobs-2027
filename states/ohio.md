@@ -11,6 +11,8 @@ Jobs whose page takes you straight to the application come first, then the newes
 
 [New LPN and LVN jobs in Ohio by email, once a week](https://nursingjobs.now/job-alerts?alert=licensed-practical-nurse%2Frole&state=OH&utm_source=github&utm_medium=lpn-jobs-list) · [All LPN and LVN jobs](../README.md) · [Other states](../README.md#by-state)
 
+By city: [Columbus](../cities/columbus-oh.md) (7)
+
 **749 open in Ohio. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $26.79 and $31.00, with $28.50 in the middle. The 74 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/licensed-practical-nurse/ohio?utm_source=github&utm_medium=lpn-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |

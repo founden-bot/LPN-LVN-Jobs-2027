@@ -1,6 +1,6 @@
 ---
 title: "LPN and LVN Jobs in Rhode Island (2027)"
-description: "36 open LPN and LVN jobs in Rhode Island, at Vibra Healthcare, Brookdale Senior Living, Care New England and others, with the pay each posting states. Updated every day."
+description: "36 open LPN and LVN jobs in Rhode Island, at Brookdale Senior Living, Care New England, Vibra Healthcare and others, with the pay each posting states. Updated every day."
 ---
 
 # LPN and LVN Jobs in Rhode Island (2027)
@@ -10,6 +10,8 @@ Jobs whose page takes you straight to the application come first, then the newes
 "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
 
 [New LPN and LVN jobs in Rhode Island by email, once a week](https://nursingjobs.now/job-alerts?alert=licensed-practical-nurse%2Frole&state=RI&utm_source=github&utm_medium=lpn-jobs-list) · [All LPN and LVN jobs](../README.md) · [Other states](../README.md#by-state)
+
+By city: [Providence](../cities/providence-ri.md) (8), [Warwick](../cities/warwick-ri.md) (8)
 
 **36 open in Rhode Island. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $32.18 and $35.50, with $35.00 in the middle. The 30 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/licensed-practical-nurse/rhode-island?utm_source=github&utm_medium=lpn-jobs-list).
 

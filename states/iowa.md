@@ -11,6 +11,8 @@ Jobs whose page takes you straight to the application come first, then the newes
 
 [New LPN and LVN jobs in Iowa by email, once a week](https://nursingjobs.now/job-alerts?alert=licensed-practical-nurse%2Frole&state=IA&utm_source=github&utm_medium=lpn-jobs-list) · [All LPN and LVN jobs](../README.md) · [Other states](../README.md#by-state)
 
+By city: [Clive](../cities/clive-ia.md) (9), [West Union](../cities/west-union-ia.md) (8)
+
 **253 open in Iowa. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $30.00 and $41.50, with $33.31 in the middle. The 45 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/licensed-practical-nurse/iowa?utm_source=github&utm_medium=lpn-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |

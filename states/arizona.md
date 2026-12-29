@@ -1,6 +1,6 @@
 ---
 title: "LPN and LVN Jobs in Arizona (2027)"
-description: "172 open LPN and LVN jobs in Arizona, at Maxim Healthcare Services, UnitedHealth Group, Ironwood Cancer & Research Centers and others, with the pay each posting states. Updated every day."
+description: "172 open LPN and LVN jobs in Arizona, at Maxim Healthcare Services, UnitedHealth Group, Life Care Centers of America and others, with the pay each posting states. Updated every day."
 ---
 
 # LPN and LVN Jobs in Arizona (2027)
@@ -10,6 +10,8 @@ Jobs whose page takes you straight to the application come first, then the newes
 "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
 
 [New LPN and LVN jobs in Arizona by email, once a week](https://nursingjobs.now/job-alerts?alert=licensed-practical-nurse%2Frole&state=AZ&utm_source=github&utm_medium=lpn-jobs-list) · [All LPN and LVN jobs](../README.md) · [Other states](../README.md#by-state)
+
+By city: [Phoenix](../cities/phoenix-az.md) (14), [Tucson](../cities/tucson-az.md) (9), [Scottsdale](../cities/scottsdale-az.md) (6), [Chandler](../cities/chandler-az.md) (5), [Mesa](../cities/mesa-az.md) (5)
 
 **172 open in Arizona. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $33.50 and $40.63, with $36.08 in the middle. The 46 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/licensed-practical-nurse/arizona?utm_source=github&utm_medium=lpn-jobs-list).
 

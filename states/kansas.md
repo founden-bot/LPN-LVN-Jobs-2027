@@ -1,6 +1,6 @@
 ---
 title: "LPN and LVN Jobs in Kansas (2027)"
-description: "210 open LPN and LVN jobs in Kansas, at Presbyterian Manors of Mid-America, Phoenix Home Care and Hospice, Maxim Healthcare Services and others, with the pay each posting states. Updated every day."
+description: "210 open LPN and LVN jobs in Kansas, at Maxim Healthcare Services, Phoenix Home Care and Hospice, Presbyterian Manors of Mid-America and others, with the pay each posting states. Updated every day."
 ---
 
 # LPN and LVN Jobs in Kansas (2027)
@@ -10,6 +10,8 @@ Jobs whose page takes you straight to the application come first, then the newes
 "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
 
 [New LPN and LVN jobs in Kansas by email, once a week](https://nursingjobs.now/job-alerts?alert=licensed-practical-nurse%2Frole&state=KS&utm_source=github&utm_medium=lpn-jobs-list) · [All LPN and LVN jobs](../README.md) · [Other states](../README.md#by-state)
+
+By city: [Topeka](../cities/topeka-ks.md) (10), [Overland Park](../cities/overland-park-ks.md) (6)
 
 **210 open in Kansas. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $27.25 and $31.13, with $30.00 in the middle. The 44 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/licensed-practical-nurse/kansas?utm_source=github&utm_medium=lpn-jobs-list).
 

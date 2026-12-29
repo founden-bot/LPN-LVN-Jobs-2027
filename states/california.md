@@ -1,6 +1,6 @@
 ---
 title: "LPN and LVN Jobs in California (2027)"
-description: "738 open LPN and LVN jobs in California, at Maxim Healthcare Services, Kaiser Permanente, PACS Group and others, with the pay each posting states. Updated every day."
+description: "738 open LPN and LVN jobs in California, at Maxim Healthcare Services, Kaiser Permanente, Nursa and others, with the pay each posting states. Updated every day."
 ---
 
 # LPN and LVN Jobs in California (2027)
@@ -10,6 +10,8 @@ Jobs whose page takes you straight to the application come first, then the newes
 "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
 
 [New LPN and LVN jobs in California by email, once a week](https://nursingjobs.now/job-alerts?alert=licensed-practical-nurse%2Frole&state=CA&utm_source=github&utm_medium=lpn-jobs-list) · [All LPN and LVN jobs](../README.md) · [Other states](../README.md#by-state)
+
+By city: [Los Angeles](../cities/los-angeles-ca.md) (6)
 
 **738 open in California. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $33.50 and $42.50, with $37.85 in the middle. The 61 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/licensed-practical-nurse/california?utm_source=github&utm_medium=lpn-jobs-list).
 

@@ -1,0 +1,21 @@
+---
+title: "LPN and LVN Jobs in Honolulu, HI (2027)"
+description: "6 open LPN and LVN jobs in Honolulu, Hawaii, with the pay each posting states. Updated every day."
+---
+
+# LPN and LVN Jobs in Honolulu, HI (2027)
+
+**6 open LPN and LVN jobs in Honolulu, HI, are on this list. Updated Dec 29, 2026.** It holds some of each state's jobs: [all of them in Hawaii, with filters](https://nursingjobs.now/occupations/licensed-practical-nurse/hawaii?utm_source=github&utm_medium=lpn-jobs-list).
+
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+
+[This list in Hawaii](../states/hawaii.md) · [New ones by email, once a week](https://nursingjobs.now/job-alerts?alert=licensed-practical-nurse%2Frole&state=HI&utm_source=github&utm_medium=lpn-jobs-list) · [All LPN and LVN jobs](../README.md)
+
+| Employer | Job | Pay in the posting | Posted on |
+|---|---|---|---|
+| BAYADA Home Health Care | [LPN Service Supervisor](https://nursingjobs.now/jobs/bayada/lpn-service-supervisor?utm_source=github&utm_medium=lpn-jobs-list) | $72,000/year | Dec 19 |
+| Navian Hawaii | [Licensed Practical Nurse (LPN)](https://nursingjobs.now/jobs/navian-hawaii/licensed-practical-nurse-lpn?utm_source=github&utm_medium=lpn-jobs-list) | $52,000 - $66,000 per year | Dec 17 |
+| BAYADA Home Health Care | [LPN, Licensed Practical Nurse- Visits](https://nursingjobs.now/jobs/bayada/lpn-licensed-practical-nurse-visits?utm_source=github&utm_medium=lpn-jobs-list) | $50 - $55/hour | Dec 8 |
+| REHAB Hospital of the Pacific | [\*Licensed Practical Nurse (Regular Full/Part-Time)](https://nursingjobs.now/jobs/rehab-hospital-of-the-pacific/licensed-practical-nurse-regular-full-part-time?utm_source=github&utm_medium=lpn-jobs-list) | $26.81/hour | Oct 20 |
+| Always Best Care Senior Services | [Licensed Practical Nurse](https://nursingjobs.now/jobs/always-best-care-senior-services/licensed-practical-nurse?utm_source=github&utm_medium=lpn-jobs-list) | $60/visit | Mar 8 |
+| Always Best Care Senior Services | [Licensed Practical Nurse – Kailua / Kaneohe](https://nursingjobs.now/jobs/always-best-care-senior-services/licensed-practical-nurse-kailua-kaneohe?utm_source=github&utm_medium=lpn-jobs-list) | $60/visit | Feb 21, 2026 |

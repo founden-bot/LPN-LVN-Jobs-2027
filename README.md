@@ -10,7 +10,7 @@ Open jobs for licensed practical nurses (LPN), called licensed vocational nurses
 
 LPN and LVN are the same license under two names. It has to be valid where the patients are: a compact (multistate) license covers the compact states. Read the posting for the shift, IV certification and the experience it asks for.
 
-Jump to: [by state](#by-state), [by employer](#by-employer), [jobs](#jobs)
+Jump to: [by state](#by-state), [by city](#by-city), [by employer](#by-employer), [jobs](#jobs)
 
 ## By state
 
@@ -68,6 +68,12 @@ Pay is the middle half of the hourly pay in the state's postings: a quarter pay 
 | [West Virginia](states/west-virginia.md) | 181 | $26.00 to $30.60 |
 | [Wisconsin](states/wisconsin.md) | 350 | $30.12 to $35.13 |
 | [Wyoming](states/wyoming.md) | 24 |  |
+
+## By city
+
+[Alexandria, LA](cities/alexandria-la.md) (20), [Oklahoma City, OK](cities/oklahoma-city-ok.md) (19), [Las Vegas, NV](cities/las-vegas-nv.md) (18), [Louisville, KY](cities/louisville-ky.md) (18), [St. Louis, MO](cities/st-louis-mo.md) (18), [San Antonio, TX](cities/san-antonio-tx.md) (17), [Albuquerque, NM](cities/albuquerque-nm.md) (16), [Billings, MT](cities/billings-mt.md) (16), [Phoenix, AZ](cities/phoenix-az.md) (14), [Memphis, TN](cities/memphis-tn.md) (13), [Omaha, NE](cities/omaha-ne.md) (13), [Sioux Falls, SD](cities/sioux-falls-sd.md) (13), [Fort Smith, AR](cities/fort-smith-ar.md) (12), [Hattiesburg, MS](cities/hattiesburg-ms.md) (12), [Indianapolis, IN](cities/indianapolis-in.md) (12), [Bethel, AK](cities/bethel-ak.md) (11), [Denver, CO](cities/denver-co.md) (11), [Asheville, NC](cities/asheville-nc.md) (10), [Claremont, NH](cities/claremont-nh.md) (10), [Duluth, GA](cities/duluth-ga.md) (10), [Jonesboro, AR](cities/jonesboro-ar.md) (10), [Newark, DE](cities/newark-de.md) (10), [Rochester, NY](cities/rochester-ny.md) (10), [Springfield, MO](cities/springfield-mo.md) (10), [Topeka, KS](cities/topeka-ks.md) (10), [Baton Rouge, LA](cities/baton-rouge-la.md) (9), [Clive, IA](cities/clive-ia.md) (9), [Dover, DE](cities/dover-de.md) (9), [Fort Wayne, IN](cities/fort-wayne-in.md) (9), [Hilo, HI](cities/hilo-hi.md) (9), [Little Rock, AR](cities/little-rock-ar.md) (9), [Roswell, NM](cities/roswell-nm.md) (9), [Tucson, AZ](cities/tucson-az.md) (9), [Tyler, TX](cities/tyler-tx.md) (9), [Chattanooga, TN](cities/chattanooga-tn.md) (8), [Columbia, SC](cities/columbia-sc.md) (8), [Fargo, ND](cities/fargo-nd.md) (8), [Florence, AL](cities/florence-al.md) (8), [Larimore, ND](cities/larimore-nd.md) (8), [Portland, ME](cities/portland-me.md) (8), [Portland, OR](cities/portland-or.md) (8), [Providence, RI](cities/providence-ri.md) (8), [Rapid City, SD](cities/rapid-city-sd.md) (8), [Soldotna, AK](cities/soldotna-ak.md) (8), [Warwick, RI](cities/warwick-ri.md) (8), [West Union, IA](cities/west-union-ia.md) (8), [Allentown, PA](cities/allentown-pa.md) (7), [Anchorage, AK](cities/anchorage-ak.md) (7), [Appleton, WI](cities/appleton-wi.md) (7), [Atlanta, GA](cities/atlanta-ga.md) (7), [Boise, ID](cities/boise-id.md) (7), [Cape Girardeau, MO](cities/cape-girardeau-mo.md) (7), [Colorado Springs, CO](cities/colorado-springs-co.md) (7), [Columbus, OH](cities/columbus-oh.md) (7), [Freehold, NJ](cities/freehold-nj.md) (7), [Grand Rapids, MI](cities/grand-rapids-mi.md) (7), [Huntington, WV](cities/huntington-wv.md) (7), [Lakota, ND](cities/lakota-nd.md) (7), [Lancaster, PA](cities/lancaster-pa.md) (7), [Reno, NV](cities/reno-nv.md) (7)
+
+52 more cities have a page: each state's page names its own.
 
 ## By employer
 

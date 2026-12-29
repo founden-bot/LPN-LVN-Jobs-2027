@@ -1,6 +1,6 @@
 ---
 title: "LPN and LVN Jobs in Colorado (2027)"
-description: "206 open LPN and LVN jobs in Colorado, at Maxim Healthcare Services, Nursa, PACS Group and others, with the pay each posting states. Updated every day."
+description: "206 open LPN and LVN jobs in Colorado, at Life Care Centers of America, Maxim Healthcare Services, Nursa and others, with the pay each posting states. Updated every day."
 ---
 
 # LPN and LVN Jobs in Colorado (2027)
@@ -10,6 +10,8 @@ Jobs whose page takes you straight to the application come first, then the newes
 "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
 
 [New LPN and LVN jobs in Colorado by email, once a week](https://nursingjobs.now/job-alerts?alert=licensed-practical-nurse%2Frole&state=CO&utm_source=github&utm_medium=lpn-jobs-list) · [All LPN and LVN jobs](../README.md) · [Other states](../README.md#by-state)
+
+By city: [Denver](../cities/denver-co.md) (11), [Colorado Springs](../cities/colorado-springs-co.md) (7), [Pueblo](../cities/pueblo-co.md) (6), [Kremmling](../cities/kremmling-co.md) (5)
 
 **206 open in Colorado. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $34.00 and $43.72, with $38.24 in the middle. The 40 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/licensed-practical-nurse/colorado?utm_source=github&utm_medium=lpn-jobs-list).
 

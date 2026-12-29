@@ -1,6 +1,6 @@
 ---
 title: "LPN and LVN Jobs in Virginia (2027)"
-description: "430 open LPN and LVN jobs in Virginia, at Maxim Healthcare Services, Sentara Health, Riverside Health and others, with the pay each posting states. Updated every day."
+description: "430 open LPN and LVN jobs in Virginia, at Maxim Healthcare Services, Riverside Health, Sentara Health and others, with the pay each posting states. Updated every day."
 ---
 
 # LPN and LVN Jobs in Virginia (2027)
@@ -10,6 +10,8 @@ Jobs whose page takes you straight to the application come first, then the newes
 "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
 
 [New LPN and LVN jobs in Virginia by email, once a week](https://nursingjobs.now/job-alerts?alert=licensed-practical-nurse%2Frole&state=VA&utm_source=github&utm_medium=lpn-jobs-list) · [All LPN and LVN jobs](../README.md) · [Other states](../README.md#by-state)
+
+By city: [Norfolk](../cities/norfolk-va.md) (5), [Salem](../cities/salem-va.md) (5)
 
 **430 open in Virginia. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $29.55 and $34.34, with $31.50 in the middle. The 60 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/licensed-practical-nurse/virginia?utm_source=github&utm_medium=lpn-jobs-list).
 

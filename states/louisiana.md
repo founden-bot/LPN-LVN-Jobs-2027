@@ -11,6 +11,8 @@ Jobs whose page takes you straight to the application come first, then the newes
 
 [New LPN and LVN jobs in Louisiana by email, once a week](https://nursingjobs.now/job-alerts?alert=licensed-practical-nurse%2Frole&state=LA&utm_source=github&utm_medium=lpn-jobs-list) · [All LPN and LVN jobs](../README.md) · [Other states](../README.md#by-state)
 
+By city: [Alexandria](../cities/alexandria-la.md) (20), [Baton Rouge](../cities/baton-rouge-la.md) (9), [New Orleans](../cities/new-orleans-la.md) (6), [Shreveport](../cities/shreveport-la.md) (5)
+
 **309 open in Louisiana. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $27.13 and $28.63, with $28.63 in the middle. The 71 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/licensed-practical-nurse/louisiana?utm_source=github&utm_medium=lpn-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |

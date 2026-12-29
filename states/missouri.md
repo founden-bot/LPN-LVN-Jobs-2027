@@ -1,6 +1,6 @@
 ---
 title: "LPN and LVN Jobs in Missouri (2027)"
-description: "507 open LPN and LVN jobs in Missouri, at Mercy, Maxim Healthcare Services, Presbyterian Manors of Mid-America and others, with the pay each posting states. Updated every day."
+description: "507 open LPN and LVN jobs in Missouri, at Mercy, Maxim Healthcare Services, Life Care Centers of America and others, with the pay each posting states. Updated every day."
 ---
 
 # LPN and LVN Jobs in Missouri (2027)
@@ -10,6 +10,8 @@ Jobs whose page takes you straight to the application come first, then the newes
 "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
 
 [New LPN and LVN jobs in Missouri by email, once a week](https://nursingjobs.now/job-alerts?alert=licensed-practical-nurse%2Frole&state=MO&utm_source=github&utm_medium=lpn-jobs-list) · [All LPN and LVN jobs](../README.md) · [Other states](../README.md#by-state)
+
+By city: [St. Louis](../cities/st-louis-mo.md) (18), [Springfield](../cities/springfield-mo.md) (10), [Cape Girardeau](../cities/cape-girardeau-mo.md) (7), [Independence](../cities/independence-mo.md) (5)
 
 **507 open in Missouri. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $29.30 and $35.46, with $32.50 in the middle. The 76 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/licensed-practical-nurse/missouri?utm_source=github&utm_medium=lpn-jobs-list).
 

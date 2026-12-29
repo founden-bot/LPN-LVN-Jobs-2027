@@ -11,6 +11,8 @@ Jobs whose page takes you straight to the application come first, then the newes
 
 [New LPN and LVN jobs in Texas by email, once a week](https://nursingjobs.now/job-alerts?alert=licensed-practical-nurse%2Frole&state=TX&utm_source=github&utm_medium=lpn-jobs-list) · [All LPN and LVN jobs](../README.md) · [Other states](../README.md#by-state)
 
+By city: [San Antonio](../cities/san-antonio-tx.md) (17), [Tyler](../cities/tyler-tx.md) (9), [Corpus Christi](../cities/corpus-christi-tx.md) (6)
+
 **882 open in Texas. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $27.32 and $32.83, with $28.94 in the middle. The 84 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/licensed-practical-nurse/texas?utm_source=github&utm_medium=lpn-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |

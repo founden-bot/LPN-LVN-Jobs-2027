@@ -11,6 +11,8 @@ Jobs whose page takes you straight to the application come first, then the newes
 
 [New LPN and LVN jobs in Washington by email, once a week](https://nursingjobs.now/job-alerts?alert=licensed-practical-nurse%2Frole&state=WA&utm_source=github&utm_medium=lpn-jobs-list) · [All LPN and LVN jobs](../README.md) · [Other states](../README.md#by-state)
 
+By city: [Tukwila](../cities/tukwila-wa.md) (5)
+
 **218 open in Washington. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $38.39 and $44.00, with $40.53 in the middle. The 43 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/licensed-practical-nurse/washington?utm_source=github&utm_medium=lpn-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |

@@ -11,6 +11,8 @@ Jobs whose page takes you straight to the application come first, then the newes
 
 [New LPN and LVN jobs in Tennessee by email, once a week](https://nursingjobs.now/job-alerts?alert=licensed-practical-nurse%2Frole&state=TN&utm_source=github&utm_medium=lpn-jobs-list) · [All LPN and LVN jobs](../README.md) · [Other states](../README.md#by-state)
 
+By city: [Memphis](../cities/memphis-tn.md) (13), [Chattanooga](../cities/chattanooga-tn.md) (8), [Nashville](../cities/nashville-tn.md) (6)
+
 **406 open in Tennessee. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $27.99 and $31.00, with $28.63 in the middle. The 68 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/licensed-practical-nurse/tennessee?utm_source=github&utm_medium=lpn-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |

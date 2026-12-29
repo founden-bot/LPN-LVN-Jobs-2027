@@ -1,6 +1,6 @@
 ---
 title: "LPN and LVN Jobs in West Virginia (2027)"
-description: "181 open LPN and LVN jobs in West Virginia, at Maxim Healthcare Services, WVU Medicine, Marshall Health Network and others, with the pay each posting states. Updated every day."
+description: "181 open LPN and LVN jobs in West Virginia, at Maxim Healthcare Services, Marshall Health Network, UnitedHealth Group and others, with the pay each posting states. Updated every day."
 ---
 
 # LPN and LVN Jobs in West Virginia (2027)
@@ -10,6 +10,8 @@ Jobs whose page takes you straight to the application come first, then the newes
 "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
 
 [New LPN and LVN jobs in West Virginia by email, once a week](https://nursingjobs.now/job-alerts?alert=licensed-practical-nurse%2Frole&state=WV&utm_source=github&utm_medium=lpn-jobs-list) · [All LPN and LVN jobs](../README.md) · [Other states](../README.md#by-state)
+
+By city: [Huntington](../cities/huntington-wv.md) (7), [Charleston](../cities/charleston-wv.md) (5), [Morgantown](../cities/morgantown-wv.md) (5)
 
 **181 open in West Virginia. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $26.00 and $30.60, with $27.99 in the middle. The 42 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/licensed-practical-nurse/west-virginia?utm_source=github&utm_medium=lpn-jobs-list).
 

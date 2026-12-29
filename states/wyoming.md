@@ -1,6 +1,6 @@
 ---
 title: "LPN and LVN Jobs in Wyoming (2027)"
-description: "24 open LPN and LVN jobs in Wyoming, at Triage Staffing, Enhabit Home Health & Hospice, Cody Regional Health and others, with the pay each posting states. Updated every day."
+description: "24 open LPN and LVN jobs in Wyoming, at Triage Staffing, OneStaff Medical, Enhabit Home Health & Hospice and others, with the pay each posting states. Updated every day."
 ---
 
 # LPN and LVN Jobs in Wyoming (2027)
@@ -10,6 +10,8 @@ Jobs whose page takes you straight to the application come first, then the newes
 "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
 
 [New LPN and LVN jobs in Wyoming by email, once a week](https://nursingjobs.now/job-alerts?alert=licensed-practical-nurse%2Frole&state=WY&utm_source=github&utm_medium=lpn-jobs-list) · [All LPN and LVN jobs](../README.md) · [Other states](../README.md#by-state)
+
+By city: [Gillette](../cities/gillette-wy.md) (6)
 
 **24 open in Wyoming. Updated Dec 29, 2026.** The 24 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/licensed-practical-nurse/wyoming?utm_source=github&utm_medium=lpn-jobs-list).
 

@@ -1,0 +1,22 @@
+---
+title: "LPN and LVN Jobs in Lakota, ND (2027)"
+description: "7 open LPN and LVN jobs in Lakota, North Dakota, with the pay each posting states. Updated every day."
+---
+
+# LPN and LVN Jobs in Lakota, ND (2027)
+
+**7 open LPN and LVN jobs in Lakota, ND, are on this list. Updated Dec 29, 2026.** It holds some of each state's jobs: [all of them in North Dakota, with filters](https://nursingjobs.now/occupations/licensed-practical-nurse/north-dakota?utm_source=github&utm_medium=lpn-jobs-list).
+
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+
+[This list in North Dakota](../states/north-dakota.md) · [New ones by email, once a week](https://nursingjobs.now/job-alerts?alert=licensed-practical-nurse%2Frole&state=ND&utm_source=github&utm_medium=lpn-jobs-list) · [All LPN and LVN jobs](../README.md)
+
+| Employer | Job | Pay in the posting | Posted on |
+|---|---|---|---|
+| TotalMed | [Travel LPN - Long-Term Care (LTC)](https://nursingjobs.now/jobs/totalmed/travel-lpn-long-term-care-ltc?utm_source=github&utm_medium=lpn-jobs-list) | $718-$1,972/wk | Dec 29 |
+| Cross Country Healthcare | [Travel Licensed Practical Nurse - Long Term Care - Lakota, ND](https://nursingjobs.now/jobs/cross-country-healthcare/travel-licensed-practical-nurse-long-term-care-lakota-nd?utm_source=github&utm_medium=lpn-jobs-list) | $1501/wk | Dec 28 |
+| American Traveler | [Travel LPN - Lakota, ND](https://nursingjobs.now/jobs/american-traveler/travel-lpn-lakota-nd?utm_source=github&utm_medium=lpn-jobs-list) | $1543.79/wk | Dec 25 |
+| OneStaff Medical | [Travel Licensed Practical Nurse LPN Skilled Nursing - Lakota, ND](https://nursingjobs.now/jobs/onestaff-medical/travel-licensed-practical-nurse-lpn-skilled-nursing-lakota-nd?utm_source=github&utm_medium=lpn-jobs-list) | $1308.19/wk | Dec 25 |
+| Triage Staffing | [Travel Licensed Practical/Vocational Nurse LPN/LVN - Lakota, ND](https://nursingjobs.now/jobs/triage-staffing/travel-licensed-practical-vocational-nurse-lpn-lvn-lakota-nd?utm_source=github&utm_medium=lpn-jobs-list) | $1426/wk | Dec 25 |
+| Prime Time Healthcare | [Travel LPN LTC - Lakota, ND](https://nursingjobs.now/jobs/prime-time-healthcare/travel-lpn-ltc-lakota-nd?utm_source=github&utm_medium=lpn-jobs-list) | $1193.22-$1333.59/wk | Dec 20 |
+| Malone Healthcare | [LTC/SNF - LVN / LPN](https://nursingjobs.now/jobs/malone-healthcare/ltc-snf-lvn-lpn?utm_source=github&utm_medium=lpn-jobs-list) |  | Dec 18 |

@@ -11,6 +11,8 @@ Jobs whose page takes you straight to the application come first, then the newes
 
 [New LPN and LVN jobs in Florida by email, once a week](https://nursingjobs.now/job-alerts?alert=licensed-practical-nurse%2Frole&state=FL&utm_source=github&utm_medium=lpn-jobs-list) · [All LPN and LVN jobs](../README.md) · [Other states](../README.md#by-state)
 
+By city: [Ocala](../cities/ocala-fl.md) (5), [Orlando](../cities/orlando-fl.md) (5)
+
 **686 open in Florida. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $27.74 and $32.50, with $30.94 in the middle. The 59 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/licensed-practical-nurse/florida?utm_source=github&utm_medium=lpn-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |

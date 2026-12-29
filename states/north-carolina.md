@@ -1,6 +1,6 @@
 ---
 title: "LPN and LVN Jobs in North Carolina (2027)"
-description: "541 open LPN and LVN jobs in North Carolina, at Maxim Healthcare Services, Liberty Healthcare Management, UnitedHealth Group and others, with the pay each posting states. Updated every day."
+description: "541 open LPN and LVN jobs in North Carolina, at Maxim Healthcare Services, Liberty Healthcare Management, Angels of Care Pediatric Home Health and others, with the pay each posting states. Updated every day."
 ---
 
 # LPN and LVN Jobs in North Carolina (2027)
@@ -10,6 +10,8 @@ Jobs whose page takes you straight to the application come first, then the newes
 "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
 
 [New LPN and LVN jobs in North Carolina by email, once a week](https://nursingjobs.now/job-alerts?alert=licensed-practical-nurse%2Frole&state=NC&utm_source=github&utm_medium=lpn-jobs-list) · [All LPN and LVN jobs](../README.md) · [Other states](../README.md#by-state)
+
+By city: [Asheville](../cities/asheville-nc.md) (10), [Reidsville](../cities/reidsville-nc.md) (6)
 
 **541 open in North Carolina. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $30.13 and $33.00, with $30.72 in the middle. The 58 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/licensed-practical-nurse/north-carolina?utm_source=github&utm_medium=lpn-jobs-list).
 
