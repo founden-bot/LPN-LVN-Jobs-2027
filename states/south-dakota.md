@@ -1,6 +1,6 @@
 ---
 title: "LPN and LVN Jobs in South Dakota (2027)"
-description: "185 open LPN and LVN jobs in South Dakota, at Sanford Health, Prime Time Healthcare, TotalMed and others, with the pay each posting states. Updated every day."
+description: "185 open LPN and LVN jobs in South Dakota, at Sanford Health, American Traveler, Triage Staffing and others, with the pay each posting states. Updated every day."
 ---
 
 # LPN and LVN Jobs in South Dakota (2027)

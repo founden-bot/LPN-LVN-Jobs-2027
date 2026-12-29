@@ -73,7 +73,6 @@ https://founden-bot.github.io/LPN-LVN-Jobs-2027/cities/new-castle-de.html
 https://founden-bot.github.io/LPN-LVN-Jobs-2027/cities/new-orleans-la.html
 https://founden-bot.github.io/LPN-LVN-Jobs-2027/cities/newark-de.html
 https://founden-bot.github.io/LPN-LVN-Jobs-2027/cities/norfolk-va.html
-https://founden-bot.github.io/LPN-LVN-Jobs-2027/cities/ocala-fl.html
 https://founden-bot.github.io/LPN-LVN-Jobs-2027/cities/oklahoma-city-ok.html
 https://founden-bot.github.io/LPN-LVN-Jobs-2027/cities/omaha-ne.html
 https://founden-bot.github.io/LPN-LVN-Jobs-2027/cities/orlando-fl.html
@@ -142,7 +141,6 @@ https://founden-bot.github.io/LPN-LVN-Jobs-2027/employers/masonicare.html
 https://founden-bot.github.io/LPN-LVN-Jobs-2027/employers/maxim-healthcare-services.html
 https://founden-bot.github.io/LPN-LVN-Jobs-2027/employers/medcor.html
 https://founden-bot.github.io/LPN-LVN-Jobs-2027/employers/mercy.html
-https://founden-bot.github.io/LPN-LVN-Jobs-2027/employers/methodist-le-bonheur-healthcare.html
 https://founden-bot.github.io/LPN-LVN-Jobs-2027/employers/monarch-communities.html
 https://founden-bot.github.io/LPN-LVN-Jobs-2027/employers/nursa.html
 https://founden-bot.github.io/LPN-LVN-Jobs-2027/employers/onestaff-medical.html

@@ -1,6 +1,6 @@
 ---
 title: "LPN and LVN Jobs in Nevada (2027)"
-description: "66 open LPN and LVN jobs in Nevada, at Maxim Healthcare Services, LifeCare Home Health, UnitedHealth Group and others, with the pay each posting states. Updated every day."
+description: "66 open LPN and LVN jobs in Nevada, at UnitedHealth Group, Care Options for Kids, PACS Group and others, with the pay each posting states. Updated every day."
 ---
 
 # LPN and LVN Jobs in Nevada (2027)

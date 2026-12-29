@@ -1,6 +1,6 @@
 ---
 title: "LPN and LVN Jobs in South Carolina (2027)"
-description: "255 open LPN and LVN jobs in South Carolina, at Maxim Healthcare Services, Angels of Care Pediatric Home Health, Nursa and others, with the pay each posting states. Updated every day."
+description: "255 open LPN and LVN jobs in South Carolina, at Maxim Healthcare Services, Angels of Care Pediatric Home Health, McLeod Health and others, with the pay each posting states. Updated every day."
 ---
 
 # LPN and LVN Jobs in South Carolina (2027)

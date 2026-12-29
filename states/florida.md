@@ -11,9 +11,9 @@ Jobs whose page takes you straight to the application come first, then the newes
 
 [New LPN and LVN jobs in Florida by email, three times a week](https://nursingjobs.now/job-alerts?alert=licensed-practical-nurse%2Frole&state=FL&utm_source=github&utm_medium=lpn-jobs-list) · [All LPN and LVN jobs](../README.md) · [Other states](../README.md#by-state)
 
-By city: [Ocala](../cities/ocala-fl.md) (5), [Orlando](../cities/orlando-fl.md) (5)
+By city: [Orlando](../cities/orlando-fl.md) (5)
 
-**686 open in Florida. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $27.74 and $32.50, with $30.94 in the middle. The 59 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/licensed-practical-nurse/florida?utm_source=github&utm_medium=lpn-jobs-list).
+**686 open in Florida. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $27.74 and $32.50, with $30.94 in the middle. The 58 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/licensed-practical-nurse/florida?utm_source=github&utm_medium=lpn-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -27,7 +27,6 @@ By city: [Ocala](../cities/ocala-fl.md) (5), [Orlando](../cities/orlando-fl.md) 
 | UnitedHealth Group | [Licensed Practical Nurse](https://nursingjobs.now/jobs/unitedhealth-group/licensed-practical-nurse?utm_source=github&utm_medium=lpn-jobs-list) | Riverview, Melbourne and 1 more, FL | $20-$44.77/hr | Dec 24 |
 | UnitedHealth Group | [LPN](https://nursingjobs.now/jobs/unitedhealth-group/lpn?utm_source=github&utm_medium=lpn-jobs-list) | Riverview, FL | $22.39-$38/hr | Dec 24 |
 | Maxim Healthcare Services | [LPN Home Health](https://nursingjobs.now/jobs/maxim-healthcare-services/lpn-home-health?utm_source=github&utm_medium=lpn-jobs-list) | Kissimmee, FL |  | Dec 23 |
-| Maxim Healthcare Services | [LPN Private Duty Nursing](https://nursingjobs.now/jobs/maxim-healthcare-services/lpn-private-duty-nursing?utm_source=github&utm_medium=lpn-jobs-list) | Ocala and Clermont, FL | $24-$42/hr | Dec 19 |
 | Maxim Healthcare Services | [Licensed Practical Nurse -Weekend Nights](https://nursingjobs.now/jobs/maxim-healthcare-services/licensed-practical-nurse-weekend-nights?utm_source=github&utm_medium=lpn-jobs-list) | Orlando, FL | $30 - $32 / per hour | Dec 16 |
 | Maxim Healthcare Services | [LPN 1.1 Homecare](https://nursingjobs.now/jobs/maxim-healthcare-services/lpn-1-1-homecare?utm_source=github&utm_medium=lpn-jobs-list) | St. Augustine, FL | $30-$35/hr | Dec 16 |
 | Maxim Healthcare Services | [LPN Homecare Nurse 1450 Weekly](https://nursingjobs.now/jobs/maxim-healthcare-services/lpn-homecare-nurse-1450-weekly?utm_source=github&utm_medium=lpn-jobs-list) | Mims, FL | $30-$32/hr | Dec 16 |

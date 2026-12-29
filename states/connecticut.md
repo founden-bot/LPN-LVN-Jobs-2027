@@ -1,6 +1,6 @@
 ---
 title: "LPN and LVN Jobs in Connecticut (2027)"
-description: "168 open LPN and LVN jobs in Connecticut, at Masonicare, UnitedHealth Group, Hartford HealthCare and others, with the pay each posting states. Updated every day."
+description: "168 open LPN and LVN jobs in Connecticut, at Masonicare, UnitedHealth Group, Affirmed Home Care and others, with the pay each posting states. Updated every day."
 ---
 
 # LPN and LVN Jobs in Connecticut (2027)

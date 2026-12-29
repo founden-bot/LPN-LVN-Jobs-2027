@@ -1,6 +1,6 @@
 ---
 title: "LPN and LVN Jobs in Kentucky (2027)"
-description: "179 open LPN and LVN jobs in Kentucky, at Maxim Healthcare Services, Supplemental Health Care, Ephraim McDowell Health and others, with the pay each posting states. Updated every day."
+description: "179 open LPN and LVN jobs in Kentucky, at Maxim Healthcare Services, Supplemental Health Care, PACS Group and others, with the pay each posting states. Updated every day."
 ---
 
 # LPN and LVN Jobs in Kentucky (2027)

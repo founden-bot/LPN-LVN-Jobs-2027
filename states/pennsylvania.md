@@ -1,6 +1,6 @@
 ---
 title: "LPN and LVN Jobs in Pennsylvania (2027)"
-description: "783 open LPN and LVN jobs in Pennsylvania, at Maxim Healthcare Services, Care Options for Kids, Angels of Care Pediatric Home Health and others, with the pay each posting states. Updated every day."
+description: "783 open LPN and LVN jobs in Pennsylvania, at Maxim Healthcare Services, Care Options for Kids, ARMStaffing and others, with the pay each posting states. Updated every day."
 ---
 
 # LPN and LVN Jobs in Pennsylvania (2027)
