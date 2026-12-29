@@ -5,7 +5,7 @@ description: "Open LPN and LVN jobs at Maxim Healthcare Services, with the pay e
 
 # Maxim Healthcare Services: LPN and LVN jobs (2027)
 
-**257 open LPN and LVN jobs at Maxim Healthcare Services, from its own job site. Updated Dec 29, 2026.** [Maxim Healthcare Services on NursingJobs.Now](https://nursingjobs.now/employers/maxim-healthcare-services?utm_source=github&utm_medium=lpn-jobs-list) has all of its jobs.
+**258 open LPN and LVN jobs at Maxim Healthcare Services, from its own job site. Updated Dec 29, 2026.** [Maxim Healthcare Services on NursingJobs.Now](https://nursingjobs.now/employers/maxim-healthcare-services?utm_source=github&utm_medium=lpn-jobs-list) has all of its jobs.
 
 "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
 
@@ -14,7 +14,13 @@ description: "Open LPN and LVN jobs at Maxim Healthcare Services, with the pay e
 | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|
 | [LPN Homecare](https://nursingjobs.now/jobs/maxim-healthcare-services/lpn-homecare?utm_source=github&utm_medium=lpn-jobs-list) | Anchorage, AK |  | Dec 29 |
+| [LPN Homecare - Turner Falls](https://nursingjobs.now/jobs/maxim-healthcare-services/lpn-homecare-turner-falls?utm_source=github&utm_medium=lpn-jobs-list) | Montague, MA | $39-42/hr | Dec 29 |
 | [LVN Homecare](https://nursingjobs.now/jobs/maxim-healthcare-services/lvn-homecare?utm_source=github&utm_medium=lpn-jobs-list) | Monterey, Sanger and 4 more, CA | $28-$50/hr | Dec 29 |
+| [LVN Homecare - NOC](https://nursingjobs.now/jobs/maxim-healthcare-services/lvn-homecare-noc?utm_source=github&utm_medium=lpn-jobs-list) | Monterey, CA | $35 - $50 / per hour | Dec 29 |
+| [LVN/LPN - Homecare](https://nursingjobs.now/jobs/maxim-healthcare-services/lvn-lpn-homecare?utm_source=github&utm_medium=lpn-jobs-list) | Murrieta, CA | $30 - $36 / Per Hour | Dec 29 |
+| [Licensed Practical Nurse - Bilingual (Creole)](https://nursingjobs.now/jobs/maxim-healthcare-services/licensed-practical-nurse-bilingual-creole?utm_source=github&utm_medium=lpn-jobs-list) | Orlando, FL | $30 - $32 / per hour | Dec 29 |
+| [Licensed Practical Nurse - Bilingual (Portuguese)](https://nursingjobs.now/jobs/maxim-healthcare-services/licensed-practical-nurse-bilingual-portuguese?utm_source=github&utm_medium=lpn-jobs-list) | Orlando, FL | $30 - $33/ per hour | Dec 29 |
+| [Licensed Practical Nurse - Days or Nights](https://nursingjobs.now/jobs/maxim-healthcare-services/licensed-practical-nurse-days-or-nights?utm_source=github&utm_medium=lpn-jobs-list) | Windermere, FL | $32 - $33 / per hour | Dec 29 |
 | [Licensed Vocational Nurse (LVN)](https://nursingjobs.now/jobs/maxim-healthcare-services/licensed-vocational-nurse-lvn?utm_source=github&utm_medium=lpn-jobs-list) | Menifee and Carlsbad, CA | $29-$36/hr | Dec 29 |
 | [Full-Time Dayshift - LPN](https://nursingjobs.now/jobs/maxim-healthcare-services/full-time-dayshift-lpn?utm_source=github&utm_medium=lpn-jobs-list) | York, Chambersburg and 1 more, PA | $32-$38/hr | Dec 28 |
 | [LPN - Private Duty - Nights](https://nursingjobs.now/jobs/maxim-healthcare-services/lpn-private-duty-nights?utm_source=github&utm_medium=lpn-jobs-list) | Augusta, GA | $27 / per hour | Dec 28 |
@@ -157,9 +163,3 @@ description: "Open LPN and LVN jobs at Maxim Healthcare Services, with the pay e
 | [LPN - PDN 1 on 1](https://nursingjobs.now/jobs/maxim-healthcare-services/lpn-pdn-1-on-1?utm_source=github&utm_medium=lpn-jobs-list) | Elizabethton, TN | $26 - $32 / per hour | Dec 11 |
 | [LPN - Private Duty Nursing (Novice Nurse)](https://nursingjobs.now/jobs/maxim-healthcare-services/lpn-private-duty-nursing-novice-nurse?utm_source=github&utm_medium=lpn-jobs-list) | Mountain City, TN | $24 - $28 / per hour | Dec 11 |
 | [LPN Homecare 1.1 (Novice Nurse)](https://nursingjobs.now/jobs/maxim-healthcare-services/lpn-homecare-1-1-novice-nurse?utm_source=github&utm_medium=lpn-jobs-list) | Bluff City, TN | $24 - $28 / per hour | Dec 11 |
-| [LPN Homecare Kankakee](https://nursingjobs.now/jobs/maxim-healthcare-services/lpn-homecare-kankakee?utm_source=github&utm_medium=lpn-jobs-list) | Kankakee, IL | $32 - $35/hour | Dec 11 |
-| [LPN Pediatric - 1.1 Care](https://nursingjobs.now/jobs/maxim-healthcare-services/lpn-pediatric-1-1-care?utm_source=github&utm_medium=lpn-jobs-list) | Evansville, Princeton and 1 more, IN | $26 - $30/hour | Dec 11 |
-| [Logan LPN - Pediatric Homecare](https://nursingjobs.now/jobs/maxim-healthcare-services/logan-lpn-pediatric-homecare?utm_source=github&utm_medium=lpn-jobs-list) | Logan, UT |  | Dec 11 |
-| [Pediatric LPN Overnights](https://nursingjobs.now/jobs/maxim-healthcare-services/pediatric-lpn-overnights?utm_source=github&utm_medium=lpn-jobs-list) | Tinley Park, IL | $30 - $32/hour | Dec 11 |
-| [Homecare Nurse (LPN)](https://nursingjobs.now/jobs/maxim-healthcare-services/homecare-nurse-lpn?utm_source=github&utm_medium=lpn-jobs-list) | Appleton, Wauwatosa and 5 more, WI | $32-$40/hr | Dec 10 |
-| [LPN (Novice Nurse) / 1.1](https://nursingjobs.now/jobs/maxim-healthcare-services/lpn-novice-nurse-1-1?utm_source=github&utm_medium=lpn-jobs-list) | Bristol, TN | $24 - $28 / per hour | Dec 10 |

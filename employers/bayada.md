@@ -5,7 +5,7 @@ description: "Open LPN and LVN jobs at BAYADA Home Health Care, with the pay eac
 
 # BAYADA Home Health Care: LPN and LVN jobs (2027)
 
-**32 open LPN and LVN jobs at BAYADA Home Health Care, from its own job site. Updated Dec 29, 2026.** [BAYADA Home Health Care on NursingJobs.Now](https://nursingjobs.now/employers/bayada?utm_source=github&utm_medium=lpn-jobs-list) has all of its jobs.
+**26 open LPN and LVN jobs at BAYADA Home Health Care, from its own job site. Updated Dec 29, 2026.** [BAYADA Home Health Care on NursingJobs.Now](https://nursingjobs.now/employers/bayada?utm_source=github&utm_medium=lpn-jobs-list) has all of its jobs.
 
 "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
 
@@ -15,17 +15,11 @@ description: "Open LPN and LVN jobs at BAYADA Home Health Care, with the pay eac
 |---|---|---|---|
 | [LPN - Pediatric Home Care](https://nursingjobs.now/jobs/bayada/lpn-pediatric-home-care?utm_source=github&utm_medium=lpn-jobs-list) | Dover, DE | $28-$40/hr | Dec 28 |
 | [LPN – Adult / Pediatric Home Care](https://nursingjobs.now/jobs/bayada/lpn-adult-pediatric-home-care?utm_source=github&utm_medium=lpn-jobs-list) | Middletown, DE |  | Dec 11 |
-| [Licensed Practical Nurse (LPN) - Adult Trach & Vent](https://nursingjobs.now/jobs/bayada/licensed-practical-nurse-lpn-adult-trach-vent?utm_source=github&utm_medium=lpn-jobs-list) | New Castle, DE | up to $40/hour | Dec 11 |
-| [Licensed Practical Nurse - Pediatrics](https://nursingjobs.now/jobs/bayada/licensed-practical-nurse-pediatrics?utm_source=github&utm_medium=lpn-jobs-list) | Bear, DE | up to $40/hour | Dec 11 |
 | [Pediatric Licensed Practical Nurse](https://nursingjobs.now/jobs/bayada/pediatric-licensed-practical-nurse?utm_source=github&utm_medium=lpn-jobs-list) | Newark, DE | up to $40/hour | Dec 11 |
 | [Licensed Practical Nurse- Home Health Visits](https://nursingjobs.now/jobs/bayada/licensed-practical-nurse-home-health-visits?utm_source=github&utm_medium=lpn-jobs-list) | Reading, N Scranton and 2 more, PA |  | Dec 10 |
-| [LPN - Adult Home Care](https://nursingjobs.now/jobs/bayada/lpn-adult-home-care?utm_source=github&utm_medium=lpn-jobs-list) | Seaford, DE | up to $40/hr | Nov 25 |
 | [LPN - Overnight Nursing](https://nursingjobs.now/jobs/bayada/lpn-overnight-nursing?utm_source=github&utm_medium=lpn-jobs-list) | Dover, DE | up to $40 HOURLY | Nov 25 |
 | [LPN - Pediatric Home Care Nurse](https://nursingjobs.now/jobs/bayada/lpn-pediatric-home-care-nurse?utm_source=github&utm_medium=lpn-jobs-list) | Lewes, DE | $30-40 HOURLY | Nov 25 |
-| [LPN - Weekend Shifts](https://nursingjobs.now/jobs/bayada/lpn-weekend-shifts?utm_source=github&utm_medium=lpn-jobs-list) | Milford, DE | up to $40 HOURLY | Nov 25 |
-| [LPN Group Home Shifts](https://nursingjobs.now/jobs/bayada/lpn-group-home-shifts?utm_source=github&utm_medium=lpn-jobs-list) | Millsboro, DE | up to $40 hourly | Nov 25 |
 | [LPN – Adult Private Duty Nursing](https://nursingjobs.now/jobs/bayada/lpn-adult-private-duty-nursing?utm_source=github&utm_medium=lpn-jobs-list) | Dover, DE | $30-40 HOURLY | Nov 25 |
-| [STAT LPN - Overnights](https://nursingjobs.now/jobs/bayada/stat-lpn-overnights?utm_source=github&utm_medium=lpn-jobs-list) | Millsboro, DE | $50/Hour | Nov 25 |
 | [LPN - Overnight Transition Team](https://nursingjobs.now/jobs/bayada/lpn-overnight-transition-team?utm_source=github&utm_medium=lpn-jobs-list) | New Castle, DE |  | Oct 7 |
 | [Adult LPN - Licensed Practical Nurse](https://nursingjobs.now/jobs/bayada/adult-lpn-licensed-practical-nurse?utm_source=github&utm_medium=lpn-jobs-list) | Duluth, St. Cloud and 3 more, MN |  | Dec 28 |
 | [LPN - Home Care](https://nursingjobs.now/jobs/bayada/lpn-home-care?utm_source=github&utm_medium=lpn-jobs-list) | Phillipsburg, NJ |  | Dec 28 |

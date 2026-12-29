@@ -17,6 +17,9 @@ By city: [Ocala](../cities/ocala-fl.md) (5), [Orlando](../cities/orlando-fl.md) 
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| Maxim Healthcare Services | [Licensed Practical Nurse - Bilingual (Creole)](https://nursingjobs.now/jobs/maxim-healthcare-services/licensed-practical-nurse-bilingual-creole?utm_source=github&utm_medium=lpn-jobs-list) | Orlando, FL | $30 - $32 / per hour | Dec 29 |
+| Maxim Healthcare Services | [Licensed Practical Nurse - Bilingual (Portuguese)](https://nursingjobs.now/jobs/maxim-healthcare-services/licensed-practical-nurse-bilingual-portuguese?utm_source=github&utm_medium=lpn-jobs-list) | Orlando, FL | $30 - $33/ per hour | Dec 29 |
+| Maxim Healthcare Services | [Licensed Practical Nurse - Days or Nights](https://nursingjobs.now/jobs/maxim-healthcare-services/licensed-practical-nurse-days-or-nights?utm_source=github&utm_medium=lpn-jobs-list) | Windermere, FL | $32 - $33 / per hour | Dec 29 |
 | Maxim Healthcare Services | [LPN Homecare](https://nursingjobs.now/jobs/maxim-healthcare-services/lpn-homecare?utm_source=github&utm_medium=lpn-jobs-list) | Palm Coast, Deltona and 7 more, FL |  | Dec 29 |
 | Maxim Healthcare Services | [LPN – 1.1 Pediatric Home Care](https://nursingjobs.now/jobs/maxim-healthcare-services/lpn-1-1-pediatric-home-care?utm_source=github&utm_medium=lpn-jobs-list) | Fort Lauderdale, FL | $25-$28/hr | Dec 28 |
 | UnitedHealth Group | [Licensed Practical Nurse (LPN)](https://nursingjobs.now/jobs/unitedhealth-group/licensed-practical-nurse-lpn?utm_source=github&utm_medium=lpn-jobs-list) | Ocala and Sebring, FL | $22.39-$37.31/hr | Dec 28 |
@@ -40,9 +43,6 @@ By city: [Ocala](../cities/ocala-fl.md) (5), [Orlando](../cities/orlando-fl.md) 
 | Maxim Healthcare Services | [LPN Night Nurse Needed](https://nursingjobs.now/jobs/maxim-healthcare-services/lpn-night-nurse-needed?utm_source=github&utm_medium=lpn-jobs-list) | Cutler Bay, FL | $25-$27 hour | Dec 1 |
 | TotalMed | [Travel LPN - Acute Care](https://nursingjobs.now/jobs/totalmed/travel-lpn-acute-care?utm_source=github&utm_medium=lpn-jobs-list) | Fort Walton Beach, FL |  | Dec 29 |
 | The Goodman Group | [Licensed Practical Nurse LPN Skilled Nursing Facility LTC STC](https://nursingjobs.now/jobs/the-goodman-group/licensed-practical-nurse-lpn-skilled-nursing-facility-ltc-stc?utm_source=github&utm_medium=lpn-jobs-list) | Clearwater, FL |  | Dec 29 |
-| Maxim Healthcare Services | [Licensed Practical Nurse - Bilingual (Creole)](https://nursingjobs.now/jobs/maxim-healthcare-services/licensed-practical-nurse-bilingual-creole?utm_source=github&utm_medium=lpn-jobs-list) | Orlando, FL | $30 - $32 / per hour | Dec 29 |
-| Maxim Healthcare Services | [Licensed Practical Nurse - Bilingual (Portuguese)](https://nursingjobs.now/jobs/maxim-healthcare-services/licensed-practical-nurse-bilingual-portuguese?utm_source=github&utm_medium=lpn-jobs-list) | Orlando, FL | $30 - $33/ per hour | Dec 29 |
-| Maxim Healthcare Services | [Licensed Practical Nurse - Days or Nights](https://nursingjobs.now/jobs/maxim-healthcare-services/licensed-practical-nurse-days-or-nights?utm_source=github&utm_medium=lpn-jobs-list) | Windermere, FL | $32 - $33 / per hour | Dec 29 |
 | Life Care Centers of America | [LPN Licensed Practical Nurse](https://nursingjobs.now/jobs/life-care-centers-of-america/lpn-licensed-practical-nurse?utm_source=github&utm_medium=lpn-jobs-list) | West Palm Beach, Altamonte Springs and 14 more, FL |  | Dec 28 |
 | Sono Bello | [Licensed Practical Nurse](https://nursingjobs.now/jobs/sono-bello/licensed-practical-nurse?utm_source=github&utm_medium=lpn-jobs-list) | Fort Lauderdale and Jacksonville, FL |  | Dec 28 |
 | LifePoint Health | [Licensed Practical Nurse (LPN) Rehabilitation](https://nursingjobs.now/jobs/lifepoint-health/licensed-practical-nurse-lpn-rehabilitation?utm_source=github&utm_medium=lpn-jobs-list) | Tampa and South Miami, FL |  | Dec 28 |

@@ -13,8 +13,8 @@ description: "5 open LPN and LVN jobs in Lexington, Kentucky, with the pay each 
 
 | Employer | Job | Pay in the posting | Posted on |
 |---|---|---|---|
-| Sevita | [Licensed Practical Nurse](https://nursingjobs.now/jobs/sevita/licensed-practical-nurse?utm_source=github&utm_medium=lpn-jobs-list) |  | Dec 22 |
 | Maxim Healthcare Services | [LPN 1x1 Skilled Nursing](https://nursingjobs.now/jobs/maxim-healthcare-services/lpn-1x1-skilled-nursing?utm_source=github&utm_medium=lpn-jobs-list) | $28-33/hr | Dec 19 |
 | Cedarhurst | [PRN Licensed Practical Nurse (LPN)](https://nursingjobs.now/jobs/cedarhurst/prn-licensed-practical-nurse-lpn?utm_source=github&utm_medium=lpn-jobs-list) | $25-$34/hr | Dec 28 |
 | Phoenix Senior Living | [LPN](https://nursingjobs.now/jobs/phoenix-senior-living/lpn?utm_source=github&utm_medium=lpn-jobs-list) |  | Dec 28 |
 | PACS Group | [LPN - Full Time](https://nursingjobs.now/jobs/pacs-group/lpn-full-time?utm_source=github&utm_medium=lpn-jobs-list) |  | Dec 22 |
+| Sevita | [Licensed Practical Nurse](https://nursingjobs.now/jobs/sevita/licensed-practical-nurse?utm_source=github&utm_medium=lpn-jobs-list) |  | Dec 22 |

@@ -13,8 +13,8 @@ description: "5 open LPN and LVN jobs in Orlando, Florida, with the pay each pos
 
 | Employer | Job | Pay in the posting | Posted on |
 |---|---|---|---|
-| Maxim Healthcare Services | [Licensed Practical Nurse -Weekend Nights](https://nursingjobs.now/jobs/maxim-healthcare-services/licensed-practical-nurse-weekend-nights?utm_source=github&utm_medium=lpn-jobs-list) | $30 - $32 / per hour | Dec 16 |
-| Maxim Healthcare Services | [Private Duty Home Care LPN / $1,560 Weekly](https://nursingjobs.now/jobs/maxim-healthcare-services/private-duty-home-care-lpn-1-560-weekly?utm_source=github&utm_medium=lpn-jobs-list) | $27-$32/hr | Dec 7 |
 | Maxim Healthcare Services | [Licensed Practical Nurse - Bilingual (Creole)](https://nursingjobs.now/jobs/maxim-healthcare-services/licensed-practical-nurse-bilingual-creole?utm_source=github&utm_medium=lpn-jobs-list) | $30 - $32 / per hour | Dec 29 |
 | Maxim Healthcare Services | [Licensed Practical Nurse - Bilingual (Portuguese)](https://nursingjobs.now/jobs/maxim-healthcare-services/licensed-practical-nurse-bilingual-portuguese?utm_source=github&utm_medium=lpn-jobs-list) | $30 - $33/ per hour | Dec 29 |
+| Maxim Healthcare Services | [Licensed Practical Nurse -Weekend Nights](https://nursingjobs.now/jobs/maxim-healthcare-services/licensed-practical-nurse-weekend-nights?utm_source=github&utm_medium=lpn-jobs-list) | $30 - $32 / per hour | Dec 16 |
+| Maxim Healthcare Services | [Private Duty Home Care LPN / $1,560 Weekly](https://nursingjobs.now/jobs/maxim-healthcare-services/private-duty-home-care-lpn-1-560-weekly?utm_source=github&utm_medium=lpn-jobs-list) | $27-$32/hr | Dec 7 |
 | VITAS Healthcare | [Hospice LPN/LVN](https://nursingjobs.now/jobs/vitas-healthcare/hospice-lpn-lvn?utm_source=github&utm_medium=lpn-jobs-list) |  | Dec 28 |

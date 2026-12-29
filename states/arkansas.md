@@ -1,6 +1,6 @@
 ---
 title: "LPN and LVN Jobs in Arkansas (2027)"
-description: "170 open LPN and LVN jobs in Arkansas, at Mercy, Baptist Memorial Health Care, The Blossoms at West Dixon and others, with the pay each posting states. Updated every day."
+description: "170 open LPN and LVN jobs in Arkansas, at Mercy, Baptist Memorial Health Care, StoneBridge Senior Living and others, with the pay each posting states. Updated every day."
 ---
 
 # LPN and LVN Jobs in Arkansas (2027)
@@ -11,9 +11,9 @@ Jobs whose page takes you straight to the application come first, then the newes
 
 [New LPN and LVN jobs in Arkansas by email, three times a week](https://nursingjobs.now/job-alerts?alert=licensed-practical-nurse%2Frole&state=AR&utm_source=github&utm_medium=lpn-jobs-list) · [All LPN and LVN jobs](../README.md) · [Other states](../README.md#by-state)
 
-By city: [Fort Smith](../cities/fort-smith-ar.md) (12), [Jonesboro](../cities/jonesboro-ar.md) (10), [Little Rock](../cities/little-rock-ar.md) (9)
+By city: [Fort Smith](../cities/fort-smith-ar.md) (11), [Jonesboro](../cities/jonesboro-ar.md) (10), [Little Rock](../cities/little-rock-ar.md) (9)
 
-**170 open in Arkansas. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $25.69 and $31.14, with $30.00 in the middle. The 61 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/licensed-practical-nurse/arkansas?utm_source=github&utm_medium=lpn-jobs-list).
+**170 open in Arkansas. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $25.69 and $31.14, with $30.00 in the middle. The 60 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/licensed-practical-nurse/arkansas?utm_source=github&utm_medium=lpn-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -28,7 +28,6 @@ By city: [Fort Smith](../cities/fort-smith-ar.md) (12), [Jonesboro](../cities/jo
 | Baptist Memorial Health Care | [LPN: Orthopedics](https://nursingjobs.now/jobs/baptist-memorial-health-care/lpn-orthopedics?utm_source=github&utm_medium=lpn-jobs-list) | Jonesboro, AR |  | Dec 11 |
 | Baptist Memorial Health Care | [LPN: Redwolf](https://nursingjobs.now/jobs/baptist-memorial-health-care/lpn-redwolf?utm_source=github&utm_medium=lpn-jobs-list) | Jonesboro, AR |  | Dec 11 |
 | Mercy | [Licensed Practical Nurse - Mansfield Clinic](https://nursingjobs.now/jobs/mercy/licensed-practical-nurse-mansfield-clinic?utm_source=github&utm_medium=lpn-jobs-list) | Fort Smith, AR |  | Dec 11 |
-| Mercy | [LPN - ICU Stepdown (3300) Days](https://nursingjobs.now/jobs/mercy/lpn-icu-stepdown-3300-days?utm_source=github&utm_medium=lpn-jobs-list) | Fort Smith, AR |  | Dec 10 |
 | Mercy | [LPN - ICU Stepdown (3300) Nights](https://nursingjobs.now/jobs/mercy/lpn-icu-stepdown-3300-nights?utm_source=github&utm_medium=lpn-jobs-list) | Fort Smith, AR |  | Dec 10 |
 | Mercy | [Licensed Practical Nurse (Non-Exempt) (32003N)](https://nursingjobs.now/jobs/mercy/licensed-practical-nurse-non-exempt-32003n?utm_source=github&utm_medium=lpn-jobs-list) | Paris, AR |  | Dec 3 |
 | Mercy | [Licensed Practical Nurse - OBGYN Clinic](https://nursingjobs.now/jobs/mercy/licensed-practical-nurse-obgyn-clinic?utm_source=github&utm_medium=lpn-jobs-list) | Fort Smith, AR |  | Dec 1 |

@@ -1,6 +1,6 @@
 ---
 title: "LPN and LVN Jobs in South Dakota (2027)"
-description: "185 open LPN and LVN jobs in South Dakota, at Sanford Health, Malone Healthcare, Avera Health and others, with the pay each posting states. Updated every day."
+description: "185 open LPN and LVN jobs in South Dakota, at Sanford Health, American Traveler, TotalMed and others, with the pay each posting states. Updated every day."
 ---
 
 # LPN and LVN Jobs in South Dakota (2027)
@@ -11,7 +11,7 @@ Jobs whose page takes you straight to the application come first, then the newes
 
 [New LPN and LVN jobs in South Dakota by email, three times a week](https://nursingjobs.now/job-alerts?alert=licensed-practical-nurse%2Frole&state=SD&utm_source=github&utm_medium=lpn-jobs-list) · [All LPN and LVN jobs](../README.md) · [Other states](../README.md#by-state)
 
-By city: [Sioux Falls](../cities/sioux-falls-sd.md) (13), [Rapid City](../cities/rapid-city-sd.md) (8), [Tyndall](../cities/tyndall-sd.md) (6), [Canistota](../cities/canistota-sd.md) (5)
+By city: [Sioux Falls](../cities/sioux-falls-sd.md) (14), [Rapid City](../cities/rapid-city-sd.md) (8), [Tyndall](../cities/tyndall-sd.md) (6), [Canistota](../cities/canistota-sd.md) (5)
 
 **185 open in South Dakota. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $25.68 and $30.00, with $27.81 in the middle. The 48 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/licensed-practical-nurse/south-dakota?utm_source=github&utm_medium=lpn-jobs-list).
 
@@ -23,8 +23,8 @@ By city: [Sioux Falls](../cities/sioux-falls-sd.md) (13), [Rapid City](../cities
 | Sanford Health | [LPN - Tyndall - PT - Days](https://nursingjobs.now/jobs/sanford-health/lpn-tyndall-pt-days?utm_source=github&utm_medium=lpn-jobs-list) | Tyndall, SD | $24.00 - $36.00/hour | Dec 11 |
 | Sanford Health | [LPN - Aberdeen Clinic - Family Medicine - Full Time](https://nursingjobs.now/jobs/sanford-health/lpn-aberdeen-clinic-family-medicine-full-time?utm_source=github&utm_medium=lpn-jobs-list) | Aberdeen, SD | $21.75-$29.60/hr | Dec 10 |
 | Sanford Health | [LPN / Licensed Practical Nurse - PT - Days](https://nursingjobs.now/jobs/sanford-health/lpn-licensed-practical-nurse-pt-days?utm_source=github&utm_medium=lpn-jobs-list) | Tyndall, SD | $24.00 - $36.00/hour | Dec 4 |
-| Avera Health | [Licensed Practical Nurse (LPN)](https://nursingjobs.now/jobs/avera-health/licensed-practical-nurse-lpn?utm_source=github&utm_medium=lpn-jobs-list) | Gettysburg, SD | $27.00 - $39.25/hour | Nov 23 |
 | Sanford Health | [LPN - Licensed Practical Nurse - 32nd & Ellis Family Medicine Clinic - FT Days](https://nursingjobs.now/jobs/sanford-health/lpn-licensed-practical-nurse-32nd-ellis-family-medicine-clinic-ft-days?utm_source=github&utm_medium=lpn-jobs-list) | Sioux Falls, SD | $21.75 - $29.50/hour | Nov 17 |
+| Sanford Health | [Licensed Practical Nurse - LPN - Gastroenterology Clinic](https://nursingjobs.now/jobs/sanford-health/licensed-practical-nurse-lpn-gastroenterology-clinic?utm_source=github&utm_medium=lpn-jobs-list) | Sioux Falls, SD | $21.75 - $29.50/hour | Jul 28 |
 | TotalMed | [Travel LPN - Acute Care](https://nursingjobs.now/jobs/totalmed/travel-lpn-acute-care?utm_source=github&utm_medium=lpn-jobs-list) | Rapid City, SD |  | Dec 29 |
 | TotalMed | [Travel LPN - Long-Term Care (LTC)](https://nursingjobs.now/jobs/totalmed/travel-lpn-long-term-care-ltc?utm_source=github&utm_medium=lpn-jobs-list) | Sioux Falls, Canistota and 2 more, SD | $718-$1,972/wk | Dec 29 |
 | Advantis Medical | [LPN Travel](https://nursingjobs.now/jobs/advantis-medical/lpn-travel?utm_source=github&utm_medium=lpn-jobs-list) | Garretson and Flandreau, SD | $1,026-$1,839/wk | Dec 29 |

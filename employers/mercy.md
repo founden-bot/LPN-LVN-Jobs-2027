@@ -5,7 +5,7 @@ description: "Open LPN and LVN jobs at Mercy, with the pay each posting states. 
 
 # Mercy: LPN and LVN jobs (2027)
 
-**46 open LPN and LVN jobs at Mercy, from its own job site. Updated Dec 29, 2026.** [Mercy on NursingJobs.Now](https://nursingjobs.now/employers/mercy?utm_source=github&utm_medium=lpn-jobs-list) has all of its jobs.
+**45 open LPN and LVN jobs at Mercy, from its own job site. Updated Dec 29, 2026.** [Mercy on NursingJobs.Now](https://nursingjobs.now/employers/mercy?utm_source=github&utm_medium=lpn-jobs-list) has all of its jobs.
 
 "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
 
@@ -34,7 +34,6 @@ description: "Open LPN and LVN jobs at Mercy, with the pay each posting states. 
 | [Licensed Practical Nurse II - Wound Care - PT (16 hrs/wk)](https://nursingjobs.now/jobs/mercy/licensed-practical-nurse-ii-wound-care-pt-16-hrs-wk?utm_source=github&utm_medium=lpn-jobs-list) | Washington, MO |  | Dec 15 |
 | [LPN - Branson Clinic (Weekdays, Full Time)](https://nursingjobs.now/jobs/mercy/lpn-branson-clinic-weekdays-full-time?utm_source=github&utm_medium=lpn-jobs-list) | Springfield, MO |  | Dec 14 |
 | [Licensed Practical Nurse - Mansfield Clinic](https://nursingjobs.now/jobs/mercy/licensed-practical-nurse-mansfield-clinic?utm_source=github&utm_medium=lpn-jobs-list) | Fort Smith, AR |  | Dec 11 |
-| [LPN - ICU Stepdown (3300) Days](https://nursingjobs.now/jobs/mercy/lpn-icu-stepdown-3300-days?utm_source=github&utm_medium=lpn-jobs-list) | Fort Smith, AR |  | Dec 10 |
 | [LPN - ICU Stepdown (3300) Nights](https://nursingjobs.now/jobs/mercy/lpn-icu-stepdown-3300-nights?utm_source=github&utm_medium=lpn-jobs-list) | Fort Smith, AR |  | Dec 10 |
 | [LPN - 7 Medical Cardiac](https://nursingjobs.now/jobs/mercy/lpn-7-medical-cardiac?utm_source=github&utm_medium=lpn-jobs-list) | Joplin, MO |  | Dec 9 |
 | [LPN, Med Surg, General Surgery, Nights, 36hr.](https://nursingjobs.now/jobs/mercy/lpn-med-surg-general-surgery-nights-36hr?utm_source=github&utm_medium=lpn-jobs-list) | St. Louis, MO |  | Dec 8 |

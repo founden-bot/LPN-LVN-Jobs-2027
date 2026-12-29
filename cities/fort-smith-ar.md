@@ -1,11 +1,11 @@
 ---
 title: "LPN and LVN Jobs in Fort Smith, AR (2027)"
-description: "12 open LPN and LVN jobs in Fort Smith, Arkansas, with the pay each posting states. Updated every day."
+description: "11 open LPN and LVN jobs in Fort Smith, Arkansas, with the pay each posting states. Updated every day."
 ---
 
 # LPN and LVN Jobs in Fort Smith, AR (2027)
 
-**12 open LPN and LVN jobs in Fort Smith, AR, are on this list. Updated Dec 29, 2026.** It holds some of each state's jobs: [all of them in Arkansas, with filters](https://nursingjobs.now/occupations/licensed-practical-nurse/arkansas?utm_source=github&utm_medium=lpn-jobs-list).
+**11 open LPN and LVN jobs in Fort Smith, AR, are on this list. Updated Dec 29, 2026.** It holds some of each state's jobs: [all of them in Arkansas, with filters](https://nursingjobs.now/occupations/licensed-practical-nurse/arkansas?utm_source=github&utm_medium=lpn-jobs-list).
 
 "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
 
@@ -18,7 +18,6 @@ description: "12 open LPN and LVN jobs in Fort Smith, Arkansas, with the pay eac
 | Mercy | [LPN - 79th St Clinic](https://nursingjobs.now/jobs/mercy/lpn-79th-st-clinic?utm_source=github&utm_medium=lpn-jobs-list) |  | Dec 17 |
 | Mercy | [LPN - Palliative Care Clinic](https://nursingjobs.now/jobs/mercy/lpn-palliative-care-clinic?utm_source=github&utm_medium=lpn-jobs-list) |  | Dec 15 |
 | Mercy | [Licensed Practical Nurse - Mansfield Clinic](https://nursingjobs.now/jobs/mercy/licensed-practical-nurse-mansfield-clinic?utm_source=github&utm_medium=lpn-jobs-list) |  | Dec 11 |
-| Mercy | [LPN - ICU Stepdown (3300) Days](https://nursingjobs.now/jobs/mercy/lpn-icu-stepdown-3300-days?utm_source=github&utm_medium=lpn-jobs-list) |  | Dec 10 |
 | Mercy | [LPN - ICU Stepdown (3300) Nights](https://nursingjobs.now/jobs/mercy/lpn-icu-stepdown-3300-nights?utm_source=github&utm_medium=lpn-jobs-list) |  | Dec 10 |
 | Mercy | [Licensed Practical Nurse - OBGYN Clinic](https://nursingjobs.now/jobs/mercy/licensed-practical-nurse-obgyn-clinic?utm_source=github&utm_medium=lpn-jobs-list) |  | Dec 1 |
 | Mercy | [LPN - Podiatry](https://nursingjobs.now/jobs/mercy/lpn-podiatry?utm_source=github&utm_medium=lpn-jobs-list) |  | Nov 30 |

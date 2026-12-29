@@ -1,6 +1,6 @@
 ---
 title: "LPN and LVN Jobs in West Virginia (2027)"
-description: "181 open LPN and LVN jobs in West Virginia, at Maxim Healthcare Services, UnitedHealth Group, WVU Medicine and others, with the pay each posting states. Updated every day."
+description: "181 open LPN and LVN jobs in West Virginia, at Maxim Healthcare Services, WVU Medicine, Marshall Health Network and others, with the pay each posting states. Updated every day."
 ---
 
 # LPN and LVN Jobs in West Virginia (2027)

@@ -1,6 +1,6 @@
 ---
 title: "LPN and LVN Jobs in Wyoming (2027)"
-description: "24 open LPN and LVN jobs in Wyoming, at Triage Staffing, OneStaff Medical, Campbell County Health and others, with the pay each posting states. Updated every day."
+description: "24 open LPN and LVN jobs in Wyoming, at Triage Staffing, Campbell County Health, Cody Regional Health and others, with the pay each posting states. Updated every day."
 ---
 
 # LPN and LVN Jobs in Wyoming (2027)

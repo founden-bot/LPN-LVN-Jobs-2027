@@ -1,6 +1,6 @@
 ---
 title: "LPN and LVN Jobs in Massachusetts (2027)"
-description: "309 open LPN and LVN jobs in Massachusetts, at Maxim Healthcare Services, Venture Community Services, Benchmark Senior Living and others, with the pay each posting states. Updated every day."
+description: "309 open LPN and LVN jobs in Massachusetts, at Maxim Healthcare Services, Benchmark Senior Living, Life Care Centers of America and others, with the pay each posting states. Updated every day."
 ---
 
 # LPN and LVN Jobs in Massachusetts (2027)
@@ -18,6 +18,7 @@ By city: [Worcester](../cities/worcester-ma.md) (5)
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
 | Maxim Healthcare Services | [LPN Homecare](https://nursingjobs.now/jobs/maxim-healthcare-services/lpn-homecare?utm_source=github&utm_medium=lpn-jobs-list) | Chicopee, Hampden and 2 more, MA |  | Dec 29 |
+| Maxim Healthcare Services | [LPN Homecare - Turner Falls](https://nursingjobs.now/jobs/maxim-healthcare-services/lpn-homecare-turner-falls?utm_source=github&utm_medium=lpn-jobs-list) | Montague, MA | $39-42/hr | Dec 29 |
 | Sunrise Senior Living | [LPN Med Care Manager](https://nursingjobs.now/jobs/sunrise-senior-living/lpn-med-care-manager?utm_source=github&utm_medium=lpn-jobs-list) | Wayland, Peabody and 2 more, MA |  | Dec 28 |
 | UnitedHealth Group | [Licensed Practical Nurse](https://nursingjobs.now/jobs/unitedhealth-group/licensed-practical-nurse?utm_source=github&utm_medium=lpn-jobs-list) | West Bridgewater and Needham, MA | $20-$44.77/hr | Dec 24 |
 | VitalCore Health Strategies | [Licensed Practical Nurse (LPN)](https://nursingjobs.now/jobs/vitalcore-health-strategies/licensed-practical-nurse-lpn?utm_source=github&utm_medium=lpn-jobs-list) | Norfolk, Bridgewater and 3 more, MA |  | Dec 22 |
@@ -31,7 +32,6 @@ By city: [Worcester](../cities/worcester-ma.md) (5)
 | TotalMed | [Travel LPN - Acute Care](https://nursingjobs.now/jobs/totalmed/travel-lpn-acute-care?utm_source=github&utm_medium=lpn-jobs-list) | Worcester, MA |  | Dec 29 |
 | TotalMed | [Travel LPN - Long-Term Care (LTC)](https://nursingjobs.now/jobs/totalmed/travel-lpn-long-term-care-ltc?utm_source=github&utm_medium=lpn-jobs-list) | Falmouth, MA | $718-$1,972/wk | Dec 29 |
 | Advantis Medical | [LPN Travel](https://nursingjobs.now/jobs/advantis-medical/lpn-travel?utm_source=github&utm_medium=lpn-jobs-list) | Braintree, MA | $1,026-$1,839/wk | Dec 29 |
-| Maxim Healthcare Services | [LPN Homecare - Turner Falls](https://nursingjobs.now/jobs/maxim-healthcare-services/lpn-homecare-turner-falls?utm_source=github&utm_medium=lpn-jobs-list) | Montague, MA | $39-42/hr | Dec 29 |
 | Life Care Centers of America | [LPN Licensed Practical Nurse](https://nursingjobs.now/jobs/life-care-centers-of-america/lpn-licensed-practical-nurse?utm_source=github&utm_medium=lpn-jobs-list) | Acton, Stoneham and 11 more, MA |  | Dec 28 |
 | Sono Bello | [Licensed Practical Nurse](https://nursingjobs.now/jobs/sono-bello/licensed-practical-nurse?utm_source=github&utm_medium=lpn-jobs-list) | Boston, MA |  | Dec 28 |
 | Monarch Communities | [Wellness Nurse (LPN) Per-Diem](https://nursingjobs.now/jobs/monarch-communities/wellness-nurse-lpn-per-diem?utm_source=github&utm_medium=lpn-jobs-list) | Beverly, MA | $32-$41/hr | Dec 28 |

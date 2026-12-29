@@ -13,7 +13,7 @@ Jobs whose page takes you straight to the application come first, then the newes
 
 By city: [Brainerd](../cities/brainerd-mn.md) (6), [Pine River](../cities/pine-river-mn.md) (5)
 
-**408 open in Minnesota. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $29.18 and $32.06, with $30.10 in the middle. The 47 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/licensed-practical-nurse/minnesota?utm_source=github&utm_medium=lpn-jobs-list).
+**408 open in Minnesota. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $29.18 and $32.06, with $30.10 in the middle. The 48 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/licensed-practical-nurse/minnesota?utm_source=github&utm_medium=lpn-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -24,7 +24,8 @@ By city: [Brainerd](../cities/brainerd-mn.md) (6), [Pine River](../cities/pine-r
 | Sanford Health | [LPN - Licensed Practical Nurse - PRN - Woodland](https://nursingjobs.now/jobs/sanford-health/lpn-licensed-practical-nurse-prn-woodland?utm_source=github&utm_medium=lpn-jobs-list) | Brainerd, MN | $29.00 - $36.00/hour | Dec 16 |
 | Sanford Health | [LPN - Licensed Practical Nurse - PT Days - Woodland](https://nursingjobs.now/jobs/sanford-health/lpn-licensed-practical-nurse-pt-days-woodland?utm_source=github&utm_medium=lpn-jobs-list) | Brainerd, MN | $29.00 - $36.00/hour | Dec 16 |
 | Sanford Health | [LPN - Licensed Practical Nurse - PT Straight Weekend Nights - Woodland](https://nursingjobs.now/jobs/sanford-health/lpn-licensed-practical-nurse-pt-straight-weekend-nights-woodland?utm_source=github&utm_medium=lpn-jobs-list) | Brainerd, MN | $29.00 - $36.00/hour | Dec 16 |
-| Avera Health | [Licensed Practical Nurse (LPN) / Clinic](https://nursingjobs.now/jobs/avera-health/licensed-practical-nurse-lpn-clinic?utm_source=github&utm_medium=lpn-jobs-list) | Marshall, MN | $23.09-$33.28 per hour | Nov 30 |
+| Sanford Health | [LPN or Certified Medical Assistant, Float - Internal Medicine Clinic](https://nursingjobs.now/jobs/sanford-health/lpn-or-certified-medical-assistant-float-internal-medicine-clinic?utm_source=github&utm_medium=lpn-jobs-list) | Thief River Falls, MN | $21.78 - $32.74/hour | Nov 12 |
+| Sanford Health | [LPN - Detroit Lakes Internal Medicine Clinic](https://nursingjobs.now/jobs/sanford-health/lpn-detroit-lakes-internal-medicine-clinic?utm_source=github&utm_medium=lpn-jobs-list) | Detroit Lakes, MN | $21.00 - $29.50/hour | Sep 11 |
 | TotalMed | [Travel LPN - Long-Term Care (LTC)](https://nursingjobs.now/jobs/totalmed/travel-lpn-long-term-care-ltc?utm_source=github&utm_medium=lpn-jobs-list) | Pine River, Cook and 3 more, MN | $718-$1,972/wk | Dec 29 |
 | StoryPoint | [Licensed Practical Nurse](https://nursingjobs.now/jobs/storypoint/licensed-practical-nurse?utm_source=github&utm_medium=lpn-jobs-list) | Oakdale and Eagan, MN |  | Dec 29 |
 | Advantis Medical | [LPN Travel](https://nursingjobs.now/jobs/advantis-medical/lpn-travel?utm_source=github&utm_medium=lpn-jobs-list) | North Branch, Pierz and 8 more, MN | $1,026-$1,839/wk | Dec 29 |

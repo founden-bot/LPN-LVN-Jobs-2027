@@ -1,6 +1,6 @@
 ---
 title: "LPN and LVN Jobs in Kentucky (2027)"
-description: "179 open LPN and LVN jobs in Kentucky, at Maxim Healthcare Services, Ephraim McDowell Health, PACS Group and others, with the pay each posting states. Updated every day."
+description: "179 open LPN and LVN jobs in Kentucky, at Maxim Healthcare Services, PACS Group, Supplemental Health Care and others, with the pay each posting states. Updated every day."
 ---
 
 # LPN and LVN Jobs in Kentucky (2027)
@@ -20,7 +20,6 @@ By city: [Louisville](../cities/louisville-ky.md) (18), [Elizabethtown](../citie
 | Maxim Healthcare Services | [LPN Homecare](https://nursingjobs.now/jobs/maxim-healthcare-services/lpn-homecare?utm_source=github&utm_medium=lpn-jobs-list) | Hopkinsville and Mayfield, KY |  | Dec 29 |
 | UnitedHealth Group | [Licensed Practical Nurse - LPN (Home Health)](https://nursingjobs.now/jobs/unitedhealth-group/licensed-practical-nurse-lpn-home-health?utm_source=github&utm_medium=lpn-jobs-list) | Crestview Hills, KY | $22.39-$35.45/hr | Dec 28 |
 | Maxim Healthcare Services | [Licensed Practical Nurse - Homecare](https://nursingjobs.now/jobs/maxim-healthcare-services/licensed-practical-nurse-homecare?utm_source=github&utm_medium=lpn-jobs-list) | Hodgenville, KY | $24-$35/hr | Dec 24 |
-| Sevita | [Licensed Practical Nurse](https://nursingjobs.now/jobs/sevita/licensed-practical-nurse?utm_source=github&utm_medium=lpn-jobs-list) | Lexington and Dawson Springs, KY |  | Dec 22 |
 | Maxim Healthcare Services | [LPN 1x1 Skilled Nursing](https://nursingjobs.now/jobs/maxim-healthcare-services/lpn-1x1-skilled-nursing?utm_source=github&utm_medium=lpn-jobs-list) | Lexington, KY | $28-33/hr | Dec 19 |
 | Maxim Healthcare Services | [LPN Homecare Nursing](https://nursingjobs.now/jobs/maxim-healthcare-services/lpn-homecare-nursing?utm_source=github&utm_medium=lpn-jobs-list) | Frankfort, KY | $28-33/hr | Dec 19 |
 | Maxim Healthcare Services | [LPN Private Duty Nursing](https://nursingjobs.now/jobs/maxim-healthcare-services/lpn-private-duty-nursing?utm_source=github&utm_medium=lpn-jobs-list) | Georgetown and Louisa, KY | $24-$42/hr | Dec 19 |
@@ -71,6 +70,7 @@ By city: [Louisville](../cities/louisville-ky.md) (18), [Elizabethtown](../citie
 | OneStaff Medical | [Travel Licensed Practical Nurse LPN Medical Surgical - Louisville, KY](https://nursingjobs.now/jobs/onestaff-medical/travel-licensed-practical-nurse-lpn-medical-surgical-louisville-ky?utm_source=github&utm_medium=lpn-jobs-list) | Louisville, KY | $1336.61/wk | Dec 22 |
 | Trustaff | [Travel LPN/LVN - Louisville, KY](https://nursingjobs.now/jobs/trustaff/travel-lpn-lvn-louisville-ky?utm_source=github&utm_medium=lpn-jobs-list) | Louisville, KY | $1,393/wk | Dec 22 |
 | LifePoint Health | [Behavioral Health Licensed Practical Nurse (LPN) Transfer Center (Remote)](https://nursingjobs.now/jobs/lifepoint-health/behavioral-health-licensed-practical-nurse-lpn-transfer-center-remote?utm_source=github&utm_medium=lpn-jobs-list) | Louisville, KY |  | Dec 22 |
+| Sevita | [Licensed Practical Nurse](https://nursingjobs.now/jobs/sevita/licensed-practical-nurse?utm_source=github&utm_medium=lpn-jobs-list) | Lexington and Dawson Springs, KY |  | Dec 22 |
 | PACS Group | [LPN - Full Time](https://nursingjobs.now/jobs/pacs-group/lpn-full-time?utm_source=github&utm_medium=lpn-jobs-list) | Lexington, KY |  | Dec 22 |
 | PACS Group | [LPN Fulltime](https://nursingjobs.now/jobs/pacs-group/lpn-fulltime?utm_source=github&utm_medium=lpn-jobs-list) | Louisville, KY | $31.00 Hourly | Dec 22 |
 | Triage Staffing | [Travel Licensed Practical/Vocational Nurse LPN/LVN - Louisville, KY](https://nursingjobs.now/jobs/triage-staffing/travel-licensed-practical-vocational-nurse-lpn-lvn-louisville-ky?utm_source=github&utm_medium=lpn-jobs-list) | Louisville, KY | $1,235-$1,237/wk | Dec 22 |

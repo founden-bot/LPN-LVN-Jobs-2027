@@ -1,6 +1,6 @@
 ---
 title: "LPN and LVN Jobs in New Hampshire (2027)"
-description: "90 open LPN and LVN jobs in New Hampshire, at SolutionHealth, Benchmark Senior Living, Acadia Healthcare and others, with the pay each posting states. Updated every day."
+description: "90 open LPN and LVN jobs in New Hampshire, at Benchmark Senior Living, Acadia Healthcare, SolutionHealth and others, with the pay each posting states. Updated every day."
 ---
 
 # LPN and LVN Jobs in New Hampshire (2027)
@@ -18,7 +18,6 @@ By city: [Claremont](../cities/claremont-nh.md) (10)
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
 | BAYADA Home Health Care | [Licensed Practical Nurse- Home Health](https://nursingjobs.now/jobs/bayada/licensed-practical-nurse-home-health?utm_source=github&utm_medium=lpn-jobs-list) | Manchester, NH |  | Dec 23 |
-| Sevita | [Licensed Practical Nurse](https://nursingjobs.now/jobs/sevita/licensed-practical-nurse?utm_source=github&utm_medium=lpn-jobs-list) | Chichester, NH |  | Dec 22 |
 | TotalMed | [Travel LPN - Long-Term Care (LTC)](https://nursingjobs.now/jobs/totalmed/travel-lpn-long-term-care-ltc?utm_source=github&utm_medium=lpn-jobs-list) | Unity, NH | $718-$1,972/wk | Dec 29 |
 | Advantis Medical | [LPN Travel](https://nursingjobs.now/jobs/advantis-medical/lpn-travel?utm_source=github&utm_medium=lpn-jobs-list) | Claremont, NH | $1,026-$1,839/wk | Dec 29 |
 | ARMStaffing | [Travel LPN LTC - Claremont, NH - $1469 Est. Wkly - Claremont, NH](https://nursingjobs.now/jobs/armstaffing/travel-lpn-ltc-claremont-nh-1469-est-wkly-claremont-nh?utm_source=github&utm_medium=lpn-jobs-list) | Claremont, NH | $1469.8/wk | Dec 29 |
@@ -39,6 +38,7 @@ By city: [Claremont](../cities/claremont-nh.md) (10)
 | TotalMed | [Travel LPN - Home Health](https://nursingjobs.now/jobs/totalmed/travel-lpn-home-health?utm_source=github&utm_medium=lpn-jobs-list) | Somersworth, NH | $1,365-$1,950/wk | Dec 23 |
 | BAYADA Home Health Care | [LPN- Licensed Practical Nurse](https://nursingjobs.now/jobs/bayada/lpn-licensed-practical-nurse?utm_source=github&utm_medium=lpn-jobs-list) | Nashua, Laconia and 2 more, NH |  | Dec 22 |
 | Supplemental Health Care | [Travel Home Health Nurse - LPN /LVN - Somersworth, NH](https://nursingjobs.now/jobs/supplemental-healthcare/travel-home-health-nurse-lpn-lvn-somersworth-nh?utm_source=github&utm_medium=lpn-jobs-list) | Somersworth, NH | $1496-$1643/wk | Dec 22 |
+| Sevita | [Licensed Practical Nurse](https://nursingjobs.now/jobs/sevita/licensed-practical-nurse?utm_source=github&utm_medium=lpn-jobs-list) | Chichester, NH |  | Dec 22 |
 | Covenant Health (New England) | [LPN](https://nursingjobs.now/jobs/covenant-health-new-england/lpn?utm_source=github&utm_medium=lpn-jobs-list) | Milford and Nashua, NH |  | Dec 21 |
 | SolutionHealth | [Medical Assistant / LPN - Family Medicine Londonderry - Full Time](https://nursingjobs.now/jobs/solutionhealth/medical-assistant-lpn-family-medicine-londonderry-full-time?utm_source=github&utm_medium=lpn-jobs-list) | Londonderry, NH |  | Dec 21 |
 | Triage Staffing | [Travel Licensed Practical/Vocational Nurse LPN/LVN - Berlin, NH](https://nursingjobs.now/jobs/triage-staffing/travel-licensed-practical-vocational-nurse-lpn-lvn-berlin-nh?utm_source=github&utm_medium=lpn-jobs-list) | Berlin, NH | $1900/wk | Dec 20 |

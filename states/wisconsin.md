@@ -13,7 +13,7 @@ Jobs whose page takes you straight to the application come first, then the newes
 
 By city: [Appleton](../cities/appleton-wi.md) (7)
 
-**350 open in Wisconsin. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $30.12 and $35.13, with $32.44 in the middle. The 51 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/licensed-practical-nurse/wisconsin?utm_source=github&utm_medium=lpn-jobs-list).
+**350 open in Wisconsin. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $30.12 and $35.13, with $32.44 in the middle. The 49 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/licensed-practical-nurse/wisconsin?utm_source=github&utm_medium=lpn-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -23,10 +23,8 @@ By city: [Appleton](../cities/appleton-wi.md) (7)
 | Maxim Healthcare Services | [LPN Homecare - Veteran Patient](https://nursingjobs.now/jobs/maxim-healthcare-services/lpn-homecare-veteran-patient?utm_source=github&utm_medium=lpn-jobs-list) | Waupun, WI | $35 - $40 / hour | Dec 18 |
 | Maxim Healthcare Services | [Homecare Nurse (LPN)](https://nursingjobs.now/jobs/maxim-healthcare-services/homecare-nurse-lpn?utm_source=github&utm_medium=lpn-jobs-list) | Appleton, Wauwatosa and 5 more, WI | $32-$40/hr | Dec 10 |
 | ThedaCare | [Licensed Practical Nurse](https://nursingjobs.now/jobs/thedacare/licensed-practical-nurse?utm_source=github&utm_medium=lpn-jobs-list) | Appleton, WI |  | Dec 10 |
-| ThedaCare | [LPN, Emergency Room](https://nursingjobs.now/jobs/thedacare/lpn-emergency-room?utm_source=github&utm_medium=lpn-jobs-list) | Neenah, WI |  | Nov 11 |
 | ThedaCare | [Licensed Practical Nurse- Oncology](https://nursingjobs.now/jobs/thedacare/licensed-practical-nurse-oncology?utm_source=github&utm_medium=lpn-jobs-list) | Appleton, WI |  | Nov 9 |
 | ThedaCare | [LPN - Inpatient Cardiac - Very Part Time](https://nursingjobs.now/jobs/thedacare/lpn-inpatient-cardiac-very-part-time?utm_source=github&utm_medium=lpn-jobs-list) | Appleton, WI |  | Nov 3 |
-| ThedaCare | [Trauma ER - LPN](https://nursingjobs.now/jobs/thedacare/trauma-er-lpn?utm_source=github&utm_medium=lpn-jobs-list) | Neenah, WI |  | Oct 14 |
 | Burnett Medical Center | [Licensed Practical Nurse](https://nursingjobs.now/jobs/burnett-medical-center/licensed-practical-nurse?utm_source=github&utm_medium=lpn-jobs-list) | Grantsburg, WI |  | Oct 1 |
 | ThedaCare | [LPN - CMA - Family Practice](https://nursingjobs.now/jobs/thedacare/lpn-cma-family-practice?utm_source=github&utm_medium=lpn-jobs-list) | Shawano, WI |  | Oct 1 |
 | ThedaCare | [Long Term Care LPN - Float Pool](https://nursingjobs.now/jobs/thedacare/long-term-care-lpn-float-pool?utm_source=github&utm_medium=lpn-jobs-list) | Berlin, WI |  | Sep 30 |

@@ -1,6 +1,6 @@
 ---
 title: "LPN and LVN Jobs in Maine (2027)"
-description: "50 open LPN and LVN jobs in Maine, at Nursa, OneStaff Medical, Benchmark Senior Living and others, with the pay each posting states. Updated every day."
+description: "50 open LPN and LVN jobs in Maine, at Benchmark Senior Living, OneStaff Medical, Acadia Healthcare and others, with the pay each posting states. Updated every day."
 ---
 
 # LPN and LVN Jobs in Maine (2027)

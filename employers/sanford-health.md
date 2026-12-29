@@ -5,7 +5,7 @@ description: "Open LPN and LVN jobs at Sanford Health, with the pay each posting
 
 # Sanford Health: LPN and LVN jobs (2027)
 
-**28 open LPN and LVN jobs at Sanford Health, from its own job site. Updated Dec 29, 2026.** [Sanford Health on NursingJobs.Now](https://nursingjobs.now/employers/sanford-health?utm_source=github&utm_medium=lpn-jobs-list) has all of its jobs.
+**31 open LPN and LVN jobs at Sanford Health, from its own job site. Updated Dec 29, 2026.** [Sanford Health on NursingJobs.Now](https://nursingjobs.now/employers/sanford-health?utm_source=github&utm_medium=lpn-jobs-list) has all of its jobs.
 
 "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
 
@@ -29,8 +29,11 @@ description: "Open LPN and LVN jobs at Sanford Health, with the pay each posting
 | [LPN - Licensed Practical Nurse](https://nursingjobs.now/jobs/sanford-health/lpn-licensed-practical-nurse?utm_source=github&utm_medium=lpn-jobs-list) | West Union, IA | $24.00 - $36.00/hour | Dec 2 |
 | [LPN - Licensed Practical Nurse - 32nd & Ellis Family Medicine Clinic - FT Days](https://nursingjobs.now/jobs/sanford-health/lpn-licensed-practical-nurse-32nd-ellis-family-medicine-clinic-ft-days?utm_source=github&utm_medium=lpn-jobs-list) | Sioux Falls, SD | $21.75 - $29.50/hour | Nov 17 |
 | [LPN - Licensed Practical Nurse - PT Nights - St. Luke's Village](https://nursingjobs.now/jobs/sanford-health/lpn-licensed-practical-nurse-pt-nights-st-luke-s-village?utm_source=github&utm_medium=lpn-jobs-list) | Kearney, NE | $24.75 - $36.00/hour | Nov 17 |
+| [LPN or Certified Medical Assistant, Float - Internal Medicine Clinic](https://nursingjobs.now/jobs/sanford-health/lpn-or-certified-medical-assistant-float-internal-medicine-clinic?utm_source=github&utm_medium=lpn-jobs-list) | Thief River Falls, MN | $21.78 - $32.74/hour | Nov 12 |
 | [LPN - Pediatric Veterans Square Clinic](https://nursingjobs.now/jobs/sanford-health/lpn-pediatric-veterans-square-clinic?utm_source=github&utm_medium=lpn-jobs-list) | Fargo, ND | $21.00 - $29.50/hour | Oct 28 |
 | [LPN Long Term Care (LTC) - PT Nights](https://nursingjobs.now/jobs/sanford-health/lpn-long-term-care-ltc-pt-nights?utm_source=github&utm_medium=lpn-jobs-list) | Atkinson, NE | $30.00 - $36.00/hour | Oct 15 |
+| [LPN - Detroit Lakes Internal Medicine Clinic](https://nursingjobs.now/jobs/sanford-health/lpn-detroit-lakes-internal-medicine-clinic?utm_source=github&utm_medium=lpn-jobs-list) | Detroit Lakes, MN | $21.00 - $29.50/hour | Sep 11 |
+| [Licensed Practical Nurse - LPN - Gastroenterology Clinic](https://nursingjobs.now/jobs/sanford-health/licensed-practical-nurse-lpn-gastroenterology-clinic?utm_source=github&utm_medium=lpn-jobs-list) | Sioux Falls, SD | $21.75 - $29.50/hour | Jul 28 |
 | [LPN - Dermatology Clinic](https://nursingjobs.now/jobs/sanford-health/lpn-dermatology-clinic?utm_source=github&utm_medium=lpn-jobs-list) | Fargo, ND | $21.00 - $29.50/hour | Dec 28 |
 | [LPN - Licensed Practical Nurse - Dialysis - Worthington Medical Center - Full Time](https://nursingjobs.now/jobs/sanford-health/lpn-licensed-practical-nurse-dialysis-worthington-medical-center-full-time?utm_source=github&utm_medium=lpn-jobs-list) | Worthington, MN | $23.11 - $30.04/hour | Dec 28 |
 | [LPN - Women's & Children's - PT Varied](https://nursingjobs.now/jobs/sanford-health/lpn-women-s-children-s-pt-varied?utm_source=github&utm_medium=lpn-jobs-list) | Bemidji, MN |  | Dec 28 |

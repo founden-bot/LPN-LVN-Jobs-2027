@@ -1,6 +1,6 @@
 ---
 title: "LPN and LVN Jobs in California (2027)"
-description: "738 open LPN and LVN jobs in California, at Maxim Healthcare Services, Nursa, PACS Group and others, with the pay each posting states. Updated every day."
+description: "738 open LPN and LVN jobs in California, at Maxim Healthcare Services, PACS Group, Kaiser Permanente and others, with the pay each posting states. Updated every day."
 ---
 
 # LPN and LVN Jobs in California (2027)
@@ -13,12 +13,14 @@ Jobs whose page takes you straight to the application come first, then the newes
 
 By city: [Los Angeles](../cities/los-angeles-ca.md) (6)
 
-**738 open in California. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $33.50 and $42.50, with $37.85 in the middle. The 61 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/licensed-practical-nurse/california?utm_source=github&utm_medium=lpn-jobs-list).
+**738 open in California. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $33.50 and $42.50, with $37.85 in the middle. The 62 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/licensed-practical-nurse/california?utm_source=github&utm_medium=lpn-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
 | Maxim Healthcare Services | [Licensed Vocational Nurse (LVN)](https://nursingjobs.now/jobs/maxim-healthcare-services/licensed-vocational-nurse-lvn?utm_source=github&utm_medium=lpn-jobs-list) | Menifee and Carlsbad, CA | $29-$36/hr | Dec 29 |
 | Maxim Healthcare Services | [LVN Homecare](https://nursingjobs.now/jobs/maxim-healthcare-services/lvn-homecare?utm_source=github&utm_medium=lpn-jobs-list) | Monterey, Sanger and 4 more, CA | $28-$50/hr | Dec 29 |
+| Maxim Healthcare Services | [LVN Homecare - NOC](https://nursingjobs.now/jobs/maxim-healthcare-services/lvn-homecare-noc?utm_source=github&utm_medium=lpn-jobs-list) | Monterey, CA | $35 - $50 / per hour | Dec 29 |
+| Maxim Healthcare Services | [LVN/LPN - Homecare](https://nursingjobs.now/jobs/maxim-healthcare-services/lvn-lpn-homecare?utm_source=github&utm_medium=lpn-jobs-list) | Murrieta, CA | $30 - $36 / Per Hour | Dec 29 |
 | Maxim Healthcare Services | [Peds Homecare LVN](https://nursingjobs.now/jobs/maxim-healthcare-services/peds-homecare-lvn?utm_source=github&utm_medium=lpn-jobs-list) | Merced, CA | $38- $40 Per Hour | Dec 25 |
 | Maxim Healthcare Services | [LVN Home Health. Part- and Full-Time Shift Care](https://nursingjobs.now/jobs/maxim-healthcare-services/lvn-home-health-part-and-full-time-shift-care?utm_source=github&utm_medium=lpn-jobs-list) | Mission Viejo, CA | $ 28 - $ 35 / hour | Dec 22 |
 | Maxim Healthcare Services | [LVN Homecare - Full time](https://nursingjobs.now/jobs/maxim-healthcare-services/lvn-homecare-full-time?utm_source=github&utm_medium=lpn-jobs-list) | Palmdale, CA | $28 - $30 / hour | Dec 22 |
@@ -42,7 +44,6 @@ By city: [Los Angeles](../cities/los-angeles-ca.md) (6)
 | Maxim Healthcare Services | [LVN - Afternoons Home Health](https://nursingjobs.now/jobs/maxim-healthcare-services/lvn-afternoons-home-health?utm_source=github&utm_medium=lpn-jobs-list) | Placentia, CA | $33 - $34/hour | Dec 7 |
 | TotalMed | [Travel LPN - Long-Term Care (LTC)](https://nursingjobs.now/jobs/totalmed/travel-lpn-long-term-care-ltc?utm_source=github&utm_medium=lpn-jobs-list) | South Lake Tahoe and Alturas, CA | $718-$1,972/wk | Dec 29 |
 | Advantis Medical | [LPN Travel](https://nursingjobs.now/jobs/advantis-medical/lpn-travel?utm_source=github&utm_medium=lpn-jobs-list) | Quincy and Montebello, CA | $1,026-$1,839/wk | Dec 29 |
-| Maxim Healthcare Services | [LVN Homecare - NOC](https://nursingjobs.now/jobs/maxim-healthcare-services/lvn-homecare-noc?utm_source=github&utm_medium=lpn-jobs-list) | Monterey, CA | $35 - $50 / per hour | Dec 29 |
 | Nursa | [Per Diem Licensed Practical Nurse LPN - Skilled Nursing $36.41 per hour - Oceanside, CA](https://nursingjobs.now/jobs/nursa/per-diem-licensed-practical-nurse-lpn-skilled-nursing-36-41-per-hour-oceanside-ca?utm_source=github&utm_medium=lpn-jobs-list) | Oceanside, CA | $36.41/hr | Dec 29 |
 | Mission Community Hospital | [LVN Case Manager](https://nursingjobs.now/jobs/mission-community-hospital/lvn-case-manager?utm_source=github&utm_medium=lpn-jobs-list) | Los Angeles, CA | $38-$41/hr | Dec 28 |
 | Pulse Healthcare Services | [Licensed Practical Nurse, LTC](https://nursingjobs.now/jobs/pulse-healthcare-services/licensed-practical-nurse-ltc?utm_source=github&utm_medium=lpn-jobs-list) | South Lake Tahoe, CA |  | Dec 28 |

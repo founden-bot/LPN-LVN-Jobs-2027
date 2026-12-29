@@ -1,6 +1,6 @@
 ---
 title: "LPN and LVN Jobs in Idaho (2027)"
-description: "42 open LPN and LVN jobs in Idaho, at Ardent Health, Life Care Centers of America, Prime Time Healthcare and others, with the pay each posting states. Updated every day."
+description: "42 open LPN and LVN jobs in Idaho, at Ardent Health, Life Care Centers of America, Family Health Services and others, with the pay each posting states. Updated every day."
 ---
 
 # LPN and LVN Jobs in Idaho (2027)
@@ -17,10 +17,10 @@ By city: [Boise](../cities/boise-id.md) (7), [Coeur d'Alene](../cities/coeur-d-a
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| Life Care Centers of America | [Unit Care Coordinator (Licensed Practical Nurse/LPN)](https://nursingjobs.now/jobs/life-care-centers-of-america/unit-care-coordinator-licensed-practical-nurse-lpn?utm_source=github&utm_medium=lpn-jobs-list) | Post Falls, ID |  | Dec 28 |
 | Life Care Centers of America | [LPN Licensed Practical Nurse](https://nursingjobs.now/jobs/life-care-centers-of-america/lpn-licensed-practical-nurse?utm_source=github&utm_medium=lpn-jobs-list) | Boise, Coeur d'Alene and 3 more, ID |  | Dec 28 |
 | Supplemental Health Care | [Travel Lpn/lvn – Correctional Setting - Kuna, ID](https://nursingjobs.now/jobs/supplemental-healthcare/travel-lpn-lvn-correctional-setting-kuna-id?utm_source=github&utm_medium=lpn-jobs-list) | Kuna, ID | $1411-$1541/wk | Dec 28 |
 | Encompass Health | [LPN/LVN](https://nursingjobs.now/jobs/encompass-health/lpn-lvn?utm_source=github&utm_medium=lpn-jobs-list) | Boise, ID |  | Dec 28 |
+| Life Care Centers of America | [Unit Care Coordinator (Licensed Practical Nurse/LPN)](https://nursingjobs.now/jobs/life-care-centers-of-america/unit-care-coordinator-licensed-practical-nurse-lpn?utm_source=github&utm_medium=lpn-jobs-list) | Post Falls, ID |  | Dec 28 |
 | Caregiver, Inc. | [Registered/Licensed Practical Nurse](https://nursingjobs.now/jobs/caregiver-inc/registered-licensed-practical-nurse?utm_source=github&utm_medium=lpn-jobs-list) | Boise, ID | $55000-$75000/yr | Dec 25 |
 | Prime Time Healthcare | [Travel LPN LTC - Post Falls, ID](https://nursingjobs.now/jobs/prime-time-healthcare/travel-lpn-ltc-post-falls-id?utm_source=github&utm_medium=lpn-jobs-list) | Post Falls, ID | $1594.6-$1782.2/wk | Dec 25 |
 | PACS Group | [LPN](https://nursingjobs.now/jobs/pacs-group/lpn?utm_source=github&utm_medium=lpn-jobs-list) | Nampa, ID |  | Dec 24 |

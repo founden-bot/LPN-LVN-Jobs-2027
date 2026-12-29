@@ -1,11 +1,11 @@
 ---
 title: "LPN and LVN Jobs in Sioux Falls, SD (2027)"
-description: "13 open LPN and LVN jobs in Sioux Falls, South Dakota, with the pay each posting states. Updated every day."
+description: "14 open LPN and LVN jobs in Sioux Falls, South Dakota, with the pay each posting states. Updated every day."
 ---
 
 # LPN and LVN Jobs in Sioux Falls, SD (2027)
 
-**13 open LPN and LVN jobs in Sioux Falls, SD, are on this list. Updated Dec 29, 2026.** It holds some of each state's jobs: [all of them in South Dakota, with filters](https://nursingjobs.now/occupations/licensed-practical-nurse/south-dakota?utm_source=github&utm_medium=lpn-jobs-list).
+**14 open LPN and LVN jobs in Sioux Falls, SD, are on this list. Updated Dec 29, 2026.** It holds some of each state's jobs: [all of them in South Dakota, with filters](https://nursingjobs.now/occupations/licensed-practical-nurse/south-dakota?utm_source=github&utm_medium=lpn-jobs-list).
 
 "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
 
@@ -14,6 +14,7 @@ description: "13 open LPN and LVN jobs in Sioux Falls, South Dakota, with the pa
 | Employer | Job | Pay in the posting | Posted on |
 |---|---|---|---|
 | Sanford Health | [LPN - Licensed Practical Nurse - 32nd & Ellis Family Medicine Clinic - FT Days](https://nursingjobs.now/jobs/sanford-health/lpn-licensed-practical-nurse-32nd-ellis-family-medicine-clinic-ft-days?utm_source=github&utm_medium=lpn-jobs-list) | $21.75 - $29.50/hour | Nov 17 |
+| Sanford Health | [Licensed Practical Nurse - LPN - Gastroenterology Clinic](https://nursingjobs.now/jobs/sanford-health/licensed-practical-nurse-lpn-gastroenterology-clinic?utm_source=github&utm_medium=lpn-jobs-list) | $21.75 - $29.50/hour | Jul 28 |
 | TotalMed | [Travel LPN - Long-Term Care (LTC)](https://nursingjobs.now/jobs/totalmed/travel-lpn-long-term-care-ltc?utm_source=github&utm_medium=lpn-jobs-list) | $718-$1,972/wk | Dec 29 |
 | AMN Healthcare | [Licensed Practical Nurse -Medical Surgery](https://nursingjobs.now/jobs/amn-healthcare/licensed-practical-nurse-medical-surgery?utm_source=github&utm_medium=lpn-jobs-list) | $1,195-$2,238/wk | Dec 28 |
 | Cross Country Healthcare | [Travel Licensed Practical Nurse - Long Term Care - Sioux Falls, SD](https://nursingjobs.now/jobs/cross-country-healthcare/travel-licensed-practical-nurse-long-term-care-sioux-falls-sd?utm_source=github&utm_medium=lpn-jobs-list) | $1472/wk | Dec 28 |

@@ -1,6 +1,6 @@
 ---
 title: "LPN and LVN Jobs in Utah (2027)"
-description: "44 open LPN and LVN jobs in Utah, at Nursa, LifePoint Health, Maxim Healthcare Services and others, with the pay each posting states. Updated every day."
+description: "44 open LPN and LVN jobs in Utah, at Nursa, Maxim Healthcare Services, LifePoint Health and others, with the pay each posting states. Updated every day."
 ---
 
 # LPN and LVN Jobs in Utah (2027)
