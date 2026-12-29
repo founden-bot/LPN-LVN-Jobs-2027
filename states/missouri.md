@@ -1,6 +1,6 @@
 ---
 title: "LPN and LVN Jobs in Missouri (2027)"
-description: "507 open LPN and LVN jobs in Missouri, at Mercy, Maxim Healthcare Services, Presbyterian Manors of Mid-America and others, with the pay each posting states. Updated every day."
+description: "507 open LPN and LVN jobs in Missouri, at Mercy, Maxim Healthcare Services, Life Care Centers of America and others, with the pay each posting states. Updated every day."
 ---
 
 # LPN and LVN Jobs in Missouri (2027)

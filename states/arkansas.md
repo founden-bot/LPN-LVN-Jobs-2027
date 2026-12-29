@@ -1,6 +1,6 @@
 ---
 title: "LPN and LVN Jobs in Arkansas (2027)"
-description: "170 open LPN and LVN jobs in Arkansas, at Mercy, Baptist Memorial Health Care, StoneBridge Senior Living and others, with the pay each posting states. Updated every day."
+description: "170 open LPN and LVN jobs in Arkansas, at Mercy, Baptist Memorial Health Care, The Blossoms at West Dixon and others, with the pay each posting states. Updated every day."
 ---
 
 # LPN and LVN Jobs in Arkansas (2027)

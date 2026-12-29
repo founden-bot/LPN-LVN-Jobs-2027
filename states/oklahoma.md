@@ -1,6 +1,6 @@
 ---
 title: "LPN and LVN Jobs in Oklahoma (2027)"
-description: "200 open LPN and LVN jobs in Oklahoma, at Nursa, Supplemental Health Care, INTEGRIS Health and others, with the pay each posting states. Updated every day."
+description: "200 open LPN and LVN jobs in Oklahoma, at Supplemental Health Care, Nursa, INTEGRIS Health and others, with the pay each posting states. Updated every day."
 ---
 
 # LPN and LVN Jobs in Oklahoma (2027)

@@ -1,6 +1,6 @@
 ---
 title: "LPN and LVN Jobs in Washington (2027)"
-description: "218 open LPN and LVN jobs in Washington, at Nursa, State of Washington (Veterans Homes & State Hospitals), Maxim Healthcare Services and others, with the pay each posting states. Updated every day."
+description: "218 open LPN and LVN jobs in Washington, at Maxim Healthcare Services, Life Care Centers of America, Nursa and others, with the pay each posting states. Updated every day."
 ---
 
 # LPN and LVN Jobs in Washington (2027)

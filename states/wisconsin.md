@@ -1,6 +1,6 @@
 ---
 title: "LPN and LVN Jobs in Wisconsin (2027)"
-description: "350 open LPN and LVN jobs in Wisconsin, at ThedaCare, Maxim Healthcare Services, BioLife Plasma Services and others, with the pay each posting states. Updated every day."
+description: "350 open LPN and LVN jobs in Wisconsin, at ThedaCare, Maxim Healthcare Services, TotalMed and others, with the pay each posting states. Updated every day."
 ---
 
 # LPN and LVN Jobs in Wisconsin (2027)

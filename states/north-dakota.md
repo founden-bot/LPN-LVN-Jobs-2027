@@ -1,6 +1,6 @@
 ---
 title: "LPN and LVN Jobs in North Dakota (2027)"
-description: "137 open LPN and LVN jobs in North Dakota, at Sanford Health, Triage Staffing, Essentia Health and others, with the pay each posting states. Updated every day."
+description: "137 open LPN and LVN jobs in North Dakota, at Sanford Health, Prime Time Healthcare, Essentia Health and others, with the pay each posting states. Updated every day."
 ---
 
 # LPN and LVN Jobs in North Dakota (2027)
