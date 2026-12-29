@@ -1,6 +1,6 @@
 ---
 title: "LPN and LVN Jobs in Virginia (2027)"
-description: "430 open LPN and LVN jobs in Virginia, at Maxim Healthcare Services, Sentara Health, Riverside Health and others, with the pay each posting states. Updated every day."
+description: "430 open LPN and LVN jobs in Virginia, at Maxim Healthcare Services, Riverside Health, Sentara Health and others, with the pay each posting states. Updated every day."
 ---
 
 # LPN and LVN Jobs in Virginia (2027)

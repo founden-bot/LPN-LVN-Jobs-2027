@@ -1,6 +1,6 @@
 ---
 title: "LPN and LVN Jobs in Arizona (2027)"
-description: "172 open LPN and LVN jobs in Arizona, at Maxim Healthcare Services, UnitedHealth Group, Ironwood Cancer & Research Centers and others, with the pay each posting states. Updated every day."
+description: "172 open LPN and LVN jobs in Arizona, at Maxim Healthcare Services, UnitedHealth Group, Nursa and others, with the pay each posting states. Updated every day."
 ---
 
 # LPN and LVN Jobs in Arizona (2027)

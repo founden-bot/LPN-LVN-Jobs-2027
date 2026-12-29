@@ -11,9 +11,9 @@ Jobs whose page takes you straight to the application come first, then the newes
 
 [New LPN and LVN jobs in Louisiana by email, three times a week](https://nursingjobs.now/job-alerts?alert=licensed-practical-nurse%2Frole&state=LA&utm_source=github&utm_medium=lpn-jobs-list) · [All LPN and LVN jobs](../README.md) · [Other states](../README.md#by-state)
 
-By city: [Alexandria](../cities/alexandria-la.md) (20), [Baton Rouge](../cities/baton-rouge-la.md) (9), [New Orleans](../cities/new-orleans-la.md) (6), [Shreveport](../cities/shreveport-la.md) (5)
+By city: [Alexandria](../cities/alexandria-la.md) (20), [Baton Rouge](../cities/baton-rouge-la.md) (8), [New Orleans](../cities/new-orleans-la.md) (6), [Shreveport](../cities/shreveport-la.md) (5)
 
-**309 open in Louisiana. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $27.13 and $28.63, with $28.63 in the middle. The 71 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/licensed-practical-nurse/louisiana?utm_source=github&utm_medium=lpn-jobs-list).
+**309 open in Louisiana. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $27.13 and $28.63, with $28.63 in the middle. The 70 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/licensed-practical-nurse/louisiana?utm_source=github&utm_medium=lpn-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -34,7 +34,6 @@ By city: [Alexandria](../cities/alexandria-la.md) (20), [Baton Rouge](../cities/
 | UnitedHealth Group | [LPN Per Diem - Metairie](https://nursingjobs.now/jobs/unitedhealth-group/lpn-per-diem-metairie?utm_source=github&utm_medium=lpn-jobs-list) | Metairie, LA | $22.90 to $34.35 per hour | Dec 9 |
 | CHRISTUS Health | [LPN, Licensed Practical Nurse - Alexandria Specialty Cardiology - Alexandria, LA](https://nursingjobs.now/jobs/christus-health/lpn-licensed-practical-nurse-alexandria-specialty-cardiology-alexandria-la?utm_source=github&utm_medium=lpn-jobs-list) | Alexandria, LA |  | Dec 8 |
 | Ochsner Health | [LPN - Med/Surg 2 - Days](https://nursingjobs.now/jobs/ochsner-health/lpn-med-surg-2-days?utm_source=github&utm_medium=lpn-jobs-list) | Baton Rouge, LA |  | Dec 4 |
-| Ochsner Health | [LPN - Med/Surg (MT2) - Weekend Program - Days](https://nursingjobs.now/jobs/ochsner-health/lpn-med-surg-mt2-weekend-program-days?utm_source=github&utm_medium=lpn-jobs-list) | Baton Rouge, LA |  | Dec 4 |
 | CHRISTUS Health | [Licensed Practical Nurse Clinic - Specialty Oncology Hematology - Shreveport, LA](https://nursingjobs.now/jobs/christus-health/licensed-practical-nurse-clinic-specialty-oncology-hematology-shreveport-la?utm_source=github&utm_medium=lpn-jobs-list) | Shreveport, LA |  | Nov 11 |
 | CHRISTUS Health | [Licensed Practical Nurse - IMC Cardiovascular - Alexandria, LA](https://nursingjobs.now/jobs/christus-health/licensed-practical-nurse-imc-cardiovascular-alexandria-la?utm_source=github&utm_medium=lpn-jobs-list) | Alexandria, LA |  | Oct 30 |
 | Ochsner Health | [LPN - Med/Surg (MT3) - Days](https://nursingjobs.now/jobs/ochsner-health/lpn-med-surg-mt3-days?utm_source=github&utm_medium=lpn-jobs-list) | Baton Rouge, LA |  | Oct 27 |

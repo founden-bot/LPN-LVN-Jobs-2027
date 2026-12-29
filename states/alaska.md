@@ -1,6 +1,6 @@
 ---
 title: "LPN and LVN Jobs in Alaska (2027)"
-description: "36 open LPN and LVN jobs in Alaska, at Malone Healthcare, American Traveler, Providence and others, with the pay each posting states. Updated every day."
+description: "36 open LPN and LVN jobs in Alaska, at Providence, American Traveler, Malone Healthcare and others, with the pay each posting states. Updated every day."
 ---
 
 # LPN and LVN Jobs in Alaska (2027)
