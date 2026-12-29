@@ -9,7 +9,7 @@ Jobs whose page takes you straight to the application come first, then the newes
 
 "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
 
-[New LPN and LVN jobs in Tennessee by email, once a week](https://nursingjobs.now/job-alerts?alert=licensed-practical-nurse%2Frole&state=TN&utm_source=github&utm_medium=lpn-jobs-list) · [All LPN and LVN jobs](../README.md) · [Other states](../README.md#by-state)
+[New LPN and LVN jobs in Tennessee by email, three times a week](https://nursingjobs.now/job-alerts?alert=licensed-practical-nurse%2Frole&state=TN&utm_source=github&utm_medium=lpn-jobs-list) · [All LPN and LVN jobs](../README.md) · [Other states](../README.md#by-state)
 
 By city: [Memphis](../cities/memphis-tn.md) (13), [Chattanooga](../cities/chattanooga-tn.md) (8), [Nashville](../cities/nashville-tn.md) (6)
 

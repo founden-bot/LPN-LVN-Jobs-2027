@@ -87,7 +87,7 @@ Pay is the middle half of the hourly pay in the state's postings: a quarter pay 
 - [Free NCLEX-PN practice test, every answer explained](https://nursingjobs.now/nclex-pn-practice-test?utm_source=github&utm_medium=lpn-jobs-list)
 - [Employers that pay for nursing school](https://nursingjobs.now/tuition-reimbursement-and-student-loan-help?utm_source=github&utm_medium=lpn-jobs-list)
 - [The nurse license compact, state by state](https://nursingjobs.now/nurse-compact-states?utm_source=github&utm_medium=lpn-jobs-list)
-- [New jobs by email, once a week](https://nursingjobs.now/job-alerts?alert=licensed-practical-nurse%2Frole&utm_source=github&utm_medium=lpn-jobs-list)
+- [New jobs by email, three times a week](https://nursingjobs.now/job-alerts?alert=licensed-practical-nurse%2Frole&utm_source=github&utm_medium=lpn-jobs-list)
 - No real employer asks you to pay for a job, or to buy equipment with a check it sends you.
 
 ## Other lists

@@ -1,6 +1,6 @@
 ---
 title: "LPN and LVN Jobs in Nebraska (2027)"
-description: "163 open LPN and LVN jobs in Nebraska, at Sanford Health, Maxim Healthcare Services, Ventura MedStaff and others, with the pay each posting states. Updated every day."
+description: "163 open LPN and LVN jobs in Nebraska, at Sanford Health, Maxim Healthcare Services, Triage Staffing and others, with the pay each posting states. Updated every day."
 ---
 
 # LPN and LVN Jobs in Nebraska (2027)
@@ -9,7 +9,7 @@ Jobs whose page takes you straight to the application come first, then the newes
 
 "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
 
-[New LPN and LVN jobs in Nebraska by email, once a week](https://nursingjobs.now/job-alerts?alert=licensed-practical-nurse%2Frole&state=NE&utm_source=github&utm_medium=lpn-jobs-list) · [All LPN and LVN jobs](../README.md) · [Other states](../README.md#by-state)
+[New LPN and LVN jobs in Nebraska by email, three times a week](https://nursingjobs.now/job-alerts?alert=licensed-practical-nurse%2Frole&state=NE&utm_source=github&utm_medium=lpn-jobs-list) · [All LPN and LVN jobs](../README.md) · [Other states](../README.md#by-state)
 
 By city: [Omaha](../cities/omaha-ne.md) (13), [Lincoln](../cities/lincoln-ne.md) (5)
 

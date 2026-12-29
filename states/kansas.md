@@ -1,6 +1,6 @@
 ---
 title: "LPN and LVN Jobs in Kansas (2027)"
-description: "210 open LPN and LVN jobs in Kansas, at Maxim Healthcare Services, Phoenix Home Care and Hospice, Presbyterian Manors of Mid-America and others, with the pay each posting states. Updated every day."
+description: "210 open LPN and LVN jobs in Kansas, at Presbyterian Manors of Mid-America, Stormont Vail Health, Maxim Healthcare Services and others, with the pay each posting states. Updated every day."
 ---
 
 # LPN and LVN Jobs in Kansas (2027)
@@ -9,7 +9,7 @@ Jobs whose page takes you straight to the application come first, then the newes
 
 "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
 
-[New LPN and LVN jobs in Kansas by email, once a week](https://nursingjobs.now/job-alerts?alert=licensed-practical-nurse%2Frole&state=KS&utm_source=github&utm_medium=lpn-jobs-list) · [All LPN and LVN jobs](../README.md) · [Other states](../README.md#by-state)
+[New LPN and LVN jobs in Kansas by email, three times a week](https://nursingjobs.now/job-alerts?alert=licensed-practical-nurse%2Frole&state=KS&utm_source=github&utm_medium=lpn-jobs-list) · [All LPN and LVN jobs](../README.md) · [Other states](../README.md#by-state)
 
 By city: [Topeka](../cities/topeka-ks.md) (10), [Overland Park](../cities/overland-park-ks.md) (6)
 

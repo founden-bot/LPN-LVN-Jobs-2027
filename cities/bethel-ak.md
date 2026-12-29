@@ -9,7 +9,7 @@ description: "11 open LPN and LVN jobs in Bethel, Alaska, with the pay each post
 
 "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
 
-[This list in Alaska](../states/alaska.md) · [New ones by email, once a week](https://nursingjobs.now/job-alerts?alert=licensed-practical-nurse%2Frole&state=AK&utm_source=github&utm_medium=lpn-jobs-list) · [All LPN and LVN jobs](../README.md)
+[This list in Alaska](../states/alaska.md) · [New ones by email, three times a week](https://nursingjobs.now/job-alerts?alert=licensed-practical-nurse%2Frole&state=AK&utm_source=github&utm_medium=lpn-jobs-list) · [All LPN and LVN jobs](../README.md)
 
 | Employer | Job | Pay in the posting | Posted on |
 |---|---|---|---|

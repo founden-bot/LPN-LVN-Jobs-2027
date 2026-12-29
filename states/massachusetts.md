@@ -1,6 +1,6 @@
 ---
 title: "LPN and LVN Jobs in Massachusetts (2027)"
-description: "309 open LPN and LVN jobs in Massachusetts, at Maxim Healthcare Services, Venture Community Services, Life Care Centers of America and others, with the pay each posting states. Updated every day."
+description: "309 open LPN and LVN jobs in Massachusetts, at Maxim Healthcare Services, Venture Community Services, Benchmark Senior Living and others, with the pay each posting states. Updated every day."
 ---
 
 # LPN and LVN Jobs in Massachusetts (2027)
@@ -9,7 +9,7 @@ Jobs whose page takes you straight to the application come first, then the newes
 
 "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
 
-[New LPN and LVN jobs in Massachusetts by email, once a week](https://nursingjobs.now/job-alerts?alert=licensed-practical-nurse%2Frole&state=MA&utm_source=github&utm_medium=lpn-jobs-list) · [All LPN and LVN jobs](../README.md) · [Other states](../README.md#by-state)
+[New LPN and LVN jobs in Massachusetts by email, three times a week](https://nursingjobs.now/job-alerts?alert=licensed-practical-nurse%2Frole&state=MA&utm_source=github&utm_medium=lpn-jobs-list) · [All LPN and LVN jobs](../README.md) · [Other states](../README.md#by-state)
 
 By city: [Worcester](../cities/worcester-ma.md) (5)
 

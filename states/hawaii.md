@@ -1,6 +1,6 @@
 ---
 title: "LPN and LVN Jobs in Hawaii (2027)"
-description: "34 open LPN and LVN jobs in Hawaii, at State of Hawaii (Public Health & State Hospitals), Maui Medical Group, Kaiser Permanente and others, with the pay each posting states. Updated every day."
+description: "34 open LPN and LVN jobs in Hawaii, at State of Hawaii (Public Health & State Hospitals), Maui Medical Group, BAYADA Home Health Care and others, with the pay each posting states. Updated every day."
 ---
 
 # LPN and LVN Jobs in Hawaii (2027)
@@ -9,7 +9,7 @@ Jobs whose page takes you straight to the application come first, then the newes
 
 "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
 
-[New LPN and LVN jobs in Hawaii by email, once a week](https://nursingjobs.now/job-alerts?alert=licensed-practical-nurse%2Frole&state=HI&utm_source=github&utm_medium=lpn-jobs-list) · [All LPN and LVN jobs](../README.md) · [Other states](../README.md#by-state)
+[New LPN and LVN jobs in Hawaii by email, three times a week](https://nursingjobs.now/job-alerts?alert=licensed-practical-nurse%2Frole&state=HI&utm_source=github&utm_medium=lpn-jobs-list) · [All LPN and LVN jobs](../README.md) · [Other states](../README.md#by-state)
 
 By city: [Hilo](../cities/hilo-hi.md) (9), [Honolulu](../cities/honolulu-hi.md) (6)
 

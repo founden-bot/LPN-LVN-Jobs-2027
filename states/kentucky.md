@@ -1,6 +1,6 @@
 ---
 title: "LPN and LVN Jobs in Kentucky (2027)"
-description: "179 open LPN and LVN jobs in Kentucky, at Maxim Healthcare Services, Ephraim McDowell Health, Supplemental Health Care and others, with the pay each posting states. Updated every day."
+description: "179 open LPN and LVN jobs in Kentucky, at Maxim Healthcare Services, Ephraim McDowell Health, PACS Group and others, with the pay each posting states. Updated every day."
 ---
 
 # LPN and LVN Jobs in Kentucky (2027)
@@ -9,7 +9,7 @@ Jobs whose page takes you straight to the application come first, then the newes
 
 "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
 
-[New LPN and LVN jobs in Kentucky by email, once a week](https://nursingjobs.now/job-alerts?alert=licensed-practical-nurse%2Frole&state=KY&utm_source=github&utm_medium=lpn-jobs-list) · [All LPN and LVN jobs](../README.md) · [Other states](../README.md#by-state)
+[New LPN and LVN jobs in Kentucky by email, three times a week](https://nursingjobs.now/job-alerts?alert=licensed-practical-nurse%2Frole&state=KY&utm_source=github&utm_medium=lpn-jobs-list) · [All LPN and LVN jobs](../README.md) · [Other states](../README.md#by-state)
 
 By city: [Louisville](../cities/louisville-ky.md) (18), [Elizabethtown](../cities/elizabethtown-ky.md) (6), [Lexington](../cities/lexington-ky.md) (5)
 
