@@ -1,0 +1,22 @@
+---
+title: "CHS (Community Health Systems): LPN and LVN jobs (2027)"
+description: "Open LPN and LVN jobs at CHS (Community Health Systems), with the pay each posting states. Updated every day."
+---
+
+# CHS (Community Health Systems): LPN and LVN jobs (2027)
+
+**7 open LPN and LVN jobs at CHS (Community Health Systems), from its own job site. Updated Dec 29, 2026.** [CHS (Community Health Systems) on NursingJobs.Now](https://nursingjobs.now/employers/chs-community-health-systems?utm_source=github&utm_medium=lpn-jobs-list) has all of its jobs.
+
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+
+[All LPN and LVN jobs](../README.md)
+
+| Job | Where | Pay in the posting | Posted on |
+|---|---|---|---|
+| [LPN CDU/SHORT STAY Nights](https://nursingjobs.now/jobs/chs-community-health-systems/lpn-cdu-short-stay-nights?utm_source=github&utm_medium=lpn-jobs-list) | Powell, TN |  | Dec 28 |
+| [LPN Med/Surg Nights](https://nursingjobs.now/jobs/chs-community-health-systems/lpn-med-surg-nights?utm_source=github&utm_medium=lpn-jobs-list) | Naples, FL |  | Dec 28 |
+| [LPN PRN Medsurg Nights](https://nursingjobs.now/jobs/chs-community-health-systems/lpn-prn-medsurg-nights?utm_source=github&utm_medium=lpn-jobs-list) | Peru, IN |  | Dec 28 |
+| [LPN](https://nursingjobs.now/jobs/chs-community-health-systems/lpn?utm_source=github&utm_medium=lpn-jobs-list) | Durant, OK |  | Dec 23 |
+| [Licensed Practical Nurse - Triage phone Nurse - Electrophysiology](https://nursingjobs.now/jobs/chs-community-health-systems/licensed-practical-nurse-triage-phone-nurse-electrophysiology?utm_source=github&utm_medium=lpn-jobs-list) | Fort Wayne, IN |  | Dec 23 |
+| [Licensed Practical Nurse - Family Medicine Pemberton Clinic - Vicksburg](https://nursingjobs.now/jobs/chs-community-health-systems/licensed-practical-nurse-family-medicine-pemberton-clinic-vicksburg?utm_source=github&utm_medium=lpn-jobs-list) | Vicksburg, MS |  | Dec 22 |
+| [Wound Care LPN](https://nursingjobs.now/jobs/chs-community-health-systems/wound-care-lpn?utm_source=github&utm_medium=lpn-jobs-list) | Foley, AL |  | Dec 21 |

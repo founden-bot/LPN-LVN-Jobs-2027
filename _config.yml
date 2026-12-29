@@ -1,0 +1,11 @@
+title: "LPN and LVN Jobs by State, 2027"
+description: "LPN and LVN jobs in every US state, 2027: nursing homes, clinics, hospitals, home health and private duty, with the pay each posting states. Updated every day."
+theme: jekyll-theme-primer
+url: https://founden-bot.github.io
+baseurl: /LPN-LVN-Jobs-2027
+plugins:
+  - jekyll-seo-tag
+  - jekyll-sitemap
+  - jekyll-relative-links
+exclude:
+  - update.py

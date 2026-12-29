@@ -1,0 +1,70 @@
+---
+title: "LPN and LVN Jobs in Georgia (2027)"
+description: "343 open LPN and LVN jobs in Georgia, at UnitedHealth Group, Maxim Healthcare Services, PruittHealth and others, with the pay each posting states. Updated every day."
+---
+
+# LPN and LVN Jobs in Georgia (2027)
+
+Jobs whose page takes you straight to the application come first, then the newest.
+
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+
+[New LPN and LVN jobs in Georgia by email, once a week](https://nursingjobs.now/job-alerts?alert=licensed-practical-nurse%2Frole&state=GA&utm_source=github&utm_medium=lpn-jobs-list) · [All LPN and LVN jobs](../README.md) · [Other states](../README.md#by-state)
+
+**343 open in Georgia. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $27.99 and $32.44, with $30.00 in the middle. The 52 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/licensed-practical-nurse/georgia?utm_source=github&utm_medium=lpn-jobs-list).
+
+| Employer | Job | Where | Pay in the posting | Posted on |
+|---|---|---|---|---|
+| Maxim Healthcare Services | [LPN - Private Duty - Nights](https://nursingjobs.now/jobs/maxim-healthcare-services/lpn-private-duty-nights?utm_source=github&utm_medium=lpn-jobs-list) | Augusta, GA | $27 / per hour | Dec 28 |
+| UnitedHealth Group | [Licensed Practical Nurse (LPN)](https://nursingjobs.now/jobs/unitedhealth-group/licensed-practical-nurse-lpn?utm_source=github&utm_medium=lpn-jobs-list) | Monroe, GA | $22.39-$37.31/hr | Dec 28 |
+| UnitedHealth Group | [LPN Licensed Practical Nurse Home Health](https://nursingjobs.now/jobs/unitedhealth-group/lpn-licensed-practical-nurse-home-health?utm_source=github&utm_medium=lpn-jobs-list) | Woodstock, Dahlonega and 4 more, GA | $22.39-$37.31/hr | Dec 28 |
+| UnitedHealth Group | [Licensed Practical Nurse](https://nursingjobs.now/jobs/unitedhealth-group/licensed-practical-nurse?utm_source=github&utm_medium=lpn-jobs-list) | Gainesville and Thomasville, GA | $20-$44.77/hr | Dec 24 |
+| UnitedHealth Group | [LPN Home Health Hinesville GA FT](https://nursingjobs.now/jobs/unitedhealth-group/lpn-home-health-hinesville-ga-ft?utm_source=github&utm_medium=lpn-jobs-list) | Hinesville, GA | $22.39 - $33.58 hourly | Dec 24 |
+| UnitedHealth Group | [LPN - Licensed Practical Nurse](https://nursingjobs.now/jobs/unitedhealth-group/lpn-licensed-practical-nurse?utm_source=github&utm_medium=lpn-jobs-list) | Athens, GA |  | Dec 24 |
+| UnitedHealth Group | [Licensed Practical Nurse, Home Health](https://nursingjobs.now/jobs/unitedhealth-group/licensed-practical-nurse-home-health?utm_source=github&utm_medium=lpn-jobs-list) | Blue Ridge, GA |  | Dec 22 |
+| Maxim Healthcare Services | [LPN Schools - Private Duty](https://nursingjobs.now/jobs/maxim-healthcare-services/lpn-schools-private-duty?utm_source=github&utm_medium=lpn-jobs-list) | Augusta, GA | $26 / per hour | Dec 17 |
+| UnitedHealth Group | [Licensed Practical Nurse Rincon, GA FT](https://nursingjobs.now/jobs/unitedhealth-group/licensed-practical-nurse-rincon-ga-ft?utm_source=github&utm_medium=lpn-jobs-list) | Rincon, GA | $23.63 - $35.45 hourly | Dec 17 |
+| Maxim Healthcare Services | [LPN Private Duty - Homecare](https://nursingjobs.now/jobs/maxim-healthcare-services/lpn-private-duty-homecare?utm_source=github&utm_medium=lpn-jobs-list) | Athens, GA | $25-$35/hr | Dec 10 |
+| UnitedHealth Group | [Licensed Practical Nurse FT Hinesville GA](https://nursingjobs.now/jobs/unitedhealth-group/licensed-practical-nurse-ft-hinesville-ga?utm_source=github&utm_medium=lpn-jobs-list) | Hinesville, GA | $22.39 - $33.58 hourly | Dec 9 |
+| Maxim Healthcare Services | [LPN Private Duty Nurse](https://nursingjobs.now/jobs/maxim-healthcare-services/lpn-private-duty-nurse?utm_source=github&utm_medium=lpn-jobs-list) | Savannah, GA | $28-$35/hr | Dec 8 |
+| UnitedHealth Group | [LPN Licensed Practical Nurse FT](https://nursingjobs.now/jobs/unitedhealth-group/lpn-licensed-practical-nurse-ft?utm_source=github&utm_medium=lpn-jobs-list) | Atlanta, GA | $24.87 - $37.31 hourly | Dec 8 |
+| UnitedHealth Group | [Licensed Practical Nurse FT](https://nursingjobs.now/jobs/unitedhealth-group/licensed-practical-nurse-ft?utm_source=github&utm_medium=lpn-jobs-list) | Monroe, GA | $24.87 - $37.31 hourly | Dec 3 |
+| Interim HealthCare of Augusta | [LPN- Overnights, Hiring Immediately](https://nursingjobs.now/jobs/interim-healthcare-of-augusta/lpn-overnights-hiring-immediately?utm_source=github&utm_medium=lpn-jobs-list) | Augusta, GA | $33-$36/wk | Jul 7 |
+| Advantis Medical | [LPN Travel](https://nursingjobs.now/jobs/advantis-medical/lpn-travel?utm_source=github&utm_medium=lpn-jobs-list) | Thomasville, GA | $1,026-$1,839/wk | Dec 29 |
+| Life Care Centers of America | [LPN Licensed Practical Nurse](https://nursingjobs.now/jobs/life-care-centers-of-america/lpn-licensed-practical-nurse?utm_source=github&utm_medium=lpn-jobs-list) | Lawrenceville and Thomasville, GA |  | Dec 28 |
+| AMN Healthcare | [Licensed Practical Nurse -Medical Surgery](https://nursingjobs.now/jobs/amn-healthcare/licensed-practical-nurse-medical-surgery?utm_source=github&utm_medium=lpn-jobs-list) | Duluth, GA | $1,195-$2,238/wk | Dec 28 |
+| Sono Bello | [Licensed Practical Nurse](https://nursingjobs.now/jobs/sono-bello/licensed-practical-nurse?utm_source=github&utm_medium=lpn-jobs-list) | Sandy Springs, GA |  | Dec 28 |
+| Pulse Healthcare Services | [Licensed Practical Nurse, LTC](https://nursingjobs.now/jobs/pulse-healthcare-services/licensed-practical-nurse-ltc?utm_source=github&utm_medium=lpn-jobs-list) | Duluth, GA |  | Dec 28 |
+| LifePoint Health | [Licensed Practical Nurse (LPN) Rehabilitation](https://nursingjobs.now/jobs/lifepoint-health/licensed-practical-nurse-lpn-rehabilitation?utm_source=github&utm_medium=lpn-jobs-list) | Gainesville, GA |  | Dec 28 |
+| Encompass Health | [LPN/LVN](https://nursingjobs.now/jobs/encompass-health/lpn-lvn?utm_source=github&utm_medium=lpn-jobs-list) | Newnan, McDonough and 2 more, GA |  | Dec 28 |
+| Life Care Centers of America | [Unit Care Coordinator (Licensed Practical Nurse/LPN)](https://nursingjobs.now/jobs/life-care-centers-of-america/unit-care-coordinator-licensed-practical-nurse-lpn?utm_source=github&utm_medium=lpn-jobs-list) | Lawrenceville, GA |  | Dec 28 |
+| Humana | [Home Health Licensed Practical Nurse](https://nursingjobs.now/jobs/humana/home-health-licensed-practical-nurse?utm_source=github&utm_medium=lpn-jobs-list) | Statesboro, Duluth and 11 more, GA | $47,700-$87,600/yr | Dec 28 |
+| PruittHealth | [Licensed Practical Nurse Charge Nurse](https://nursingjobs.now/jobs/pruitthealth/licensed-practical-nurse-charge-nurse?utm_source=github&utm_medium=lpn-jobs-list) | Augusta, GA |  | Dec 28 |
+| Stone Harbor Staffing Group (Tidepoint) | [Travel LPN/LVN](https://nursingjobs.now/jobs/stone-harbor-staffing/travel-lpn-lvn?utm_source=github&utm_medium=lpn-jobs-list) | Duluth, GA | $957-$2,677/wk | Dec 28 |
+| UnitedHealth Group | [Licensed Practical Nurse (LPN) - Clinical Support Specialist - Remote](https://nursingjobs.now/jobs/unitedhealth-group/licensed-practical-nurse-lpn-clinical-support-specialist-remote?utm_source=github&utm_medium=lpn-jobs-list) | Atlanta, GA | $20.00 - $36.00 per hour | Dec 28 |
+| ARMStaffing | [Travel LPN LTC - Atlanta, GA - $1208 Est. Wkly - Atlanta, GA](https://nursingjobs.now/jobs/armstaffing/travel-lpn-ltc-atlanta-ga-1208-est-wkly-atlanta-ga?utm_source=github&utm_medium=lpn-jobs-list) | Atlanta, GA | $1208.22/wk | Dec 27 |
+| Supplemental Health Care | [Travel Home Health Nurse - LPN /LVN - Atlanta, GA](https://nursingjobs.now/jobs/supplemental-healthcare/travel-home-health-nurse-lpn-lvn-atlanta-ga?utm_source=github&utm_medium=lpn-jobs-list) | Atlanta, GA | $1254-$1365/wk | Dec 25 |
+| Prime Time Healthcare | [Travel LPN LTC - Duluth, GA](https://nursingjobs.now/jobs/prime-time-healthcare/travel-lpn-ltc-duluth-ga?utm_source=github&utm_medium=lpn-jobs-list) | Duluth, GA | $1,367-$1,706/wk | Dec 25 |
+| AMN Healthcare | [Licensed Practical Nurse - Case Management - Case Manager](https://nursingjobs.now/jobs/amn-healthcare/licensed-practical-nurse-case-management-case-manager?utm_source=github&utm_medium=lpn-jobs-list) | Duluth, GA | $1,892-$2,238/wk | Dec 24 |
+| OneStaff Medical | [Travel Licensed Practical Nurse LPN Skilled Nursing - Duluth, GA](https://nursingjobs.now/jobs/onestaff-medical/travel-licensed-practical-nurse-lpn-skilled-nursing-duluth-ga?utm_source=github&utm_medium=lpn-jobs-list) | Duluth, GA | $1,409-$1,589/wk | Dec 24 |
+| Pioneer Healthcare Services | [LPN/LVN](https://nursingjobs.now/jobs/pioneer-healthcare-services/lpn-lvn?utm_source=github&utm_medium=lpn-jobs-list) | Atlanta, GA | $795-$1,583/wk | Dec 24 |
+| Kaiser Permanente | [LPN I](https://nursingjobs.now/jobs/kaiser-permanente/lpn-i?utm_source=github&utm_medium=lpn-jobs-list) | Douglasville and Lithonia, GA | $28.91-$37.34/hr | Dec 24 |
+| PACS Group | [LPN](https://nursingjobs.now/jobs/pacs-group/lpn?utm_source=github&utm_medium=lpn-jobs-list) | Augusta, GA |  | Dec 24 |
+| PruittHealth | [Licensed Practical Nurse](https://nursingjobs.now/jobs/pruitthealth/licensed-practical-nurse?utm_source=github&utm_medium=lpn-jobs-list) | Carrollton, Macon and 23 more, GA |  | Dec 24 |
+| PruittHealth | [Licensed Practical Nurse LPN Home Health](https://nursingjobs.now/jobs/pruitthealth/licensed-practical-nurse-lpn-home-health?utm_source=github&utm_medium=lpn-jobs-list) | Winder, Union City and 8 more, GA |  | Dec 24 |
+| Wellstar Health System | [Licensed Practical Nurse (LPN) - Kennestone Urgent Care](https://nursingjobs.now/jobs/wellstar-health-system/licensed-practical-nurse-lpn-kennestone-urgent-care?utm_source=github&utm_medium=lpn-jobs-list) | Marietta, GA |  | Dec 24 |
+| Cross Country Healthcare | [Travel Licensed Practical Nurse - Long Term Acute Care - Duluth, GA](https://nursingjobs.now/jobs/cross-country-healthcare/travel-licensed-practical-nurse-long-term-acute-care-duluth-ga?utm_source=github&utm_medium=lpn-jobs-list) | Duluth, GA | $1435/wk | Dec 23 |
+| Cross Country Healthcare | [Travel Licensed Practical Nurse - Long Term Care - Duluth, GA](https://nursingjobs.now/jobs/cross-country-healthcare/travel-licensed-practical-nurse-long-term-care-duluth-ga?utm_source=github&utm_medium=lpn-jobs-list) | Duluth, GA | $1,435-$1,458/wk | Dec 23 |
+| Fresenius Medical Care | [Licensed Practical Nurse - LPN LVN - Hiram, GA](https://nursingjobs.now/jobs/fresenius-medical-care/licensed-practical-nurse-lpn-lvn-hiram-ga?utm_source=github&utm_medium=lpn-jobs-list) | Hiram, GA |  | Dec 23 |
+| Empire Care Centers. | [LPN](https://nursingjobs.now/jobs/empire-care-centers/lpn?utm_source=github&utm_medium=lpn-jobs-list) | Atlanta and Elberton, GA |  | Dec 23 |
+| TotalMed | [Travel LPN - Home Health](https://nursingjobs.now/jobs/totalmed/travel-lpn-home-health?utm_source=github&utm_medium=lpn-jobs-list) | Peachtree, GA | $1,365-$1,950/wk | Dec 23 |
+| BioLife Plasma Services | [Plasma Center Nurse- LPN](https://nursingjobs.now/jobs/biolife-plasma-services/plasma-center-nurse-lpn?utm_source=github&utm_medium=lpn-jobs-list) | Kennesaw, Snellville and 1 more, GA |  | Dec 23 |
+| Browns Health and Rehabilitation Center | [Licensed Practical Nurse (LPN)](https://nursingjobs.now/jobs/browns-health-and-rehabilitation-center/licensed-practical-nurse-lpn?utm_source=github&utm_medium=lpn-jobs-list) | Statesboro, GA | $28-$31/hr | Dec 23 |
+| Humana | [Home Health Patient Services Coordinator-LPN](https://nursingjobs.now/jobs/humana/home-health-patient-services-coordinator-lpn?utm_source=github&utm_medium=lpn-jobs-list) | Atlanta, GA | $44,000-$66,200/yr | Dec 23 |
+| Kaiser Permanente | [LPN](https://nursingjobs.now/jobs/kaiser-permanente/lpn?utm_source=github&utm_medium=lpn-jobs-list) | Conyers, Duluth and 4 more, GA | $28.91-$37.34/hr | Dec 23 |
+| Northeast Georgia Health System | [Licensed Practical Nurse LPN - Northeast Georgia Physicians Group NGPG - Pulmonology - FT Days](https://nursingjobs.now/jobs/northeast-georgia-health-system/licensed-practical-nurse-lpn-northeast-georgia-physicians-group-ngpg-pulmonology-ft-days?utm_source=github&utm_medium=lpn-jobs-list) | Gainesville, GA |  | Dec 23 |
+| Northeast Georgia Health System | [Licensed Practical Nurse LPN - Northeast Georgia Physicians Group NGPG - Urgent Care - FT Days Every Fri/Sat/Sun](https://nursingjobs.now/jobs/northeast-georgia-health-system/licensed-practical-nurse-lpn-northeast-georgia-physicians-group-ngpg-urgent-care-ft-days?utm_source=github&utm_medium=lpn-jobs-list) | Braselton, GA |  | Dec 23 |
+| ScionHealth | [LPN/LVN-Clinic](https://nursingjobs.now/jobs/scionhealth/lpn-lvn-clinic?utm_source=github&utm_medium=lpn-jobs-list) | Columbus, GA |  | Dec 23 |
+| Trinity Health | [Licensed Practical Nurse (LPN) - PRN](https://nursingjobs.now/jobs/trinity-health/licensed-practical-nurse-lpn-prn?utm_source=github&utm_medium=lpn-jobs-list) | Watkinsville, GA |  | Dec 23 |
+| Ventura MedStaff | [Travel LPN - Thomasville, GA](https://nursingjobs.now/jobs/ventura-medstaff/travel-lpn-thomasville-ga?utm_source=github&utm_medium=lpn-jobs-list) | Thomasville, GA | $1510/wk | Dec 23 |
+
