@@ -1,6 +1,6 @@
 ---
 title: "LPN and LVN Jobs in Mississippi (2027)"
-description: "150 open LPN and LVN jobs in Mississippi, at Baptist Memorial Health Care, Humana, VitalCore Health Strategies and others, with the pay each posting states. Updated every day."
+description: "150 open LPN and LVN jobs in Mississippi, at Baptist Memorial Health Care, Humana, South Central Regional Medical Center and others, with the pay each posting states. Updated every day."
 ---
 
 # LPN and LVN Jobs in Mississippi (2027)

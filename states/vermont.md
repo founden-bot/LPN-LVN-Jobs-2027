@@ -1,6 +1,6 @@
 ---
 title: "LPN and LVN Jobs in Vermont (2027)"
-description: "39 open LPN and LVN jobs in Vermont, at Triage Staffing, Brattleboro Retreat, Southwestern Vermont Health Care and others, with the pay each posting states. Updated every day."
+description: "39 open LPN and LVN jobs in Vermont, at Central Vermont Medical Center, Brattleboro Retreat, Southwestern Vermont Health Care and others, with the pay each posting states. Updated every day."
 ---
 
 # LPN and LVN Jobs in Vermont (2027)

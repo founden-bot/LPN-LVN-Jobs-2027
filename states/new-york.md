@@ -1,6 +1,6 @@
 ---
 title: "LPN and LVN Jobs in New York (2027)"
-description: "877 open LPN and LVN jobs in New York, at Rochester Regional Health, Maxim Healthcare Services, Stony Brook Southampton Hospital and others, with the pay each posting states. Updated every day."
+description: "877 open LPN and LVN jobs in New York, at Maxim Healthcare Services, Rochester Regional Health, Supplemental Health Care and others, with the pay each posting states. Updated every day."
 ---
 
 # LPN and LVN Jobs in New York (2027)

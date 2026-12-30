@@ -1,6 +1,6 @@
 ---
 title: "LPN and LVN Jobs in Montana (2027)"
-description: "71 open LPN and LVN jobs in Montana, at Triage Staffing, Addus HomeCare, LifePoint Health and others, with the pay each posting states. Updated every day."
+description: "71 open LPN and LVN jobs in Montana, at Addus HomeCare, The Goodman Group, Enhabit Home Health & Hospice and others, with the pay each posting states. Updated every day."
 ---
 
 # LPN and LVN Jobs in Montana (2027)
