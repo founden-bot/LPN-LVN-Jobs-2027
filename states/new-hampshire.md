@@ -1,6 +1,6 @@
 ---
 title: "LPN and LVN Jobs in New Hampshire (2027)"
-description: "90 open LPN and LVN jobs in New Hampshire, at Acadia Healthcare, SolutionHealth, Benchmark Senior Living and others, with the pay each posting states. Updated every day."
+description: "90 open LPN and LVN jobs in New Hampshire, at SolutionHealth, Acadia Healthcare, Benchmark Senior Living and others, with the pay each posting states. Updated every day."
 ---
 
 # LPN and LVN Jobs in New Hampshire (2027)

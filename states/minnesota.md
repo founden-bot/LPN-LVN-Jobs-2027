@@ -1,6 +1,6 @@
 ---
 title: "LPN and LVN Jobs in Minnesota (2027)"
-description: "408 open LPN and LVN jobs in Minnesota, at Sanford Health, Cassia, BAYADA Home Health Care and others, with the pay each posting states. Updated every day."
+description: "408 open LPN and LVN jobs in Minnesota, at Sanford Health, BAYADA Home Health Care, Mayo Clinic and others, with the pay each posting states. Updated every day."
 ---
 
 # LPN and LVN Jobs in Minnesota (2027)

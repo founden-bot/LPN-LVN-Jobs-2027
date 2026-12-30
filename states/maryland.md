@@ -1,6 +1,6 @@
 ---
 title: "LPN and LVN Jobs in Maryland (2027)"
-description: "144 open LPN and LVN jobs in Maryland, at Maxim Healthcare Services, PrimeCare Medical, Sunrise Senior Living and others, with the pay each posting states. Updated every day."
+description: "144 open LPN and LVN jobs in Maryland, at Maxim Healthcare Services, PrimeCare Medical, Autumn Lake Healthcare at Alice Manor and others, with the pay each posting states. Updated every day."
 ---
 
 # LPN and LVN Jobs in Maryland (2027)

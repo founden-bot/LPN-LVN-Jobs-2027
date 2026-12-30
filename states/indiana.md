@@ -1,6 +1,6 @@
 ---
 title: "LPN and LVN Jobs in Indiana (2027)"
-description: "417 open LPN and LVN jobs in Indiana, at Maxim Healthcare Services, StoryPoint, BioLife Plasma Services and others, with the pay each posting states. Updated every day."
+description: "417 open LPN and LVN jobs in Indiana, at Maxim Healthcare Services, StoryPoint, Independence Village and others, with the pay each posting states. Updated every day."
 ---
 
 # LPN and LVN Jobs in Indiana (2027)

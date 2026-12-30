@@ -1,6 +1,6 @@
 ---
 title: "LPN and LVN Jobs in Illinois (2027)"
-description: "448 open LPN and LVN jobs in Illinois, at Maxim Healthcare Services, Sunrise Senior Living, Malone Healthcare and others, with the pay each posting states. Updated every day."
+description: "448 open LPN and LVN jobs in Illinois, at Maxim Healthcare Services, Sunrise Senior Living, Cedarhurst and others, with the pay each posting states. Updated every day."
 ---
 
 # LPN and LVN Jobs in Illinois (2027)

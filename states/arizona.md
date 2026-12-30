@@ -1,6 +1,6 @@
 ---
 title: "LPN and LVN Jobs in Arizona (2027)"
-description: "172 open LPN and LVN jobs in Arizona, at Maxim Healthcare Services, UnitedHealth Group, Angels of Care Pediatric Home Health and others, with the pay each posting states. Updated every day."
+description: "172 open LPN and LVN jobs in Arizona, at Maxim Healthcare Services, UnitedHealth Group, PACS Group and others, with the pay each posting states. Updated every day."
 ---
 
 # LPN and LVN Jobs in Arizona (2027)

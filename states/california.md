@@ -1,6 +1,6 @@
 ---
 title: "LPN and LVN Jobs in California (2027)"
-description: "738 open LPN and LVN jobs in California, at Maxim Healthcare Services, PACS Group, Kaiser Permanente and others, with the pay each posting states. Updated every day."
+description: "738 open LPN and LVN jobs in California, at Maxim Healthcare Services, PACS Group, Nursa and others, with the pay each posting states. Updated every day."
 ---
 
 # LPN and LVN Jobs in California (2027)
