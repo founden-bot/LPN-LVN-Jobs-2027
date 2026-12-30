@@ -1,6 +1,6 @@
 ---
 title: "LPN and LVN Jobs in New York (2027)"
-description: "877 open LPN and LVN jobs in New York, at Rochester Regional Health, Maxim Healthcare Services, Prime Time Healthcare and others, with the pay each posting states. Updated every day."
+description: "877 open LPN and LVN jobs in New York, at Maxim Healthcare Services, Rochester Regional Health, UnitedHealth Group and others, with the pay each posting states. Updated every day."
 ---
 
 # LPN and LVN Jobs in New York (2027)
@@ -12,6 +12,8 @@ Jobs whose page takes you straight to the application come first, then the newes
 [New LPN and LVN jobs in New York by email, three times a week](https://nursingjobs.now/job-alerts?alert=licensed-practical-nurse%2Frole&state=NY&utm_source=github&utm_medium=lpn-jobs-list) · [All LPN and LVN jobs](../README.md) · [Other states](../README.md#by-state)
 
 By city: [Rochester](../cities/rochester-ny.md) (10), [Penn Yan](../cities/penn-yan-ny.md) (6)
+
+Every open job by city area, with pay and employers: [New York, NY](https://nursingjobs.now/occupations/licensed-practical-nurse/in/new-york-ny?utm_source=github&utm_medium=lpn-jobs-list) (428), [Rochester, NY](https://nursingjobs.now/occupations/licensed-practical-nurse/in/rochester-ny?utm_source=github&utm_medium=lpn-jobs-list) (159), [Albany, NY](https://nursingjobs.now/occupations/licensed-practical-nurse/in/albany-ny?utm_source=github&utm_medium=lpn-jobs-list) (110), [Syracuse, NY](https://nursingjobs.now/occupations/licensed-practical-nurse/in/syracuse-ny?utm_source=github&utm_medium=lpn-jobs-list) (52), [Utica, NY](https://nursingjobs.now/occupations/licensed-practical-nurse/in/utica-ny?utm_source=github&utm_medium=lpn-jobs-list) (39), [Buffalo, NY](https://nursingjobs.now/occupations/licensed-practical-nurse/in/buffalo-ny?utm_source=github&utm_medium=lpn-jobs-list) (33), [Binghamton, NY](https://nursingjobs.now/occupations/licensed-practical-nurse/in/binghamton-ny?utm_source=github&utm_medium=lpn-jobs-list) (31), [Kiryas Joel, NY](https://nursingjobs.now/occupations/licensed-practical-nurse/in/kiryas-joel-ny?utm_source=github&utm_medium=lpn-jobs-list) (20), [Glens Falls, NY](https://nursingjobs.now/occupations/licensed-practical-nurse/in/glens-falls-ny?utm_source=github&utm_medium=lpn-jobs-list) (14), [Kingston, NY](https://nursingjobs.now/occupations/licensed-practical-nurse/in/kingston-ny?utm_source=github&utm_medium=lpn-jobs-list) (10), [Ithaca, NY](https://nursingjobs.now/occupations/licensed-practical-nurse/in/ithaca-ny?utm_source=github&utm_medium=lpn-jobs-list) (9), [Elmira, NY](https://nursingjobs.now/occupations/licensed-practical-nurse/in/elmira-ny?utm_source=github&utm_medium=lpn-jobs-list) (8), [Watertown, NY](https://nursingjobs.now/occupations/licensed-practical-nurse/in/watertown-ny?utm_source=github&utm_medium=lpn-jobs-list) (5).
 
 **877 open in New York. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $28.50 and $33.47, with $31.43 in the middle. The 67 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/licensed-practical-nurse/new-york?utm_source=github&utm_medium=lpn-jobs-list).
 

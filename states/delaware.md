@@ -1,6 +1,6 @@
 ---
 title: "LPN and LVN Jobs in Delaware (2027)"
-description: "66 open LPN and LVN jobs in Delaware, at BAYADA Home Health Care, VitalCore Health Strategies, Harmony Senior Services and others, with the pay each posting states. Updated every day."
+description: "66 open LPN and LVN jobs in Delaware, at BAYADA Home Health Care, VitalCore Health Strategies, Bayhealth and others, with the pay each posting states. Updated every day."
 ---
 
 # LPN and LVN Jobs in Delaware (2027)
@@ -12,6 +12,8 @@ Jobs whose page takes you straight to the application come first, then the newes
 [New LPN and LVN jobs in Delaware by email, three times a week](https://nursingjobs.now/job-alerts?alert=licensed-practical-nurse%2Frole&state=DE&utm_source=github&utm_medium=lpn-jobs-list) · [All LPN and LVN jobs](../README.md) · [Other states](../README.md#by-state)
 
 By city: [Newark](../cities/newark-de.md) (10), [Dover](../cities/dover-de.md) (9), [Wilmington](../cities/wilmington-de.md) (7), [New Castle](../cities/new-castle-de.md) (5)
+
+Every open job by city area, with pay and employers: [Philadelphia, PA](https://nursingjobs.now/occupations/licensed-practical-nurse/in/philadelphia-pa?utm_source=github&utm_medium=lpn-jobs-list) (263), [Dover, DE](https://nursingjobs.now/occupations/licensed-practical-nurse/in/dover-de?utm_source=github&utm_medium=lpn-jobs-list) (20).
 
 **66 open in Delaware. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $30.97 and $35.63, with $33.50 in the middle. The 46 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/licensed-practical-nurse/delaware?utm_source=github&utm_medium=lpn-jobs-list).
 

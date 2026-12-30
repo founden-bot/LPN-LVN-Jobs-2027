@@ -5,7 +5,7 @@ description: "12 open LPN and LVN jobs in Indianapolis, Indiana, with the pay ea
 
 # LPN and LVN Jobs in Indianapolis, IN (2027)
 
-**12 open LPN and LVN jobs in Indianapolis, IN, are on this list. Updated Dec 29, 2026.** It holds some of each state's jobs: [all of them in Indiana, with filters](https://nursingjobs.now/occupations/licensed-practical-nurse/indiana?utm_source=github&utm_medium=lpn-jobs-list).
+**12 open LPN and LVN jobs in Indianapolis, IN, are on this list. Updated Dec 29, 2026.** It holds some of each state's jobs: [all 113 LPN and LVN jobs in the Indianapolis, IN area](https://nursingjobs.now/occupations/licensed-practical-nurse/in/indianapolis-in?utm_source=github&utm_medium=lpn-jobs-list).
 
 "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
 

@@ -1,6 +1,6 @@
 ---
 title: "LPN and LVN Jobs in South Dakota (2027)"
-description: "185 open LPN and LVN jobs in South Dakota, at Sanford Health, TotalMed, Prime Time Healthcare and others, with the pay each posting states. Updated every day."
+description: "185 open LPN and LVN jobs in South Dakota, at Sanford Health, Triage Staffing, TotalMed and others, with the pay each posting states. Updated every day."
 ---
 
 # LPN and LVN Jobs in South Dakota (2027)
@@ -12,6 +12,8 @@ Jobs whose page takes you straight to the application come first, then the newes
 [New LPN and LVN jobs in South Dakota by email, three times a week](https://nursingjobs.now/job-alerts?alert=licensed-practical-nurse%2Frole&state=SD&utm_source=github&utm_medium=lpn-jobs-list) · [All LPN and LVN jobs](../README.md) · [Other states](../README.md#by-state)
 
 By city: [Sioux Falls](../cities/sioux-falls-sd.md) (14), [Rapid City](../cities/rapid-city-sd.md) (8), [Tyndall](../cities/tyndall-sd.md) (6), [Canistota](../cities/canistota-sd.md) (5)
+
+Every open job by city area, with pay and employers: [Sioux Falls, SD](https://nursingjobs.now/occupations/licensed-practical-nurse/in/sioux-falls-sd?utm_source=github&utm_medium=lpn-jobs-list) (88), [Rapid City, SD](https://nursingjobs.now/occupations/licensed-practical-nurse/in/rapid-city-sd?utm_source=github&utm_medium=lpn-jobs-list) (50), [Sioux City, IA](https://nursingjobs.now/occupations/licensed-practical-nurse/in/sioux-city-ia?utm_source=github&utm_medium=lpn-jobs-list) (8).
 
 **185 open in South Dakota. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $25.68 and $30.00, with $27.81 in the middle. The 48 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/licensed-practical-nurse/south-dakota?utm_source=github&utm_medium=lpn-jobs-list).
 

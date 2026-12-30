@@ -5,7 +5,7 @@ description: "13 open LPN and LVN jobs in Omaha, Nebraska, with the pay each pos
 
 # LPN and LVN Jobs in Omaha, NE (2027)
 
-**13 open LPN and LVN jobs in Omaha, NE, are on this list. Updated Dec 29, 2026.** It holds some of each state's jobs: [all of them in Nebraska, with filters](https://nursingjobs.now/occupations/licensed-practical-nurse/nebraska?utm_source=github&utm_medium=lpn-jobs-list).
+**13 open LPN and LVN jobs in Omaha, NE, are on this list. Updated Dec 29, 2026.** It holds some of each state's jobs: [all 52 LPN and LVN jobs in the Omaha, NE area](https://nursingjobs.now/occupations/licensed-practical-nurse/in/omaha-ne?utm_source=github&utm_medium=lpn-jobs-list).
 
 "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
 

@@ -5,7 +5,7 @@ description: "7 open LPN and LVN jobs in Allentown, Pennsylvania, with the pay e
 
 # LPN and LVN Jobs in Allentown, PA (2027)
 
-**7 open LPN and LVN jobs in Allentown, PA, are on this list. Updated Dec 29, 2026.** It holds some of each state's jobs: [all of them in Pennsylvania, with filters](https://nursingjobs.now/occupations/licensed-practical-nurse/pennsylvania?utm_source=github&utm_medium=lpn-jobs-list).
+**7 open LPN and LVN jobs in Allentown, PA, are on this list. Updated Dec 29, 2026.** It holds some of each state's jobs: [all 71 LPN and LVN jobs in the Allentown, PA area](https://nursingjobs.now/occupations/licensed-practical-nurse/in/allentown-pa?utm_source=github&utm_medium=lpn-jobs-list).
 
 "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
 

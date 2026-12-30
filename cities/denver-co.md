@@ -5,7 +5,7 @@ description: "11 open LPN and LVN jobs in Denver, Colorado, with the pay each po
 
 # LPN and LVN Jobs in Denver, CO (2027)
 
-**11 open LPN and LVN jobs in Denver, CO, are on this list. Updated Dec 29, 2026.** It holds some of each state's jobs: [all of them in Colorado, with filters](https://nursingjobs.now/occupations/licensed-practical-nurse/colorado?utm_source=github&utm_medium=lpn-jobs-list).
+**11 open LPN and LVN jobs in Denver, CO, are on this list. Updated Dec 29, 2026.** It holds some of each state's jobs: [all 88 LPN and LVN jobs in the Denver, CO area](https://nursingjobs.now/occupations/licensed-practical-nurse/in/denver-co?utm_source=github&utm_medium=lpn-jobs-list).
 
 "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
 

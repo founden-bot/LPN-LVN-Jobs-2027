@@ -5,7 +5,7 @@ description: "5 open LPN and LVN jobs in Shreveport, Louisiana, with the pay eac
 
 # LPN and LVN Jobs in Shreveport, LA (2027)
 
-**5 open LPN and LVN jobs in Shreveport, LA, are on this list. Updated Dec 29, 2026.** It holds some of each state's jobs: [all of them in Louisiana, with filters](https://nursingjobs.now/occupations/licensed-practical-nurse/louisiana?utm_source=github&utm_medium=lpn-jobs-list).
+**5 open LPN and LVN jobs in Shreveport, LA, are on this list. Updated Dec 29, 2026.** It holds some of each state's jobs: [all 36 LPN and LVN jobs in the Shreveport, LA area](https://nursingjobs.now/occupations/licensed-practical-nurse/in/shreveport-la?utm_source=github&utm_medium=lpn-jobs-list).
 
 "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
 

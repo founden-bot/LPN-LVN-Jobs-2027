@@ -1,6 +1,6 @@
 ---
 title: "LPN and LVN Jobs in Montana (2027)"
-description: "71 open LPN and LVN jobs in Montana, at Triage Staffing, LifePoint Health, The Goodman Group and others, with the pay each posting states. Updated every day."
+description: "71 open LPN and LVN jobs in Montana, at LifePoint Health, Triage Staffing, Addus HomeCare and others, with the pay each posting states. Updated every day."
 ---
 
 # LPN and LVN Jobs in Montana (2027)
@@ -12,6 +12,8 @@ Jobs whose page takes you straight to the application come first, then the newes
 [New LPN and LVN jobs in Montana by email, three times a week](https://nursingjobs.now/job-alerts?alert=licensed-practical-nurse%2Frole&state=MT&utm_source=github&utm_medium=lpn-jobs-list) · [All LPN and LVN jobs](../README.md) · [Other states](../README.md#by-state)
 
 By city: [Billings](../cities/billings-mt.md) (16), [Helena](../cities/helena-mt.md) (5), [Missoula](../cities/missoula-mt.md) (5)
+
+Every open job by city area, with pay and employers: [Billings, MT](https://nursingjobs.now/occupations/licensed-practical-nurse/in/billings-mt?utm_source=github&utm_medium=lpn-jobs-list) (22), [Helena, MT](https://nursingjobs.now/occupations/licensed-practical-nurse/in/helena-mt?utm_source=github&utm_medium=lpn-jobs-list) (21), [Great Falls, MT](https://nursingjobs.now/occupations/licensed-practical-nurse/in/great-falls-mt?utm_source=github&utm_medium=lpn-jobs-list) (7), [Missoula, MT](https://nursingjobs.now/occupations/licensed-practical-nurse/in/missoula-mt?utm_source=github&utm_medium=lpn-jobs-list) (6).
 
 **71 open in Montana. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $32.71 and $44.57, with $38.69 in the middle. The 40 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/licensed-practical-nurse/montana?utm_source=github&utm_medium=lpn-jobs-list).
 

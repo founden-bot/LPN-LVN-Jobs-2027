@@ -1,6 +1,6 @@
 ---
 title: "LPN and LVN Jobs in Kentucky (2027)"
-description: "179 open LPN and LVN jobs in Kentucky, at Maxim Healthcare Services, Ephraim McDowell Health, PACS Group and others, with the pay each posting states. Updated every day."
+description: "179 open LPN and LVN jobs in Kentucky, at Maxim Healthcare Services, PACS Group, Ephraim McDowell Health and others, with the pay each posting states. Updated every day."
 ---
 
 # LPN and LVN Jobs in Kentucky (2027)
@@ -12,6 +12,8 @@ Jobs whose page takes you straight to the application come first, then the newes
 [New LPN and LVN jobs in Kentucky by email, three times a week](https://nursingjobs.now/job-alerts?alert=licensed-practical-nurse%2Frole&state=KY&utm_source=github&utm_medium=lpn-jobs-list) · [All LPN and LVN jobs](../README.md) · [Other states](../README.md#by-state)
 
 By city: [Louisville](../cities/louisville-ky.md) (18), [Elizabethtown](../cities/elizabethtown-ky.md) (6), [Lexington](../cities/lexington-ky.md) (5)
+
+Every open job by city area, with pay and employers: [Cincinnati, OH](https://nursingjobs.now/occupations/licensed-practical-nurse/in/cincinnati-oh?utm_source=github&utm_medium=lpn-jobs-list) (110), [Louisville, KY](https://nursingjobs.now/occupations/licensed-practical-nurse/in/louisville-ky?utm_source=github&utm_medium=lpn-jobs-list) (70), [Huntington, WV](https://nursingjobs.now/occupations/licensed-practical-nurse/in/huntington-wv?utm_source=github&utm_medium=lpn-jobs-list) (53), [Lexington, KY](https://nursingjobs.now/occupations/licensed-practical-nurse/in/lexington-ky?utm_source=github&utm_medium=lpn-jobs-list) (23), [Clarksville, TN](https://nursingjobs.now/occupations/licensed-practical-nurse/in/clarksville-tn?utm_source=github&utm_medium=lpn-jobs-list) (22), [Bowling Green, KY](https://nursingjobs.now/occupations/licensed-practical-nurse/in/bowling-green-ky?utm_source=github&utm_medium=lpn-jobs-list) (12), [Paducah, KY](https://nursingjobs.now/occupations/licensed-practical-nurse/in/paducah-ky?utm_source=github&utm_medium=lpn-jobs-list) (11), [Owensboro, KY](https://nursingjobs.now/occupations/licensed-practical-nurse/in/owensboro-ky?utm_source=github&utm_medium=lpn-jobs-list) (10).
 
 **179 open in Kentucky. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $29.50 and $31.50, with $30.00 in the middle. The 59 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/licensed-practical-nurse/kentucky?utm_source=github&utm_medium=lpn-jobs-list).
 

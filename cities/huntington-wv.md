@@ -5,7 +5,7 @@ description: "7 open LPN and LVN jobs in Huntington, West Virginia, with the pay
 
 # LPN and LVN Jobs in Huntington, WV (2027)
 
-**7 open LPN and LVN jobs in Huntington, WV, are on this list. Updated Dec 29, 2026.** It holds some of each state's jobs: [all of them in West Virginia, with filters](https://nursingjobs.now/occupations/licensed-practical-nurse/west-virginia?utm_source=github&utm_medium=lpn-jobs-list).
+**7 open LPN and LVN jobs in Huntington, WV, are on this list. Updated Dec 29, 2026.** It holds some of each state's jobs: [all 53 LPN and LVN jobs in the Huntington, WV area](https://nursingjobs.now/occupations/licensed-practical-nurse/in/huntington-wv?utm_source=github&utm_medium=lpn-jobs-list).
 
 "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
 

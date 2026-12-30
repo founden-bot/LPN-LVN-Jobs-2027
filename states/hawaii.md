@@ -1,6 +1,6 @@
 ---
 title: "LPN and LVN Jobs in Hawaii (2027)"
-description: "34 open LPN and LVN jobs in Hawaii, at Kaiser Permanente, State of Hawaii (Public Health & State Hospitals), BAYADA Home Health Care and others, with the pay each posting states. Updated every day."
+description: "34 open LPN and LVN jobs in Hawaii, at BAYADA Home Health Care, Maui Medical Group, State of Hawaii (Public Health & State Hospitals) and others, with the pay each posting states. Updated every day."
 ---
 
 # LPN and LVN Jobs in Hawaii (2027)
@@ -12,6 +12,8 @@ Jobs whose page takes you straight to the application come first, then the newes
 [New LPN and LVN jobs in Hawaii by email, three times a week](https://nursingjobs.now/job-alerts?alert=licensed-practical-nurse%2Frole&state=HI&utm_source=github&utm_medium=lpn-jobs-list) · [All LPN and LVN jobs](../README.md) · [Other states](../README.md#by-state)
 
 By city: [Hilo](../cities/hilo-hi.md) (9), [Honolulu](../cities/honolulu-hi.md) (6)
+
+Every open job by city area, with pay and employers: [Honolulu, HI](https://nursingjobs.now/occupations/licensed-practical-nurse/in/honolulu-hi?utm_source=github&utm_medium=lpn-jobs-list) (10), [Kahului, HI](https://nursingjobs.now/occupations/licensed-practical-nurse/in/kahului-hi?utm_source=github&utm_medium=lpn-jobs-list) (7).
 
 **34 open in Hawaii. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $31.64 and $35.06, with $34.13 in the middle. The 30 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/licensed-practical-nurse/hawaii?utm_source=github&utm_medium=lpn-jobs-list).
 

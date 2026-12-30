@@ -5,7 +5,7 @@ description: "8 open LPN and LVN jobs in Warwick, Rhode Island, with the pay eac
 
 # LPN and LVN Jobs in Warwick, RI (2027)
 
-**8 open LPN and LVN jobs in Warwick, RI, are on this list. Updated Dec 29, 2026.** It holds some of each state's jobs: [all of them in Rhode Island, with filters](https://nursingjobs.now/occupations/licensed-practical-nurse/rhode-island?utm_source=github&utm_medium=lpn-jobs-list).
+**8 open LPN and LVN jobs in Warwick, RI, are on this list. Updated Dec 29, 2026.** It holds some of each state's jobs: [all 65 LPN and LVN jobs in the Providence, RI area](https://nursingjobs.now/occupations/licensed-practical-nurse/in/providence-ri?utm_source=github&utm_medium=lpn-jobs-list).
 
 "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
 

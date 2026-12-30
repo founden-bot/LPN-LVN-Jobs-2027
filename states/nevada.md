@@ -1,6 +1,6 @@
 ---
 title: "LPN and LVN Jobs in Nevada (2027)"
-description: "66 open LPN and LVN jobs in Nevada, at UnitedHealth Group, PACS Group, Care Options for Kids and others, with the pay each posting states. Updated every day."
+description: "66 open LPN and LVN jobs in Nevada, at Care Options for Kids, PACS Group, Maxim Healthcare Services and others, with the pay each posting states. Updated every day."
 ---
 
 # LPN and LVN Jobs in Nevada (2027)
@@ -12,6 +12,8 @@ Jobs whose page takes you straight to the application come first, then the newes
 [New LPN and LVN jobs in Nevada by email, three times a week](https://nursingjobs.now/job-alerts?alert=licensed-practical-nurse%2Frole&state=NV&utm_source=github&utm_medium=lpn-jobs-list) · [All LPN and LVN jobs](../README.md) · [Other states](../README.md#by-state)
 
 By city: [Las Vegas](../cities/las-vegas-nv.md) (18), [Reno](../cities/reno-nv.md) (7), [Carson City](../cities/carson-city-nv.md) (5)
+
+Every open job by city area, with pay and employers: [Las Vegas, NV](https://nursingjobs.now/occupations/licensed-practical-nurse/in/las-vegas-nv?utm_source=github&utm_medium=lpn-jobs-list) (37), [Reno, NV](https://nursingjobs.now/occupations/licensed-practical-nurse/in/reno-nv?utm_source=github&utm_medium=lpn-jobs-list) (12), [Carson City, NV](https://nursingjobs.now/occupations/licensed-practical-nurse/in/carson-city-nv?utm_source=github&utm_medium=lpn-jobs-list) (9).
 
 **66 open in Nevada. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $29.49 and $39.48, with $34.02 in the middle. The 40 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/licensed-practical-nurse/nevada?utm_source=github&utm_medium=lpn-jobs-list).
 

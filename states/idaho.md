@@ -1,6 +1,6 @@
 ---
 title: "LPN and LVN Jobs in Idaho (2027)"
-description: "42 open LPN and LVN jobs in Idaho, at Ardent Health, Life Care Centers of America, Prime Time Healthcare and others, with the pay each posting states. Updated every day."
+description: "42 open LPN and LVN jobs in Idaho, at Life Care Centers of America, Ardent Health, Kootenai Health and others, with the pay each posting states. Updated every day."
 ---
 
 # LPN and LVN Jobs in Idaho (2027)
@@ -12,6 +12,8 @@ Jobs whose page takes you straight to the application come first, then the newes
 [New LPN and LVN jobs in Idaho by email, three times a week](https://nursingjobs.now/job-alerts?alert=licensed-practical-nurse%2Frole&state=ID&utm_source=github&utm_medium=lpn-jobs-list) · [All LPN and LVN jobs](../README.md) · [Other states](../README.md#by-state)
 
 By city: [Boise](../cities/boise-id.md) (7), [Coeur d'Alene](../cities/coeur-d-alene-id.md) (6)
+
+Every open job by city area, with pay and employers: [Boise, ID](https://nursingjobs.now/occupations/licensed-practical-nurse/in/boise-id?utm_source=github&utm_medium=lpn-jobs-list) (13), [Coeur d'Alene, ID](https://nursingjobs.now/occupations/licensed-practical-nurse/in/coeur-dalene-id?utm_source=github&utm_medium=lpn-jobs-list) (11), [Pocatello, ID](https://nursingjobs.now/occupations/licensed-practical-nurse/in/pocatello-id?utm_source=github&utm_medium=lpn-jobs-list) (10).
 
 **42 open in Idaho. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $32.00 and $37.31, with $34.65 in the middle. The 36 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/licensed-practical-nurse/idaho?utm_source=github&utm_medium=lpn-jobs-list).
 

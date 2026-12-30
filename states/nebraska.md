@@ -1,6 +1,6 @@
 ---
 title: "LPN and LVN Jobs in Nebraska (2027)"
-description: "163 open LPN and LVN jobs in Nebraska, at Sanford Health, Maxim Healthcare Services, Triage Staffing and others, with the pay each posting states. Updated every day."
+description: "163 open LPN and LVN jobs in Nebraska, at Maxim Healthcare Services, Sanford Health, Triage Staffing and others, with the pay each posting states. Updated every day."
 ---
 
 # LPN and LVN Jobs in Nebraska (2027)
@@ -12,6 +12,8 @@ Jobs whose page takes you straight to the application come first, then the newes
 [New LPN and LVN jobs in Nebraska by email, three times a week](https://nursingjobs.now/job-alerts?alert=licensed-practical-nurse%2Frole&state=NE&utm_source=github&utm_medium=lpn-jobs-list) · [All LPN and LVN jobs](../README.md) · [Other states](../README.md#by-state)
 
 By city: [Omaha](../cities/omaha-ne.md) (13), [Lincoln](../cities/lincoln-ne.md) (5)
+
+Every open job by city area, with pay and employers: [Omaha, NE](https://nursingjobs.now/occupations/licensed-practical-nurse/in/omaha-ne?utm_source=github&utm_medium=lpn-jobs-list) (52), [Lincoln, NE](https://nursingjobs.now/occupations/licensed-practical-nurse/in/lincoln-ne?utm_source=github&utm_medium=lpn-jobs-list) (28), [Grand Island, NE](https://nursingjobs.now/occupations/licensed-practical-nurse/in/grand-island-ne?utm_source=github&utm_medium=lpn-jobs-list) (13), [Sioux City, IA](https://nursingjobs.now/occupations/licensed-practical-nurse/in/sioux-city-ia?utm_source=github&utm_medium=lpn-jobs-list) (8).
 
 **163 open in Nebraska. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $30.00 and $31.56, with $30.24 in the middle. The 47 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/licensed-practical-nurse/nebraska?utm_source=github&utm_medium=lpn-jobs-list).
 

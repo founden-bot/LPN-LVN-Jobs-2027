@@ -1,6 +1,6 @@
 ---
 title: "LPN and LVN Jobs in Oregon (2027)"
-description: "141 open LPN and LVN jobs in Oregon, at Samaritan Health Services, UnitedHealth Group, PACS Group and others, with the pay each posting states. Updated every day."
+description: "141 open LPN and LVN jobs in Oregon, at Cascadia Healthcare, PACS Group, Life Care Centers of America and others, with the pay each posting states. Updated every day."
 ---
 
 # LPN and LVN Jobs in Oregon (2027)
@@ -12,6 +12,8 @@ Jobs whose page takes you straight to the application come first, then the newes
 [New LPN and LVN jobs in Oregon by email, three times a week](https://nursingjobs.now/job-alerts?alert=licensed-practical-nurse%2Frole&state=OR&utm_source=github&utm_medium=lpn-jobs-list) · [All LPN and LVN jobs](../README.md) · [Other states](../README.md#by-state)
 
 By city: [Portland](../cities/portland-or.md) (8), [Eugene](../cities/eugene-or.md) (5)
+
+Every open job by city area, with pay and employers: [Portland, OR](https://nursingjobs.now/occupations/licensed-practical-nurse/in/portland-or?utm_source=github&utm_medium=lpn-jobs-list) (83), [Eugene, OR](https://nursingjobs.now/occupations/licensed-practical-nurse/in/eugene-or?utm_source=github&utm_medium=lpn-jobs-list) (18), [Albany, OR](https://nursingjobs.now/occupations/licensed-practical-nurse/in/albany-or?utm_source=github&utm_medium=lpn-jobs-list) (13), [Corvallis, OR](https://nursingjobs.now/occupations/licensed-practical-nurse/in/corvallis-or?utm_source=github&utm_medium=lpn-jobs-list) (8).
 
 **141 open in Oregon. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $34.08 and $52.00, with $47.99 in the middle. The 40 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/licensed-practical-nurse/oregon?utm_source=github&utm_medium=lpn-jobs-list).
 

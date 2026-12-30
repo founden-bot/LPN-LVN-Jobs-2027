@@ -5,7 +5,7 @@ description: "8 open LPN and LVN jobs in Florence, Alabama, with the pay each po
 
 # LPN and LVN Jobs in Florence, AL (2027)
 
-**8 open LPN and LVN jobs in Florence, AL, are on this list. Updated Dec 29, 2026.** It holds some of each state's jobs: [all of them in Alabama, with filters](https://nursingjobs.now/occupations/licensed-practical-nurse/alabama?utm_source=github&utm_medium=lpn-jobs-list).
+**8 open LPN and LVN jobs in Florence, AL, are on this list. Updated Dec 29, 2026.** It holds some of each state's jobs: [all 13 LPN and LVN jobs in the Florence, AL area](https://nursingjobs.now/occupations/licensed-practical-nurse/in/florence-al?utm_source=github&utm_medium=lpn-jobs-list).
 
 "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
 

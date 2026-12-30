@@ -1,6 +1,6 @@
 ---
 title: "LPN and LVN Jobs in Minnesota (2027)"
-description: "408 open LPN and LVN jobs in Minnesota, at Sanford Health, BAYADA Home Health Care, Mayo Clinic and others, with the pay each posting states. Updated every day."
+description: "408 open LPN and LVN jobs in Minnesota, at Sanford Health, Cassia, BAYADA Home Health Care and others, with the pay each posting states. Updated every day."
 ---
 
 # LPN and LVN Jobs in Minnesota (2027)
@@ -12,6 +12,8 @@ Jobs whose page takes you straight to the application come first, then the newes
 [New LPN and LVN jobs in Minnesota by email, three times a week](https://nursingjobs.now/job-alerts?alert=licensed-practical-nurse%2Frole&state=MN&utm_source=github&utm_medium=lpn-jobs-list) · [All LPN and LVN jobs](../README.md) · [Other states](../README.md#by-state)
 
 By city: [Brainerd](../cities/brainerd-mn.md) (6), [Pine River](../cities/pine-river-mn.md) (5)
+
+Every open job by city area, with pay and employers: [Minneapolis-St. Paul, MN](https://nursingjobs.now/occupations/licensed-practical-nurse/in/minneapolis-st-paul-mn?utm_source=github&utm_medium=lpn-jobs-list) (175), [Sioux Falls, SD](https://nursingjobs.now/occupations/licensed-practical-nurse/in/sioux-falls-sd?utm_source=github&utm_medium=lpn-jobs-list) (88), [Fargo, ND](https://nursingjobs.now/occupations/licensed-practical-nurse/in/fargo-nd?utm_source=github&utm_medium=lpn-jobs-list) (50), [Rochester, MN](https://nursingjobs.now/occupations/licensed-practical-nurse/in/rochester-mn?utm_source=github&utm_medium=lpn-jobs-list) (36), [Duluth, MN](https://nursingjobs.now/occupations/licensed-practical-nurse/in/duluth-mn?utm_source=github&utm_medium=lpn-jobs-list) (29), [Grand Forks, ND](https://nursingjobs.now/occupations/licensed-practical-nurse/in/grand-forks-nd?utm_source=github&utm_medium=lpn-jobs-list) (25), [St. Cloud, MN](https://nursingjobs.now/occupations/licensed-practical-nurse/in/st-cloud-mn?utm_source=github&utm_medium=lpn-jobs-list) (23).
 
 **408 open in Minnesota. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $29.18 and $32.06, with $30.10 in the middle. The 48 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/licensed-practical-nurse/minnesota?utm_source=github&utm_medium=lpn-jobs-list).
 

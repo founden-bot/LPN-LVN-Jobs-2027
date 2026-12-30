@@ -1,6 +1,6 @@
 ---
 title: "LPN and LVN Jobs in Massachusetts (2027)"
-description: "309 open LPN and LVN jobs in Massachusetts, at Maxim Healthcare Services, Venture Community Services, Benchmark Senior Living and others, with the pay each posting states. Updated every day."
+description: "309 open LPN and LVN jobs in Massachusetts, at Maxim Healthcare Services, Life Care Centers of America, Venture Community Services and others, with the pay each posting states. Updated every day."
 ---
 
 # LPN and LVN Jobs in Massachusetts (2027)
@@ -12,6 +12,8 @@ Jobs whose page takes you straight to the application come first, then the newes
 [New LPN and LVN jobs in Massachusetts by email, three times a week](https://nursingjobs.now/job-alerts?alert=licensed-practical-nurse%2Frole&state=MA&utm_source=github&utm_medium=lpn-jobs-list) · [All LPN and LVN jobs](../README.md) · [Other states](../README.md#by-state)
 
 By city: [Worcester](../cities/worcester-ma.md) (5)
+
+Every open job by city area, with pay and employers: [Boston, MA](https://nursingjobs.now/occupations/licensed-practical-nurse/in/boston-ma?utm_source=github&utm_medium=lpn-jobs-list) (177), [Worcester, MA](https://nursingjobs.now/occupations/licensed-practical-nurse/in/worcester-ma?utm_source=github&utm_medium=lpn-jobs-list) (66), [Providence, RI](https://nursingjobs.now/occupations/licensed-practical-nurse/in/providence-ri?utm_source=github&utm_medium=lpn-jobs-list) (65), [Springfield, MA](https://nursingjobs.now/occupations/licensed-practical-nurse/in/springfield-ma?utm_source=github&utm_medium=lpn-jobs-list) (22), [Pittsfield, MA](https://nursingjobs.now/occupations/licensed-practical-nurse/in/pittsfield-ma?utm_source=github&utm_medium=lpn-jobs-list) (12), [Amherst Town, MA](https://nursingjobs.now/occupations/licensed-practical-nurse/in/amherst-town-ma?utm_source=github&utm_medium=lpn-jobs-list) (10).
 
 **309 open in Massachusetts. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $34.63 and $39.00, with $37.39 in the middle. The 48 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/licensed-practical-nurse/massachusetts?utm_source=github&utm_medium=lpn-jobs-list).
 

@@ -13,6 +13,8 @@ Jobs whose page takes you straight to the application come first, then the newes
 
 By city: [Clive](../cities/clive-ia.md) (9), [West Union](../cities/west-union-ia.md) (8)
 
+Every open job by city area, with pay and employers: [Des Moines, IA](https://nursingjobs.now/occupations/licensed-practical-nurse/in/des-moines-ia?utm_source=github&utm_medium=lpn-jobs-list) (70), [Omaha, NE](https://nursingjobs.now/occupations/licensed-practical-nurse/in/omaha-ne?utm_source=github&utm_medium=lpn-jobs-list) (52), [Iowa City, IA](https://nursingjobs.now/occupations/licensed-practical-nurse/in/iowa-city-ia?utm_source=github&utm_medium=lpn-jobs-list) (26), [Davenport, IA](https://nursingjobs.now/occupations/licensed-practical-nurse/in/davenport-ia?utm_source=github&utm_medium=lpn-jobs-list) (24), [Cedar Rapids, IA](https://nursingjobs.now/occupations/licensed-practical-nurse/in/cedar-rapids-ia?utm_source=github&utm_medium=lpn-jobs-list) (16), [Dubuque, IA](https://nursingjobs.now/occupations/licensed-practical-nurse/in/dubuque-ia?utm_source=github&utm_medium=lpn-jobs-list) (13), [Waterloo, IA](https://nursingjobs.now/occupations/licensed-practical-nurse/in/waterloo-ia?utm_source=github&utm_medium=lpn-jobs-list) (13), [Sioux City, IA](https://nursingjobs.now/occupations/licensed-practical-nurse/in/sioux-city-ia?utm_source=github&utm_medium=lpn-jobs-list) (8).
+
 **253 open in Iowa. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $30.00 and $41.50, with $33.31 in the middle. The 45 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/licensed-practical-nurse/iowa?utm_source=github&utm_medium=lpn-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |

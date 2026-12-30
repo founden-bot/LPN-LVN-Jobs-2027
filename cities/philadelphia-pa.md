@@ -5,7 +5,7 @@ description: "5 open LPN and LVN jobs in Philadelphia, Pennsylvania, with the pa
 
 # LPN and LVN Jobs in Philadelphia, PA (2027)
 
-**5 open LPN and LVN jobs in Philadelphia, PA, are on this list. Updated Dec 29, 2026.** It holds some of each state's jobs: [all of them in Pennsylvania, with filters](https://nursingjobs.now/occupations/licensed-practical-nurse/pennsylvania?utm_source=github&utm_medium=lpn-jobs-list).
+**5 open LPN and LVN jobs in Philadelphia, PA, are on this list. Updated Dec 29, 2026.** It holds some of each state's jobs: [all 263 LPN and LVN jobs in the Philadelphia, PA area](https://nursingjobs.now/occupations/licensed-practical-nurse/in/philadelphia-pa?utm_source=github&utm_medium=lpn-jobs-list).
 
 "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
 

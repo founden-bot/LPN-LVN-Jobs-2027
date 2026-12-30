@@ -1,6 +1,6 @@
 ---
 title: "LPN and LVN Jobs in Michigan (2027)"
-description: "224 open LPN and LVN jobs in Michigan, at Optalis Health & Rehabilitation, Trinity Health, AdvisaCare and others, with the pay each posting states. Updated every day."
+description: "224 open LPN and LVN jobs in Michigan, at AdvisaCare, Maxim Healthcare Services, Optalis Health & Rehabilitation and others, with the pay each posting states. Updated every day."
 ---
 
 # LPN and LVN Jobs in Michigan (2027)
@@ -12,6 +12,8 @@ Jobs whose page takes you straight to the application come first, then the newes
 [New LPN and LVN jobs in Michigan by email, three times a week](https://nursingjobs.now/job-alerts?alert=licensed-practical-nurse%2Frole&state=MI&utm_source=github&utm_medium=lpn-jobs-list) · [All LPN and LVN jobs](../README.md) · [Other states](../README.md#by-state)
 
 By city: [Grand Rapids](../cities/grand-rapids-mi.md) (7), [Petoskey](../cities/petoskey-mi.md) (6)
+
+Every open job by city area, with pay and employers: [Grand Rapids, MI](https://nursingjobs.now/occupations/licensed-practical-nurse/in/grand-rapids-mi?utm_source=github&utm_medium=lpn-jobs-list) (62), [Detroit, MI](https://nursingjobs.now/occupations/licensed-practical-nurse/in/detroit-mi?utm_source=github&utm_medium=lpn-jobs-list) (59), [Lansing, MI](https://nursingjobs.now/occupations/licensed-practical-nurse/in/lansing-mi?utm_source=github&utm_medium=lpn-jobs-list) (19), [South Bend, IN](https://nursingjobs.now/occupations/licensed-practical-nurse/in/south-bend-in?utm_source=github&utm_medium=lpn-jobs-list) (16), [Kalamazoo, MI](https://nursingjobs.now/occupations/licensed-practical-nurse/in/kalamazoo-mi?utm_source=github&utm_medium=lpn-jobs-list) (15), [Muskegon, MI](https://nursingjobs.now/occupations/licensed-practical-nurse/in/muskegon-mi?utm_source=github&utm_medium=lpn-jobs-list) (11), [Jackson, MI](https://nursingjobs.now/occupations/licensed-practical-nurse/in/jackson-mi?utm_source=github&utm_medium=lpn-jobs-list) (10), [Ann Arbor, MI](https://nursingjobs.now/occupations/licensed-practical-nurse/in/ann-arbor-mi?utm_source=github&utm_medium=lpn-jobs-list) (9), [Battle Creek, MI](https://nursingjobs.now/occupations/licensed-practical-nurse/in/battle-creek-mi?utm_source=github&utm_medium=lpn-jobs-list) (9), [Flint, MI](https://nursingjobs.now/occupations/licensed-practical-nurse/in/flint-mi?utm_source=github&utm_medium=lpn-jobs-list) (9), [Niles, MI](https://nursingjobs.now/occupations/licensed-practical-nurse/in/niles-mi?utm_source=github&utm_medium=lpn-jobs-list) (9), [Saginaw, MI](https://nursingjobs.now/occupations/licensed-practical-nurse/in/saginaw-mi?utm_source=github&utm_medium=lpn-jobs-list) (7).
 
 **224 open in Michigan. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $29.75 and $36.08, with $33.87 in the middle. The 42 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/licensed-practical-nurse/michigan?utm_source=github&utm_medium=lpn-jobs-list).
 

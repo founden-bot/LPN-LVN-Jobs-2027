@@ -5,7 +5,7 @@ description: "8 open LPN and LVN jobs in Columbia, South Carolina, with the pay 
 
 # LPN and LVN Jobs in Columbia, SC (2027)
 
-**8 open LPN and LVN jobs in Columbia, SC, are on this list. Updated Dec 29, 2026.** It holds some of each state's jobs: [all of them in South Carolina, with filters](https://nursingjobs.now/occupations/licensed-practical-nurse/south-carolina?utm_source=github&utm_medium=lpn-jobs-list).
+**8 open LPN and LVN jobs in Columbia, SC, are on this list. Updated Dec 29, 2026.** It holds some of each state's jobs: [all 36 LPN and LVN jobs in the Columbia, SC area](https://nursingjobs.now/occupations/licensed-practical-nurse/in/columbia-sc?utm_source=github&utm_medium=lpn-jobs-list).
 
 "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
 

@@ -1,6 +1,6 @@
 ---
 title: "LPN and LVN Jobs in Arkansas (2027)"
-description: "170 open LPN and LVN jobs in Arkansas, at Mercy, Baptist Memorial Health Care, StoneBridge Senior Living and others, with the pay each posting states. Updated every day."
+description: "170 open LPN and LVN jobs in Arkansas, at Mercy, Baptist Memorial Health Care, The Blossoms at West Dixon and others, with the pay each posting states. Updated every day."
 ---
 
 # LPN and LVN Jobs in Arkansas (2027)
@@ -12,6 +12,8 @@ Jobs whose page takes you straight to the application come first, then the newes
 [New LPN and LVN jobs in Arkansas by email, three times a week](https://nursingjobs.now/job-alerts?alert=licensed-practical-nurse%2Frole&state=AR&utm_source=github&utm_medium=lpn-jobs-list) · [All LPN and LVN jobs](../README.md) · [Other states](../README.md#by-state)
 
 By city: [Fort Smith](../cities/fort-smith-ar.md) (11), [Jonesboro](../cities/jonesboro-ar.md) (10), [Little Rock](../cities/little-rock-ar.md) (9)
+
+Every open job by city area, with pay and employers: [Memphis, TN](https://nursingjobs.now/occupations/licensed-practical-nurse/in/memphis-tn?utm_source=github&utm_medium=lpn-jobs-list) (69), [Little Rock, AR](https://nursingjobs.now/occupations/licensed-practical-nurse/in/little-rock-ar?utm_source=github&utm_medium=lpn-jobs-list) (30), [Jonesboro, AR](https://nursingjobs.now/occupations/licensed-practical-nurse/in/jonesboro-ar?utm_source=github&utm_medium=lpn-jobs-list) (27), [Fort Smith, AR](https://nursingjobs.now/occupations/licensed-practical-nurse/in/fort-smith-ar?utm_source=github&utm_medium=lpn-jobs-list) (22), [Fayetteville, AR](https://nursingjobs.now/occupations/licensed-practical-nurse/in/fayetteville-ar?utm_source=github&utm_medium=lpn-jobs-list) (14), [Hot Springs, AR](https://nursingjobs.now/occupations/licensed-practical-nurse/in/hot-springs-ar?utm_source=github&utm_medium=lpn-jobs-list) (9), [Texarkana, TX](https://nursingjobs.now/occupations/licensed-practical-nurse/in/texarkana-tx?utm_source=github&utm_medium=lpn-jobs-list) (7).
 
 **170 open in Arkansas. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $25.69 and $31.14, with $30.00 in the middle. The 60 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/licensed-practical-nurse/arkansas?utm_source=github&utm_medium=lpn-jobs-list).
 

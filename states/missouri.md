@@ -1,6 +1,6 @@
 ---
 title: "LPN and LVN Jobs in Missouri (2027)"
-description: "507 open LPN and LVN jobs in Missouri, at Mercy, Maxim Healthcare Services, Presbyterian Manors of Mid-America and others, with the pay each posting states. Updated every day."
+description: "507 open LPN and LVN jobs in Missouri, at Mercy, Maxim Healthcare Services, Life Care Centers of America and others, with the pay each posting states. Updated every day."
 ---
 
 # LPN and LVN Jobs in Missouri (2027)
@@ -12,6 +12,8 @@ Jobs whose page takes you straight to the application come first, then the newes
 [New LPN and LVN jobs in Missouri by email, three times a week](https://nursingjobs.now/job-alerts?alert=licensed-practical-nurse%2Frole&state=MO&utm_source=github&utm_medium=lpn-jobs-list) · [All LPN and LVN jobs](../README.md) · [Other states](../README.md#by-state)
 
 By city: [St. Louis](../cities/st-louis-mo.md) (18), [Springfield](../cities/springfield-mo.md) (10), [Cape Girardeau](../cities/cape-girardeau-mo.md) (7), [Independence](../cities/independence-mo.md) (5)
+
+Every open job by city area, with pay and employers: [St. Louis, MO](https://nursingjobs.now/occupations/licensed-practical-nurse/in/st-louis-mo?utm_source=github&utm_medium=lpn-jobs-list) (185), [Kansas City, MO](https://nursingjobs.now/occupations/licensed-practical-nurse/in/kansas-city-mo?utm_source=github&utm_medium=lpn-jobs-list) (139), [Springfield, MO](https://nursingjobs.now/occupations/licensed-practical-nurse/in/springfield-mo?utm_source=github&utm_medium=lpn-jobs-list) (74), [Columbia, MO](https://nursingjobs.now/occupations/licensed-practical-nurse/in/columbia-mo?utm_source=github&utm_medium=lpn-jobs-list) (43), [St. Joseph, MO](https://nursingjobs.now/occupations/licensed-practical-nurse/in/st-joseph-mo?utm_source=github&utm_medium=lpn-jobs-list) (26), [Joplin, MO](https://nursingjobs.now/occupations/licensed-practical-nurse/in/joplin-mo?utm_source=github&utm_medium=lpn-jobs-list) (25), [Cape Girardeau, MO](https://nursingjobs.now/occupations/licensed-practical-nurse/in/cape-girardeau-mo?utm_source=github&utm_medium=lpn-jobs-list) (21), [Jefferson City, MO](https://nursingjobs.now/occupations/licensed-practical-nurse/in/jefferson-city-mo?utm_source=github&utm_medium=lpn-jobs-list) (14).
 
 **507 open in Missouri. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $29.30 and $35.46, with $32.50 in the middle. The 76 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/licensed-practical-nurse/missouri?utm_source=github&utm_medium=lpn-jobs-list).
 

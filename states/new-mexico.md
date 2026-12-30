@@ -1,6 +1,6 @@
 ---
 title: "LPN and LVN Jobs in New Mexico (2027)"
-description: "83 open LPN and LVN jobs in New Mexico, at Triage Staffing, Addus HomeCare, Tact Medical Staffing and others, with the pay each posting states. Updated every day."
+description: "83 open LPN and LVN jobs in New Mexico, at Triage Staffing, Addus HomeCare, Presbyterian Healthcare Services and others, with the pay each posting states. Updated every day."
 ---
 
 # LPN and LVN Jobs in New Mexico (2027)
@@ -12,6 +12,8 @@ Jobs whose page takes you straight to the application come first, then the newes
 [New LPN and LVN jobs in New Mexico by email, three times a week](https://nursingjobs.now/job-alerts?alert=licensed-practical-nurse%2Frole&state=NM&utm_source=github&utm_medium=lpn-jobs-list) · [All LPN and LVN jobs](../README.md) · [Other states](../README.md#by-state)
 
 By city: [Albuquerque](../cities/albuquerque-nm.md) (16), [Roswell](../cities/roswell-nm.md) (9)
+
+Every open job by city area, with pay and employers: [Albuquerque, NM](https://nursingjobs.now/occupations/licensed-practical-nurse/in/albuquerque-nm?utm_source=github&utm_medium=lpn-jobs-list) (33).
 
 **83 open in New Mexico. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $32.50 and $32.50, with $32.50 in the middle. The 41 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/licensed-practical-nurse/new-mexico?utm_source=github&utm_medium=lpn-jobs-list).
 

@@ -1,6 +1,6 @@
 ---
 title: "LPN and LVN Jobs in Virginia (2027)"
-description: "430 open LPN and LVN jobs in Virginia, at Maxim Healthcare Services, UnitedHealth Group, Riverside Health and others, with the pay each posting states. Updated every day."
+description: "430 open LPN and LVN jobs in Virginia, at Maxim Healthcare Services, UnitedHealth Group, Sentara Health and others, with the pay each posting states. Updated every day."
 ---
 
 # LPN and LVN Jobs in Virginia (2027)
@@ -12,6 +12,8 @@ Jobs whose page takes you straight to the application come first, then the newes
 [New LPN and LVN jobs in Virginia by email, three times a week](https://nursingjobs.now/job-alerts?alert=licensed-practical-nurse%2Frole&state=VA&utm_source=github&utm_medium=lpn-jobs-list) · [All LPN and LVN jobs](../README.md) · [Other states](../README.md#by-state)
 
 By city: [Norfolk](../cities/norfolk-va.md) (5), [Salem](../cities/salem-va.md) (5)
+
+Every open job by city area, with pay and employers: [Virginia Beach, VA](https://nursingjobs.now/occupations/licensed-practical-nurse/in/virginia-beach-va?utm_source=github&utm_medium=lpn-jobs-list) (145), [Washington, DC](https://nursingjobs.now/occupations/licensed-practical-nurse/in/washington-dc?utm_source=github&utm_medium=lpn-jobs-list) (130), [Richmond, VA](https://nursingjobs.now/occupations/licensed-practical-nurse/in/richmond-va?utm_source=github&utm_medium=lpn-jobs-list) (69), [Roanoke, VA](https://nursingjobs.now/occupations/licensed-practical-nurse/in/roanoke-va?utm_source=github&utm_medium=lpn-jobs-list) (40), [Kingsport, TN](https://nursingjobs.now/occupations/licensed-practical-nurse/in/kingsport-tn?utm_source=github&utm_medium=lpn-jobs-list) (32), [Lynchburg, VA](https://nursingjobs.now/occupations/licensed-practical-nurse/in/lynchburg-va?utm_source=github&utm_medium=lpn-jobs-list) (17), [Charlottesville, VA](https://nursingjobs.now/occupations/licensed-practical-nurse/in/charlottesville-va?utm_source=github&utm_medium=lpn-jobs-list) (11), [Harrisonburg, VA](https://nursingjobs.now/occupations/licensed-practical-nurse/in/harrisonburg-va?utm_source=github&utm_medium=lpn-jobs-list) (10), [Winchester, VA](https://nursingjobs.now/occupations/licensed-practical-nurse/in/winchester-va?utm_source=github&utm_medium=lpn-jobs-list) (10), [Blacksburg, VA](https://nursingjobs.now/occupations/licensed-practical-nurse/in/blacksburg-va?utm_source=github&utm_medium=lpn-jobs-list) (7), [Staunton, VA](https://nursingjobs.now/occupations/licensed-practical-nurse/in/staunton-va?utm_source=github&utm_medium=lpn-jobs-list) (6).
 
 **430 open in Virginia. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $29.55 and $34.34, with $31.50 in the middle. The 60 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/licensed-practical-nurse/virginia?utm_source=github&utm_medium=lpn-jobs-list).
 

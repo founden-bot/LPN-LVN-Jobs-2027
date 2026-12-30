@@ -5,7 +5,7 @@ description: "5 open LPN and LVN jobs in Norfolk, Virginia, with the pay each po
 
 # LPN and LVN Jobs in Norfolk, VA (2027)
 
-**5 open LPN and LVN jobs in Norfolk, VA, are on this list. Updated Dec 29, 2026.** It holds some of each state's jobs: [all of them in Virginia, with filters](https://nursingjobs.now/occupations/licensed-practical-nurse/virginia?utm_source=github&utm_medium=lpn-jobs-list).
+**5 open LPN and LVN jobs in Norfolk, VA, are on this list. Updated Dec 29, 2026.** It holds some of each state's jobs: [all 145 LPN and LVN jobs in the Virginia Beach, VA area](https://nursingjobs.now/occupations/licensed-practical-nurse/in/virginia-beach-va?utm_source=github&utm_medium=lpn-jobs-list).
 
 "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
 

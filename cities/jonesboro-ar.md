@@ -5,7 +5,7 @@ description: "10 open LPN and LVN jobs in Jonesboro, Arkansas, with the pay each
 
 # LPN and LVN Jobs in Jonesboro, AR (2027)
 
-**10 open LPN and LVN jobs in Jonesboro, AR, are on this list. Updated Dec 29, 2026.** It holds some of each state's jobs: [all of them in Arkansas, with filters](https://nursingjobs.now/occupations/licensed-practical-nurse/arkansas?utm_source=github&utm_medium=lpn-jobs-list).
+**10 open LPN and LVN jobs in Jonesboro, AR, are on this list. Updated Dec 29, 2026.** It holds some of each state's jobs: [all 27 LPN and LVN jobs in the Jonesboro, AR area](https://nursingjobs.now/occupations/licensed-practical-nurse/in/jonesboro-ar?utm_source=github&utm_medium=lpn-jobs-list).
 
 "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
 

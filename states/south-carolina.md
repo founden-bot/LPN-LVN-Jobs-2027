@@ -1,6 +1,6 @@
 ---
 title: "LPN and LVN Jobs in South Carolina (2027)"
-description: "255 open LPN and LVN jobs in South Carolina, at Maxim Healthcare Services, Angels of Care Pediatric Home Health, Nursa and others, with the pay each posting states. Updated every day."
+description: "255 open LPN and LVN jobs in South Carolina, at Maxim Healthcare Services, Angels of Care Pediatric Home Health, BAYADA Home Health Care and others, with the pay each posting states. Updated every day."
 ---
 
 # LPN and LVN Jobs in South Carolina (2027)
@@ -12,6 +12,8 @@ Jobs whose page takes you straight to the application come first, then the newes
 [New LPN and LVN jobs in South Carolina by email, three times a week](https://nursingjobs.now/job-alerts?alert=licensed-practical-nurse%2Frole&state=SC&utm_source=github&utm_medium=lpn-jobs-list) · [All LPN and LVN jobs](../README.md) · [Other states](../README.md#by-state)
 
 By city: [Columbia](../cities/columbia-sc.md) (8), [Greenville](../cities/greenville-sc.md) (5)
+
+Every open job by city area, with pay and employers: [Charlotte, NC](https://nursingjobs.now/occupations/licensed-practical-nurse/in/charlotte-nc?utm_source=github&utm_medium=lpn-jobs-list) (126), [Greenville, SC](https://nursingjobs.now/occupations/licensed-practical-nurse/in/greenville-sc?utm_source=github&utm_medium=lpn-jobs-list) (63), [Charleston, SC](https://nursingjobs.now/occupations/licensed-practical-nurse/in/charleston-sc?utm_source=github&utm_medium=lpn-jobs-list) (48), [Augusta, GA](https://nursingjobs.now/occupations/licensed-practical-nurse/in/augusta-ga?utm_source=github&utm_medium=lpn-jobs-list) (37), [Columbia, SC](https://nursingjobs.now/occupations/licensed-practical-nurse/in/columbia-sc?utm_source=github&utm_medium=lpn-jobs-list) (36), [Myrtle Beach, SC](https://nursingjobs.now/occupations/licensed-practical-nurse/in/myrtle-beach-sc?utm_source=github&utm_medium=lpn-jobs-list) (21), [Spartanburg, SC](https://nursingjobs.now/occupations/licensed-practical-nurse/in/spartanburg-sc?utm_source=github&utm_medium=lpn-jobs-list) (21), [Florence, SC](https://nursingjobs.now/occupations/licensed-practical-nurse/in/florence-sc?utm_source=github&utm_medium=lpn-jobs-list) (17), [Hilton Head Island, SC](https://nursingjobs.now/occupations/licensed-practical-nurse/in/hilton-head-island-sc?utm_source=github&utm_medium=lpn-jobs-list) (10).
 
 **255 open in South Carolina. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $28.00 and $36.82, with $33.01 in the middle. The 45 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/licensed-practical-nurse/south-carolina?utm_source=github&utm_medium=lpn-jobs-list).
 

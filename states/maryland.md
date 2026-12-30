@@ -13,6 +13,8 @@ Jobs whose page takes you straight to the application come first, then the newes
 
 By city: [Baltimore](../cities/baltimore-md.md) (5), [Crisfield](../cities/crisfield-md.md) (5)
 
+Every open job by city area, with pay and employers: [Philadelphia, PA](https://nursingjobs.now/occupations/licensed-practical-nurse/in/philadelphia-pa?utm_source=github&utm_medium=lpn-jobs-list) (263), [Washington, DC](https://nursingjobs.now/occupations/licensed-practical-nurse/in/washington-dc?utm_source=github&utm_medium=lpn-jobs-list) (130), [Baltimore, MD](https://nursingjobs.now/occupations/licensed-practical-nurse/in/baltimore-md?utm_source=github&utm_medium=lpn-jobs-list) (60), [Hagerstown, MD](https://nursingjobs.now/occupations/licensed-practical-nurse/in/hagerstown-md?utm_source=github&utm_medium=lpn-jobs-list) (25), [Lexington Park, MD](https://nursingjobs.now/occupations/licensed-practical-nurse/in/lexington-park-md?utm_source=github&utm_medium=lpn-jobs-list) (6).
+
 **144 open in Maryland. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $31.69 and $35.50, with $33.50 in the middle. The 46 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/licensed-practical-nurse/maryland?utm_source=github&utm_medium=lpn-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |

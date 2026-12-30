@@ -13,6 +13,8 @@ Jobs whose page takes you straight to the application come first, then the newes
 
 By city: [Florence](../cities/florence-al.md) (8), [Montgomery](../cities/montgomery-al.md) (5)
 
+Every open job by city area, with pay and employers: [Birmingham, AL](https://nursingjobs.now/occupations/licensed-practical-nurse/in/birmingham-al?utm_source=github&utm_medium=lpn-jobs-list) (56), [Montgomery, AL](https://nursingjobs.now/occupations/licensed-practical-nurse/in/montgomery-al?utm_source=github&utm_medium=lpn-jobs-list) (21), [Columbus, GA](https://nursingjobs.now/occupations/licensed-practical-nurse/in/columbus-ga?utm_source=github&utm_medium=lpn-jobs-list) (13), [Florence, AL](https://nursingjobs.now/occupations/licensed-practical-nurse/in/florence-al?utm_source=github&utm_medium=lpn-jobs-list) (13), [Dothan, AL](https://nursingjobs.now/occupations/licensed-practical-nurse/in/dothan-al?utm_source=github&utm_medium=lpn-jobs-list) (11), [Huntsville, AL](https://nursingjobs.now/occupations/licensed-practical-nurse/in/huntsville-al?utm_source=github&utm_medium=lpn-jobs-list) (10), [Mobile, AL](https://nursingjobs.now/occupations/licensed-practical-nurse/in/mobile-al?utm_source=github&utm_medium=lpn-jobs-list) (6), [Auburn, AL](https://nursingjobs.now/occupations/licensed-practical-nurse/in/auburn-al?utm_source=github&utm_medium=lpn-jobs-list) (5).
+
 **151 open in Alabama. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $27.75 and $30.08, with $30.08 in the middle. The 43 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/licensed-practical-nurse/alabama?utm_source=github&utm_medium=lpn-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |

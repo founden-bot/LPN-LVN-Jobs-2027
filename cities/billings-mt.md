@@ -5,7 +5,7 @@ description: "16 open LPN and LVN jobs in Billings, Montana, with the pay each p
 
 # LPN and LVN Jobs in Billings, MT (2027)
 
-**16 open LPN and LVN jobs in Billings, MT, are on this list. Updated Dec 29, 2026.** It holds some of each state's jobs: [all of them in Montana, with filters](https://nursingjobs.now/occupations/licensed-practical-nurse/montana?utm_source=github&utm_medium=lpn-jobs-list).
+**16 open LPN and LVN jobs in Billings, MT, are on this list. Updated Dec 29, 2026.** It holds some of each state's jobs: [all 22 LPN and LVN jobs in the Billings, MT area](https://nursingjobs.now/occupations/licensed-practical-nurse/in/billings-mt?utm_source=github&utm_medium=lpn-jobs-list).
 
 "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
 

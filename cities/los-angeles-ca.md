@@ -5,7 +5,7 @@ description: "6 open LPN and LVN jobs in Los Angeles, California, with the pay e
 
 # LPN and LVN Jobs in Los Angeles, CA (2027)
 
-**6 open LPN and LVN jobs in Los Angeles, CA, are on this list. Updated Dec 29, 2026.** It holds some of each state's jobs: [all of them in California, with filters](https://nursingjobs.now/occupations/licensed-practical-nurse/california?utm_source=github&utm_medium=lpn-jobs-list).
+**6 open LPN and LVN jobs in Los Angeles, CA, are on this list. Updated Dec 29, 2026.** It holds some of each state's jobs: [all 268 LPN and LVN jobs in the Los Angeles, CA area](https://nursingjobs.now/occupations/licensed-practical-nurse/in/los-angeles-ca?utm_source=github&utm_medium=lpn-jobs-list).
 
 "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
 

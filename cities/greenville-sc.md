@@ -5,7 +5,7 @@ description: "5 open LPN and LVN jobs in Greenville, South Carolina, with the pa
 
 # LPN and LVN Jobs in Greenville, SC (2027)
 
-**5 open LPN and LVN jobs in Greenville, SC, are on this list. Updated Dec 29, 2026.** It holds some of each state's jobs: [all of them in South Carolina, with filters](https://nursingjobs.now/occupations/licensed-practical-nurse/south-carolina?utm_source=github&utm_medium=lpn-jobs-list).
+**5 open LPN and LVN jobs in Greenville, SC, are on this list. Updated Dec 29, 2026.** It holds some of each state's jobs: [all 63 LPN and LVN jobs in the Greenville, SC area](https://nursingjobs.now/occupations/licensed-practical-nurse/in/greenville-sc?utm_source=github&utm_medium=lpn-jobs-list).
 
 "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
 

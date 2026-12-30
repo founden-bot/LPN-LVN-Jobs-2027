@@ -1,6 +1,6 @@
 ---
 title: "LPN and LVN Jobs in Washington (2027)"
-description: "218 open LPN and LVN jobs in Washington, at State of Washington (Veterans Homes & State Hospitals), Nursa, Life Care Centers of America and others, with the pay each posting states. Updated every day."
+description: "218 open LPN and LVN jobs in Washington, at Life Care Centers of America, Maxim Healthcare Services, Nursa and others, with the pay each posting states. Updated every day."
 ---
 
 # LPN and LVN Jobs in Washington (2027)
@@ -12,6 +12,8 @@ Jobs whose page takes you straight to the application come first, then the newes
 [New LPN and LVN jobs in Washington by email, three times a week](https://nursingjobs.now/job-alerts?alert=licensed-practical-nurse%2Frole&state=WA&utm_source=github&utm_medium=lpn-jobs-list) · [All LPN and LVN jobs](../README.md) · [Other states](../README.md#by-state)
 
 By city: [Tukwila](../cities/tukwila-wa.md) (5)
+
+Every open job by city area, with pay and employers: [Seattle, WA](https://nursingjobs.now/occupations/licensed-practical-nurse/in/seattle-wa?utm_source=github&utm_medium=lpn-jobs-list) (97), [Portland, OR](https://nursingjobs.now/occupations/licensed-practical-nurse/in/portland-or?utm_source=github&utm_medium=lpn-jobs-list) (83), [Olympia, WA](https://nursingjobs.now/occupations/licensed-practical-nurse/in/olympia-wa?utm_source=github&utm_medium=lpn-jobs-list) (29), [Spokane, WA](https://nursingjobs.now/occupations/licensed-practical-nurse/in/spokane-wa?utm_source=github&utm_medium=lpn-jobs-list) (21), [Bremerton, WA](https://nursingjobs.now/occupations/licensed-practical-nurse/in/bremerton-wa?utm_source=github&utm_medium=lpn-jobs-list) (9).
 
 **218 open in Washington. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $38.39 and $44.00, with $40.53 in the middle. The 43 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/licensed-practical-nurse/washington?utm_source=github&utm_medium=lpn-jobs-list).
 

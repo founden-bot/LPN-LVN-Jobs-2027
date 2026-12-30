@@ -1,6 +1,6 @@
 ---
 title: "LPN and LVN Jobs in Connecticut (2027)"
-description: "168 open LPN and LVN jobs in Connecticut, at Masonicare, UnitedHealth Group, Benchmark Senior Living and others, with the pay each posting states. Updated every day."
+description: "168 open LPN and LVN jobs in Connecticut, at Masonicare, UnitedHealth Group, Ark Healthcare and Rehabilitation at Branford Hills and others, with the pay each posting states. Updated every day."
 ---
 
 # LPN and LVN Jobs in Connecticut (2027)
@@ -12,6 +12,8 @@ Jobs whose page takes you straight to the application come first, then the newes
 [New LPN and LVN jobs in Connecticut by email, three times a week](https://nursingjobs.now/job-alerts?alert=licensed-practical-nurse%2Frole&state=CT&utm_source=github&utm_medium=lpn-jobs-list) · [All LPN and LVN jobs](../README.md) · [Other states](../README.md#by-state)
 
 By city: [Hartford](../cities/hartford-ct.md) (6)
+
+Every open job by city area, with pay and employers: [Hartford, CT](https://nursingjobs.now/occupations/licensed-practical-nurse/in/hartford-ct?utm_source=github&utm_medium=lpn-jobs-list) (68), [Bridgeport, CT](https://nursingjobs.now/occupations/licensed-practical-nurse/in/bridgeport-ct?utm_source=github&utm_medium=lpn-jobs-list) (37), [New Haven, CT](https://nursingjobs.now/occupations/licensed-practical-nurse/in/new-haven-ct?utm_source=github&utm_medium=lpn-jobs-list) (32), [Norwich, CT](https://nursingjobs.now/occupations/licensed-practical-nurse/in/norwich-ct?utm_source=github&utm_medium=lpn-jobs-list) (24), [Waterbury, CT](https://nursingjobs.now/occupations/licensed-practical-nurse/in/waterbury-ct?utm_source=github&utm_medium=lpn-jobs-list) (20).
 
 **168 open in Connecticut. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $33.19 and $37.00, with $34.50 in the middle. The 47 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/licensed-practical-nurse/connecticut?utm_source=github&utm_medium=lpn-jobs-list).
 

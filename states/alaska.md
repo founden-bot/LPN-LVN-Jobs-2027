@@ -1,6 +1,6 @@
 ---
 title: "LPN and LVN Jobs in Alaska (2027)"
-description: "36 open LPN and LVN jobs in Alaska, at Providence, American Traveler, Malone Healthcare and others, with the pay each posting states. Updated every day."
+description: "36 open LPN and LVN jobs in Alaska, at Malone Healthcare, American Traveler, Providence and others, with the pay each posting states. Updated every day."
 ---
 
 # LPN and LVN Jobs in Alaska (2027)
@@ -12,6 +12,8 @@ Jobs whose page takes you straight to the application come first, then the newes
 [New LPN and LVN jobs in Alaska by email, three times a week](https://nursingjobs.now/job-alerts?alert=licensed-practical-nurse%2Frole&state=AK&utm_source=github&utm_medium=lpn-jobs-list) · [All LPN and LVN jobs](../README.md) · [Other states](../README.md#by-state)
 
 By city: [Bethel](../cities/bethel-ak.md) (11), [Soldotna](../cities/soldotna-ak.md) (8), [Anchorage](../cities/anchorage-ak.md) (7)
+
+Every open job by city area, with pay and employers: [Anchorage, AK](https://nursingjobs.now/occupations/licensed-practical-nurse/in/anchorage-ak?utm_source=github&utm_medium=lpn-jobs-list) (7).
 
 **36 open in Alaska. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $36.79 and $41.21, with $36.99 in the middle. The 34 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/licensed-practical-nurse/alaska?utm_source=github&utm_medium=lpn-jobs-list).
 

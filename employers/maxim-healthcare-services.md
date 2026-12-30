@@ -5,7 +5,7 @@ description: "Open LPN and LVN jobs at Maxim Healthcare Services, with the pay e
 
 # Maxim Healthcare Services: LPN and LVN jobs (2027)
 
-**258 open LPN and LVN jobs at Maxim Healthcare Services, from its own job site. Updated Dec 29, 2026.** [Maxim Healthcare Services on NursingJobs.Now](https://nursingjobs.now/employers/maxim-healthcare-services?utm_source=github&utm_medium=lpn-jobs-list) has all of its jobs.
+**256 open LPN and LVN jobs at Maxim Healthcare Services, from its own job site. Updated Dec 29, 2026.** [Maxim Healthcare Services on NursingJobs.Now](https://nursingjobs.now/employers/maxim-healthcare-services?utm_source=github&utm_medium=lpn-jobs-list) has all of its jobs.
 
 "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
 
@@ -98,7 +98,6 @@ description: "Open LPN and LVN jobs at Maxim Healthcare Services, with the pay e
 | [LPN Skilled Nursing 1.1](https://nursingjobs.now/jobs/maxim-healthcare-services/lpn-skilled-nursing-1-1?utm_source=github&utm_medium=lpn-jobs-list) | Hillsboro, KY | $28-$33/hr | Dec 18 |
 | [Overnight Pediatric LPN](https://nursingjobs.now/jobs/maxim-healthcare-services/overnight-pediatric-lpn?utm_source=github&utm_medium=lpn-jobs-list) | Chandler, AZ | $32 - $35 per hour | Dec 18 |
 | [Private Duty Nursing - LPN](https://nursingjobs.now/jobs/maxim-healthcare-services/private-duty-nursing-lpn?utm_source=github&utm_medium=lpn-jobs-list) | Frazeysburg, OH | $25 - $29 / per hour | Dec 18 |
-| [Homecare LPN Transition Team](https://nursingjobs.now/jobs/maxim-healthcare-services/homecare-lpn-transition-team?utm_source=github&utm_medium=lpn-jobs-list) | McCandless Township, PA | $37.50 - $40.50 / per hour | Dec 17 |
 | [LPN - Adult Ventilator Management](https://nursingjobs.now/jobs/maxim-healthcare-services/lpn-adult-ventilator-management?utm_source=github&utm_medium=lpn-jobs-list) | Gloucester Point, VA | $30-$38/hr | Dec 17 |
 | [LPN - Part Time - Private Duty](https://nursingjobs.now/jobs/maxim-healthcare-services/lpn-part-time-private-duty?utm_source=github&utm_medium=lpn-jobs-list) | Ripley, WV | $24-$28/hr | Dec 17 |
 | [LPN - Pediatric Care - 1.1](https://nursingjobs.now/jobs/maxim-healthcare-services/lpn-pediatric-care-1-1?utm_source=github&utm_medium=lpn-jobs-list) | Hampton, VA | $30-$35/hr | Dec 17 |
@@ -163,3 +162,4 @@ description: "Open LPN and LVN jobs at Maxim Healthcare Services, with the pay e
 | [LPN - PDN 1 on 1](https://nursingjobs.now/jobs/maxim-healthcare-services/lpn-pdn-1-on-1?utm_source=github&utm_medium=lpn-jobs-list) | Elizabethton, TN | $26 - $32 / per hour | Dec 11 |
 | [LPN - Private Duty Nursing (Novice Nurse)](https://nursingjobs.now/jobs/maxim-healthcare-services/lpn-private-duty-nursing-novice-nurse?utm_source=github&utm_medium=lpn-jobs-list) | Mountain City, TN | $24 - $28 / per hour | Dec 11 |
 | [LPN Homecare 1.1 (Novice Nurse)](https://nursingjobs.now/jobs/maxim-healthcare-services/lpn-homecare-1-1-novice-nurse?utm_source=github&utm_medium=lpn-jobs-list) | Bluff City, TN | $24 - $28 / per hour | Dec 11 |
+| [LPN Homecare Kankakee](https://nursingjobs.now/jobs/maxim-healthcare-services/lpn-homecare-kankakee?utm_source=github&utm_medium=lpn-jobs-list) | Kankakee, IL | $32 - $35/hour | Dec 11 |
