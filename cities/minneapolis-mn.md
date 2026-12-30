@@ -1,0 +1,20 @@
+---
+title: "LPN and LVN Jobs in Minneapolis, MN (2027)"
+description: "5 open LPN and LVN jobs in Minneapolis, Minnesota, with the pay each posting states. Updated every day."
+---
+
+# LPN and LVN Jobs in Minneapolis, MN (2027)
+
+**5 open LPN and LVN jobs in Minneapolis, MN, are on this list. Updated Dec 30, 2026.** It holds some of each state's jobs: [all 177 LPN and LVN jobs in the Minneapolis-St. Paul, MN area](https://nursingjobs.now/occupations/licensed-practical-nurse/in/minneapolis-st-paul-mn?utm_source=github&utm_medium=lpn-jobs-list).
+
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
+
+[This list in Minnesota](../states/minnesota.md) · [New ones by email, three times a week](https://nursingjobs.now/job-alerts?alert=licensed-practical-nurse%2Frole&state=MN&utm_source=github&utm_medium=lpn-jobs-list) · [All LPN and LVN jobs](../README.md)
+
+| Employer | Job | Pay in the posting | Posted on |
+|---|---|---|---|
+| Hennepin Healthcare | [Medical Assistant or LPN (1.0 FTE) - Whittier Clinic](https://nursingjobs.now/jobs/hennepin-healthcare/medical-assistant-or-lpn-1-0-fte-whittier-clinic?utm_source=github&utm_medium=lpn-jobs-list) | $23.56-$30.39/hr | Dec 30 |
+| StoryPoint | [Wellness Operations Specialist - LPN/RN](https://nursingjobs.now/jobs/storypoint/wellness-operations-specialist-lpn-rn?utm_source=github&utm_medium=lpn-jobs-list) |  | Dec 30 |
+| Cassia | [Licensed Practical Nurse LPN](https://nursingjobs.now/jobs/cassia/licensed-practical-nurse-lpn?utm_source=github&utm_medium=lpn-jobs-list) | $23.75-$37.82/hr | Dec 29 |
+| DaVita | [Licensed Practical Nurse](https://nursingjobs.now/jobs/davita/licensed-practical-nurse?utm_source=github&utm_medium=lpn-jobs-list) |  | Dec 29 |
+| Sono Bello | [Licensed Practical Nurse](https://nursingjobs.now/jobs/sono-bello/licensed-practical-nurse?utm_source=github&utm_medium=lpn-jobs-list) |  | Dec 28 |

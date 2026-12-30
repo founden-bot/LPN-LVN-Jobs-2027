@@ -5,14 +5,15 @@ description: "Open LPN and LVN jobs at CSL Plasma, with the pay each posting sta
 
 # CSL Plasma: LPN and LVN jobs (2027)
 
-**9 open LPN and LVN jobs at CSL Plasma, from its own job site. Updated Dec 29, 2026.** [CSL Plasma on NursingJobs.Now](https://nursingjobs.now/employers/csl-plasma?utm_source=github&utm_medium=lpn-jobs-list) has all of its jobs.
+**10 open LPN and LVN jobs at CSL Plasma, from its own job site. Updated Dec 30, 2026.** [CSL Plasma on NursingJobs.Now](https://nursingjobs.now/employers/csl-plasma?utm_source=github&utm_medium=lpn-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
 [All LPN and LVN jobs](../README.md)
 
 | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|
+| [Licensed Practical Nurse, LPN - Wichita, KS](https://nursingjobs.now/jobs/csl-plasma/licensed-practical-nurse-lpn-wichita-ks?utm_source=github&utm_medium=lpn-jobs-list) | Wichita, KS |  | Dec 29 |
 | [Licensed Practical Nurse, LPN - Mustang, OK](https://nursingjobs.now/jobs/csl-plasma/licensed-practical-nurse-lpn-mustang-ok?utm_source=github&utm_medium=lpn-jobs-list) | Mustang, OK |  | Dec 28 |
 | [Licensed Practical Nurse, LPN - Topeka, KS](https://nursingjobs.now/jobs/csl-plasma/licensed-practical-nurse-lpn-topeka-ks?utm_source=github&utm_medium=lpn-jobs-list) | Topeka, KS |  | Dec 28 |
 | [Medical Staff Associate - LPN/RN/LVN/AEMT/Paramedic - Mustang, OK](https://nursingjobs.now/jobs/csl-plasma/medical-staff-associate-lpn-rn-lvn-aemt-paramedic-mustang-ok?utm_source=github&utm_medium=lpn-jobs-list) | Mustang, OK |  | Dec 28 |

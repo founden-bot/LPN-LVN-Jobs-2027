@@ -5,16 +5,16 @@ description: "Open LPN and LVN jobs at Mercy, with the pay each posting states. 
 
 # Mercy: LPN and LVN jobs (2027)
 
-**45 open LPN and LVN jobs at Mercy, from its own job site. Updated Dec 29, 2026.** [Mercy on NursingJobs.Now](https://nursingjobs.now/employers/mercy?utm_source=github&utm_medium=lpn-jobs-list) has all of its jobs.
+**42 open LPN and LVN jobs at Mercy, from its own job site. Updated Dec 30, 2026.** [Mercy on NursingJobs.Now](https://nursingjobs.now/employers/mercy?utm_source=github&utm_medium=lpn-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
 [All LPN and LVN jobs](../README.md)
 
 | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|
+| [Specialty - LPN: FT, Days, Endocrinology Clinic](https://nursingjobs.now/jobs/mercy/specialty-lpn-ft-days-endocrinology-clinic?utm_source=github&utm_medium=lpn-jobs-list) | Cape Girardeau, MO |  | Dec 29 |
 | [LPN, Med Surg, Part-time 24hrs, Weekend](https://nursingjobs.now/jobs/mercy/lpn-med-surg-part-time-24hrs-weekend?utm_source=github&utm_medium=lpn-jobs-list) | St. Louis, MO |  | Dec 28 |
-| [Licensed Practical Nurse - Mother Baby](https://nursingjobs.now/jobs/mercy/licensed-practical-nurse-mother-baby?utm_source=github&utm_medium=lpn-jobs-list) | Fort Smith, AR |  | Dec 28 |
 | [LPN/G-LPN (PCU) - part time, nights - Mercy Jefferson](https://nursingjobs.now/jobs/mercy/lpn-g-lpn-pcu-part-time-nights-mercy-jefferson?utm_source=github&utm_medium=lpn-jobs-list) | Festus, MO |  | Dec 22 |
 | [Licensed Practical Nurse - Medical 4 (4200/4300) Nights](https://nursingjobs.now/jobs/mercy/licensed-practical-nurse-medical-4-4200-4300-nights?utm_source=github&utm_medium=lpn-jobs-list) | Fort Smith, AR |  | Dec 21 |
 | [Specialty - LPN (Non-Exempt) (34003N)](https://nursingjobs.now/jobs/mercy/specialty-lpn-non-exempt-34003n?utm_source=github&utm_medium=lpn-jobs-list) | Cape Girardeau, MO |  | Dec 21 |
@@ -54,7 +54,4 @@ description: "Open LPN and LVN jobs at Mercy, with the pay each posting states. 
 | [LPN - Medical Telemetry (5200/5400) Nights](https://nursingjobs.now/jobs/mercy/lpn-medical-telemetry-5200-5400-nights?utm_source=github&utm_medium=lpn-jobs-list) | Fort Smith, AR |  | Nov 23 |
 | [LPN or LPN-Graduate Nurse Resident (FT, Nights)](https://nursingjobs.now/jobs/mercy/lpn-or-lpn-graduate-nurse-resident-ft-nights?utm_source=github&utm_medium=lpn-jobs-list) | Cape Girardeau, MO |  | Nov 23 |
 | [LPN - Med Surg - Full Time - Nights](https://nursingjobs.now/jobs/mercy/lpn-med-surg-full-time-nights?utm_source=github&utm_medium=lpn-jobs-list) | Troy and Perryville, MO |  | Nov 17 |
-| [LPN - PRN, Days, Primary Care Clinic](https://nursingjobs.now/jobs/mercy/lpn-prn-days-primary-care-clinic?utm_source=github&utm_medium=lpn-jobs-list) | Cape Girardeau, MO |  | Nov 17 |
 | [Licensed Practical Nurse - Surgical 4 (4400/4500) Nights](https://nursingjobs.now/jobs/mercy/licensed-practical-nurse-surgical-4-4400-4500-nights?utm_source=github&utm_medium=lpn-jobs-list) | Fort Smith, AR |  | Oct 7 |
-| [Primary Care Assistant MA or LPN - Ardmore Commerce St](https://nursingjobs.now/jobs/mercy/primary-care-assistant-ma-or-lpn-ardmore-commerce-st?utm_source=github&utm_medium=lpn-jobs-list) | Oklahoma |  | Dec 23 |
-| [Primary Care Assistant MA or LPN - Edmond I-35 North](https://nursingjobs.now/jobs/mercy/primary-care-assistant-ma-or-lpn-edmond-i-35-north?utm_source=github&utm_medium=lpn-jobs-list) | Oklahoma |  | Dec 23 |

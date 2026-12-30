@@ -5,9 +5,9 @@ description: "10 open LPN and LVN jobs in Newark, Delaware, with the pay each po
 
 # LPN and LVN Jobs in Newark, DE (2027)
 
-**10 open LPN and LVN jobs in Newark, DE, are on this list. Updated Dec 29, 2026.** It holds some of each state's jobs: [all of them in Delaware, with filters](https://nursingjobs.now/occupations/licensed-practical-nurse/delaware?utm_source=github&utm_medium=lpn-jobs-list).
+**10 open LPN and LVN jobs in Newark, DE, are on this list. Updated Dec 30, 2026.** It holds some of each state's jobs: [all of them in Delaware, with filters](https://nursingjobs.now/occupations/licensed-practical-nurse/delaware?utm_source=github&utm_medium=lpn-jobs-list).
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
 [This list in Delaware](../states/delaware.md) · [New ones by email, three times a week](https://nursingjobs.now/job-alerts?alert=licensed-practical-nurse%2Frole&state=DE&utm_source=github&utm_medium=lpn-jobs-list) · [All LPN and LVN jobs](../README.md)
 

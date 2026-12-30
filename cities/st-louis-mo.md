@@ -1,13 +1,13 @@
 ---
 title: "LPN and LVN Jobs in St. Louis, MO (2027)"
-description: "18 open LPN and LVN jobs in St. Louis, Missouri, with the pay each posting states. Updated every day."
+description: "14 open LPN and LVN jobs in St. Louis, Missouri, with the pay each posting states. Updated every day."
 ---
 
 # LPN and LVN Jobs in St. Louis, MO (2027)
 
-**18 open LPN and LVN jobs in St. Louis, MO, are on this list. Updated Dec 29, 2026.** It holds some of each state's jobs: [all 185 LPN and LVN jobs in the St. Louis, MO area](https://nursingjobs.now/occupations/licensed-practical-nurse/in/st-louis-mo?utm_source=github&utm_medium=lpn-jobs-list).
+**14 open LPN and LVN jobs in St. Louis, MO, are on this list. Updated Dec 30, 2026.** It holds some of each state's jobs: [all 183 LPN and LVN jobs in the St. Louis, MO area](https://nursingjobs.now/occupations/licensed-practical-nurse/in/st-louis-mo?utm_source=github&utm_medium=lpn-jobs-list).
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
 [This list in Missouri](../states/missouri.md) · [New ones by email, three times a week](https://nursingjobs.now/job-alerts?alert=licensed-practical-nurse%2Frole&state=MO&utm_source=github&utm_medium=lpn-jobs-list) · [All LPN and LVN jobs](../README.md)
 
@@ -25,9 +25,5 @@ description: "18 open LPN and LVN jobs in St. Louis, Missouri, with the pay each
 | Mercy | [LPN, Ortho, PRN](https://nursingjobs.now/jobs/mercy/lpn-ortho-prn?utm_source=github&utm_medium=lpn-jobs-list) |  | Dec 2 |
 | Mercy | [Licensed Practical Nurse, LPN, PT, Nights](https://nursingjobs.now/jobs/mercy/licensed-practical-nurse-lpn-pt-nights?utm_source=github&utm_medium=lpn-jobs-list) |  | Dec 2 |
 | Mercy | [Licensed Practical Nurse, LPN, Ortho, FT, Nights](https://nursingjobs.now/jobs/mercy/licensed-practical-nurse-lpn-ortho-ft-nights?utm_source=github&utm_medium=lpn-jobs-list) |  | Nov 30 |
-| Advantis Medical | [LPN LPN Travel](https://nursingjobs.now/jobs/advantis-medical/lpn-lpn-travel?utm_source=github&utm_medium=lpn-jobs-list) | $1,078-$1,977/wk | Dec 28 |
-| Cedarhurst | [Licensed Practical Nurse (LPN)](https://nursingjobs.now/jobs/cedarhurst/licensed-practical-nurse-lpn?utm_source=github&utm_medium=lpn-jobs-list) |  | Dec 28 |
-| LifePoint Health | [Licensed Practical Nurse (LPN) Rehabilitation](https://nursingjobs.now/jobs/lifepoint-health/licensed-practical-nurse-lpn-rehabilitation?utm_source=github&utm_medium=lpn-jobs-list) |  | Dec 28 |
-| Stone Harbor Staffing Group (Tidepoint) | [Travel LPN/LVN](https://nursingjobs.now/jobs/stone-harbor-staffing/travel-lpn-lvn?utm_source=github&utm_medium=lpn-jobs-list) | $957-$2,677/wk | Dec 28 |
-| Life Care Centers of America | [LPN Licensed Practical Nurse $7,500 Sign-On Bonus](https://nursingjobs.now/jobs/life-care-centers-of-america/lpn-licensed-practical-nurse-7-500-sign-on-bonus?utm_source=github&utm_medium=lpn-jobs-list) |  | Dec 23 |
-| Life Care Centers of America | [LPN Licensed Practical Nurse $7,500 Sign-On Bonus for Qualified Candidates](https://nursingjobs.now/jobs/life-care-centers-of-america/lpn-licensed-practical-nurse-7-500-sign-on-bonus-for-qualified-candidates?utm_source=github&utm_medium=lpn-jobs-list) |  | Dec 23 |
+| Advantis Medical | [LPN LPN Travel](https://nursingjobs.now/jobs/advantis-medical/lpn-lpn-travel?utm_source=github&utm_medium=lpn-jobs-list) | $1,078-$1,977/wk | Dec 29 |
+| LifePoint Health | [Licensed Practical Nurse (LPN) Rehabilitation](https://nursingjobs.now/jobs/lifepoint-health/licensed-practical-nurse-lpn-rehabilitation?utm_source=github&utm_medium=lpn-jobs-list) |  | Dec 29 |

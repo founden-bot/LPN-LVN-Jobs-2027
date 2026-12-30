@@ -5,9 +5,9 @@ description: "6 open LPN and LVN jobs in Tyndall, South Dakota, with the pay eac
 
 # LPN and LVN Jobs in Tyndall, SD (2027)
 
-**6 open LPN and LVN jobs in Tyndall, SD, are on this list. Updated Dec 29, 2026.** It holds some of each state's jobs: [all of them in South Dakota, with filters](https://nursingjobs.now/occupations/licensed-practical-nurse/south-dakota?utm_source=github&utm_medium=lpn-jobs-list).
+**6 open LPN and LVN jobs in Tyndall, SD, are on this list. Updated Dec 30, 2026.** It holds some of each state's jobs: [all of them in South Dakota, with filters](https://nursingjobs.now/occupations/licensed-practical-nurse/south-dakota?utm_source=github&utm_medium=lpn-jobs-list).
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
 [This list in South Dakota](../states/south-dakota.md) · [New ones by email, three times a week](https://nursingjobs.now/job-alerts?alert=licensed-practical-nurse%2Frole&state=SD&utm_source=github&utm_medium=lpn-jobs-list) · [All LPN and LVN jobs](../README.md)
 

@@ -5,9 +5,9 @@ description: "Open LPN and LVN jobs at AB Staffing Solutions, with the pay each 
 
 # AB Staffing Solutions: LPN and LVN jobs (2027)
 
-**6 open LPN and LVN jobs at AB Staffing Solutions, from its own job site. Updated Dec 29, 2026.** [AB Staffing Solutions on NursingJobs.Now](https://nursingjobs.now/employers/ab-staffing-solutions?utm_source=github&utm_medium=lpn-jobs-list) has all of its jobs.
+**6 open LPN and LVN jobs at AB Staffing Solutions, from its own job site. Updated Dec 30, 2026.** [AB Staffing Solutions on NursingJobs.Now](https://nursingjobs.now/employers/ab-staffing-solutions?utm_source=github&utm_medium=lpn-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
 [All LPN and LVN jobs](../README.md)
 

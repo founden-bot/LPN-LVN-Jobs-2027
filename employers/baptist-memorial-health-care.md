@@ -5,9 +5,9 @@ description: "Open LPN and LVN jobs at Baptist Memorial Health Care, with the pa
 
 # Baptist Memorial Health Care: LPN and LVN jobs (2027)
 
-**15 open LPN and LVN jobs at Baptist Memorial Health Care, from its own job site. Updated Dec 29, 2026.** [Baptist Memorial Health Care on NursingJobs.Now](https://nursingjobs.now/employers/baptist-memorial-health-care?utm_source=github&utm_medium=lpn-jobs-list) has all of its jobs.
+**14 open LPN and LVN jobs at Baptist Memorial Health Care, from its own job site. Updated Dec 30, 2026.** [Baptist Memorial Health Care on NursingJobs.Now](https://nursingjobs.now/employers/baptist-memorial-health-care?utm_source=github&utm_medium=lpn-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
 [All LPN and LVN jobs](../README.md)
 
@@ -20,7 +20,6 @@ description: "Open LPN and LVN jobs at Baptist Memorial Health Care, with the pa
 | [LPN: Cardiology](https://nursingjobs.now/jobs/baptist-memorial-health-care/lpn-cardiology?utm_source=github&utm_medium=lpn-jobs-list) | Jonesboro, AR |  | Nov 18 |
 | [LPN-Expanded II PRN](https://nursingjobs.now/jobs/baptist-memorial-health-care/lpn-expanded-ii-prn?utm_source=github&utm_medium=lpn-jobs-list) | Calhoun City, MS |  | Nov 16 |
 | [LPN: Dermatology](https://nursingjobs.now/jobs/baptist-memorial-health-care/lpn-dermatology?utm_source=github&utm_medium=lpn-jobs-list) | Jonesboro, AR |  | Nov 10 |
-| [LPN: Endocrinology](https://nursingjobs.now/jobs/baptist-memorial-health-care/lpn-endocrinology?utm_source=github&utm_medium=lpn-jobs-list) | Jonesboro, AR |  | Nov 10 |
 | [LPN: Trumann](https://nursingjobs.now/jobs/baptist-memorial-health-care/lpn-trumann?utm_source=github&utm_medium=lpn-jobs-list) | Trumann, AR |  | Nov 10 |
 | [LPN-Expanded II](https://nursingjobs.now/jobs/baptist-memorial-health-care/lpn-expanded-ii?utm_source=github&utm_medium=lpn-jobs-list) | Calhoun City, MS |  | Nov 6 |
 | [LPN-Seasonal Nurse No Benefits](https://nursingjobs.now/jobs/baptist-memorial-health-care/lpn-seasonal-nurse-no-benefits?utm_source=github&utm_medium=lpn-jobs-list) | Calhoun City, MS |  | Oct 28 |

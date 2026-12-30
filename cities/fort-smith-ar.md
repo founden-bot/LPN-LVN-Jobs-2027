@@ -1,19 +1,18 @@
 ---
 title: "LPN and LVN Jobs in Fort Smith, AR (2027)"
-description: "11 open LPN and LVN jobs in Fort Smith, Arkansas, with the pay each posting states. Updated every day."
+description: "10 open LPN and LVN jobs in Fort Smith, Arkansas, with the pay each posting states. Updated every day."
 ---
 
 # LPN and LVN Jobs in Fort Smith, AR (2027)
 
-**11 open LPN and LVN jobs in Fort Smith, AR, are on this list. Updated Dec 29, 2026.** It holds some of each state's jobs: [all 22 LPN and LVN jobs in the Fort Smith, AR area](https://nursingjobs.now/occupations/licensed-practical-nurse/in/fort-smith-ar?utm_source=github&utm_medium=lpn-jobs-list).
+**10 open LPN and LVN jobs in Fort Smith, AR, are on this list. Updated Dec 30, 2026.** It holds some of each state's jobs: [all 20 LPN and LVN jobs in the Fort Smith, AR area](https://nursingjobs.now/occupations/licensed-practical-nurse/in/fort-smith-ar?utm_source=github&utm_medium=lpn-jobs-list).
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
 [This list in Arkansas](../states/arkansas.md) · [New ones by email, three times a week](https://nursingjobs.now/job-alerts?alert=licensed-practical-nurse%2Frole&state=AR&utm_source=github&utm_medium=lpn-jobs-list) · [All LPN and LVN jobs](../README.md)
 
 | Employer | Job | Pay in the posting | Posted on |
 |---|---|---|---|
-| Mercy | [Licensed Practical Nurse - Mother Baby](https://nursingjobs.now/jobs/mercy/licensed-practical-nurse-mother-baby?utm_source=github&utm_medium=lpn-jobs-list) |  | Dec 28 |
 | Mercy | [Licensed Practical Nurse - Medical 4 (4200/4300) Nights](https://nursingjobs.now/jobs/mercy/licensed-practical-nurse-medical-4-4200-4300-nights?utm_source=github&utm_medium=lpn-jobs-list) |  | Dec 21 |
 | Mercy | [LPN - 79th St Clinic](https://nursingjobs.now/jobs/mercy/lpn-79th-st-clinic?utm_source=github&utm_medium=lpn-jobs-list) |  | Dec 17 |
 | Mercy | [LPN - Palliative Care Clinic](https://nursingjobs.now/jobs/mercy/lpn-palliative-care-clinic?utm_source=github&utm_medium=lpn-jobs-list) |  | Dec 15 |
@@ -23,4 +22,4 @@ description: "11 open LPN and LVN jobs in Fort Smith, Arkansas, with the pay eac
 | Mercy | [LPN - Podiatry](https://nursingjobs.now/jobs/mercy/lpn-podiatry?utm_source=github&utm_medium=lpn-jobs-list) |  | Nov 30 |
 | Mercy | [LPN - Medical Telemetry (5200/5400) Nights](https://nursingjobs.now/jobs/mercy/lpn-medical-telemetry-5200-5400-nights?utm_source=github&utm_medium=lpn-jobs-list) |  | Nov 23 |
 | Mercy | [Licensed Practical Nurse - Surgical 4 (4400/4500) Nights](https://nursingjobs.now/jobs/mercy/licensed-practical-nurse-surgical-4-4400-4500-nights?utm_source=github&utm_medium=lpn-jobs-list) |  | Oct 7 |
-| Humana | [Home Health Licensed Practical Nurse](https://nursingjobs.now/jobs/humana/home-health-licensed-practical-nurse?utm_source=github&utm_medium=lpn-jobs-list) | $47,700-$87,600/yr | Dec 28 |
+| Humana | [Home Health Licensed Practical Nurse](https://nursingjobs.now/jobs/humana/home-health-licensed-practical-nurse?utm_source=github&utm_medium=lpn-jobs-list) | $47,700-$87,600/yr | Dec 29 |

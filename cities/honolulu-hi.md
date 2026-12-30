@@ -5,9 +5,9 @@ description: "6 open LPN and LVN jobs in Honolulu, Hawaii, with the pay each pos
 
 # LPN and LVN Jobs in Honolulu, HI (2027)
 
-**6 open LPN and LVN jobs in Honolulu, HI, are on this list. Updated Dec 29, 2026.** It holds some of each state's jobs: [all of them in Hawaii, with filters](https://nursingjobs.now/occupations/licensed-practical-nurse/hawaii?utm_source=github&utm_medium=lpn-jobs-list).
+**6 open LPN and LVN jobs in Honolulu, HI, are on this list. Updated Dec 30, 2026.** It holds some of each state's jobs: [all of them in Hawaii, with filters](https://nursingjobs.now/occupations/licensed-practical-nurse/hawaii?utm_source=github&utm_medium=lpn-jobs-list).
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
 [This list in Hawaii](../states/hawaii.md) · [New ones by email, three times a week](https://nursingjobs.now/job-alerts?alert=licensed-practical-nurse%2Frole&state=HI&utm_source=github&utm_medium=lpn-jobs-list) · [All LPN and LVN jobs](../README.md)
 

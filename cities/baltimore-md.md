@@ -5,9 +5,9 @@ description: "5 open LPN and LVN jobs in Baltimore, Maryland, with the pay each 
 
 # LPN and LVN Jobs in Baltimore, MD (2027)
 
-**5 open LPN and LVN jobs in Baltimore, MD, are on this list. Updated Dec 29, 2026.** It holds some of each state's jobs: [all 60 LPN and LVN jobs in the Baltimore, MD area](https://nursingjobs.now/occupations/licensed-practical-nurse/in/baltimore-md?utm_source=github&utm_medium=lpn-jobs-list).
+**5 open LPN and LVN jobs in Baltimore, MD, are on this list. Updated Dec 30, 2026.** It holds some of each state's jobs: [all 59 LPN and LVN jobs in the Baltimore, MD area](https://nursingjobs.now/occupations/licensed-practical-nurse/in/baltimore-md?utm_source=github&utm_medium=lpn-jobs-list).
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
 [This list in Maryland](../states/maryland.md) · [New ones by email, three times a week](https://nursingjobs.now/job-alerts?alert=licensed-practical-nurse%2Frole&state=MD&utm_source=github&utm_medium=lpn-jobs-list) · [All LPN and LVN jobs](../README.md)
 

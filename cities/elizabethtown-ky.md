@@ -1,21 +1,22 @@
 ---
 title: "LPN and LVN Jobs in Elizabethtown, KY (2027)"
-description: "6 open LPN and LVN jobs in Elizabethtown, Kentucky, with the pay each posting states. Updated every day."
+description: "7 open LPN and LVN jobs in Elizabethtown, Kentucky, with the pay each posting states. Updated every day."
 ---
 
 # LPN and LVN Jobs in Elizabethtown, KY (2027)
 
-**6 open LPN and LVN jobs in Elizabethtown, KY, are on this list. Updated Dec 29, 2026.** It holds some of each state's jobs: [all of them in Kentucky, with filters](https://nursingjobs.now/occupations/licensed-practical-nurse/kentucky?utm_source=github&utm_medium=lpn-jobs-list).
+**7 open LPN and LVN jobs in Elizabethtown, KY, are on this list. Updated Dec 30, 2026.** It holds some of each state's jobs: [all of them in Kentucky, with filters](https://nursingjobs.now/occupations/licensed-practical-nurse/kentucky?utm_source=github&utm_medium=lpn-jobs-list).
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
 [This list in Kentucky](../states/kentucky.md) · [New ones by email, three times a week](https://nursingjobs.now/job-alerts?alert=licensed-practical-nurse%2Frole&state=KY&utm_source=github&utm_medium=lpn-jobs-list) · [All LPN and LVN jobs](../README.md)
 
 | Employer | Job | Pay in the posting | Posted on |
 |---|---|---|---|
 | Maxim Healthcare Services | [Homecare - Licensed Practical Nurse (LPN)](https://nursingjobs.now/jobs/maxim-healthcare-services/homecare-licensed-practical-nurse-lpn?utm_source=github&utm_medium=lpn-jobs-list) | $28-$32 / per hour | Dec 7 |
-| AMN Healthcare | [Licensed Practical Nurse - Rehabilitation](https://nursingjobs.now/jobs/amn-healthcare/licensed-practical-nurse-rehabilitation?utm_source=github&utm_medium=lpn-jobs-list) | $1,217-$2,050/wk | Dec 28 |
+| AMN Healthcare | [Licensed Practical Nurse - Rehabilitation](https://nursingjobs.now/jobs/amn-healthcare/licensed-practical-nurse-rehabilitation?utm_source=github&utm_medium=lpn-jobs-list) | $1,217-$2,050/wk | Dec 29 |
+| Pulse Healthcare Services | [Licensed Practical Nurse, Rehab](https://nursingjobs.now/jobs/pulse-healthcare-services/licensed-practical-nurse-rehab?utm_source=github&utm_medium=lpn-jobs-list) |  | Dec 29 |
 | Encompass Health | [LPN/LVN](https://nursingjobs.now/jobs/encompass-health/lpn-lvn?utm_source=github&utm_medium=lpn-jobs-list) |  | Dec 28 |
-| Malone Healthcare | [Rehab - LVN / LPN](https://nursingjobs.now/jobs/malone-healthcare/rehab-lvn-lpn?utm_source=github&utm_medium=lpn-jobs-list) |  | Dec 25 |
+| Malone Healthcare | [Rehab - LVN / LPN](https://nursingjobs.now/jobs/malone-healthcare/rehab-lvn-lpn?utm_source=github&utm_medium=lpn-jobs-list) | $1,520-$1,694/wk | Dec 25 |
 | OneStaff Medical | [Travel Licensed Practical Nurse LPN Rehabilitation - Elizabethtown, KY](https://nursingjobs.now/jobs/onestaff-medical/travel-licensed-practical-nurse-lpn-rehabilitation-elizabethtown-ky?utm_source=github&utm_medium=lpn-jobs-list) | $705.35/wk | Dec 23 |
 | Supplemental Health Care | [Travel Lpn/lvn - Rehab Facility - Elizabethtown, KY](https://nursingjobs.now/jobs/supplemental-healthcare/travel-lpn-lvn-rehab-facility-elizabethtown-ky?utm_source=github&utm_medium=lpn-jobs-list) | $1197-$1309/wk | Dec 23 |

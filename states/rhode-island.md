@@ -1,33 +1,35 @@
 ---
 title: "LPN and LVN Jobs in Rhode Island (2027)"
-description: "36 open LPN and LVN jobs in Rhode Island, at Vibra Healthcare, Life Care Centers of America, Brookdale Senior Living and others, with the pay each posting states. Updated every day."
+description: "38 open LPN and LVN jobs in Rhode Island, at Vibra Healthcare, Benchmark Senior Living, Care New England and others, with the pay each posting states. Updated every day."
 ---
 
 # LPN and LVN Jobs in Rhode Island (2027)
 
 Jobs whose page takes you straight to the application come first, then the newest.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
 [New LPN and LVN jobs in Rhode Island by email, three times a week](https://nursingjobs.now/job-alerts?alert=licensed-practical-nurse%2Frole&state=RI&utm_source=github&utm_medium=lpn-jobs-list) · [All LPN and LVN jobs](../README.md) · [Other states](../README.md#by-state)
 
-By city: [Providence](../cities/providence-ri.md) (8), [Warwick](../cities/warwick-ri.md) (8)
+By city: [Providence](../cities/providence-ri.md) (10), [Warwick](../cities/warwick-ri.md) (8)
 
 Every open job by city area, with pay and employers: [Providence, RI](https://nursingjobs.now/occupations/licensed-practical-nurse/in/providence-ri?utm_source=github&utm_medium=lpn-jobs-list) (65).
 
-**36 open in Rhode Island. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $32.18 and $35.50, with $35.00 in the middle. The 30 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/licensed-practical-nurse/rhode-island?utm_source=github&utm_medium=lpn-jobs-list).
+**38 open in Rhode Island. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $31.05 and $35.50, with $33.78 in the middle. The 32 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/licensed-practical-nurse/rhode-island?utm_source=github&utm_medium=lpn-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
 | UnitedHealth Group | [LPN Home Health](https://nursingjobs.now/jobs/unitedhealth-group/lpn-home-health?utm_source=github&utm_medium=lpn-jobs-list) | Warwick, RI | $21.14-$44/hr | Dec 17 |
-| Life Care Centers of America | [LPN Licensed Practical Nurse](https://nursingjobs.now/jobs/life-care-centers-of-america/lpn-licensed-practical-nurse?utm_source=github&utm_medium=lpn-jobs-list) | Johnston and East Providence, RI |  | Dec 28 |
-| Brookdale Senior Living | [LPN or LVN](https://nursingjobs.now/jobs/brookdale-senior-living/lpn-or-lvn?utm_source=github&utm_medium=lpn-jobs-list) | Coventry, RI |  | Dec 28 |
+| Life Care Centers of America | [LPN Licensed Practical Nurse](https://nursingjobs.now/jobs/life-care-centers-of-america/lpn-licensed-practical-nurse?utm_source=github&utm_medium=lpn-jobs-list) | Johnston and East Providence, RI |  | Dec 29 |
+| Brookdale Senior Living | [LPN or LVN](https://nursingjobs.now/jobs/brookdale-senior-living/lpn-or-lvn?utm_source=github&utm_medium=lpn-jobs-list) | Coventry, RI |  | Dec 29 |
+| Octapharma Plasma | [Medical Professional, LPN](https://nursingjobs.now/jobs/octapharma-plasma/medical-professional-lpn?utm_source=github&utm_medium=lpn-jobs-list) | Providence, RI |  | Dec 29 |
+| Acadia Healthcare | [LPN Case Manager](https://nursingjobs.now/jobs/acadia-healthcare/lpn-case-manager?utm_source=github&utm_medium=lpn-jobs-list) | Providence and Woonsocket, RI | $26.64-$34.71/hr | Dec 29 |
+| Sevita | [Licensed Practical Nurse](https://nursingjobs.now/jobs/sevita/licensed-practical-nurse?utm_source=github&utm_medium=lpn-jobs-list) | Charlestown, RI |  | Dec 29 |
+| Brown University Health | [LPN - Providence, RI](https://nursingjobs.now/jobs/brown-university-health/lpn-providence-ri?utm_source=github&utm_medium=lpn-jobs-list) | Providence, RI |  | Dec 29 |
 | Life Care Centers of America | [MDS Nurse (Licensed Practical Nurse/LPN)](https://nursingjobs.now/jobs/life-care-centers-of-america/mds-nurse-licensed-practical-nurse-lpn?utm_source=github&utm_medium=lpn-jobs-list) | Johnston, RI |  | Dec 28 |
 | Benchmark Senior Living | [LPN - Part-time Assisted Living](https://nursingjobs.now/jobs/benchmark-senior-living/lpn-part-time-assisted-living?utm_source=github&utm_medium=lpn-jobs-list) | Westerly, RI |  | Dec 27 |
 | GreenTree Healthcare Management | [Licensed Practical Nurse (LPN)](https://nursingjobs.now/jobs/greentree-healthcare-management/licensed-practical-nurse-lpn?utm_source=github&utm_medium=lpn-jobs-list) | Bristol and Providence, RI |  | Dec 26 |
-| Octapharma Plasma | [Medical Professional, LPN](https://nursingjobs.now/jobs/octapharma-plasma/medical-professional-lpn?utm_source=github&utm_medium=lpn-jobs-list) | Providence, RI |  | Dec 23 |
 | BAYADA Home Health Care | [LPN - Nurse Residency](https://nursingjobs.now/jobs/bayada/lpn-nurse-residency?utm_source=github&utm_medium=lpn-jobs-list) | Providence, RI |  | Dec 22 |
-| Sevita | [Licensed Practical Nurse](https://nursingjobs.now/jobs/sevita/licensed-practical-nurse?utm_source=github&utm_medium=lpn-jobs-list) | Charlestown, RI |  | Dec 22 |
 | Life Care Centers of America | [LPN Personal Care Unit](https://nursingjobs.now/jobs/life-care-centers-of-america/lpn-personal-care-unit?utm_source=github&utm_medium=lpn-jobs-list) | Johnston, RI |  | Dec 20 |
 | Enhabit Home Health & Hospice | [Licensed Practical Nurse (LPN) - Home Health](https://nursingjobs.now/jobs/enhabit-home-health-and-hospice/licensed-practical-nurse-lpn-home-health?utm_source=github&utm_medium=lpn-jobs-list) | Warwick, RI |  | Dec 17 |
 | Enhabit Home Health & Hospice | [Licensed Practical Nurse (LPN) - Home Health - PRN](https://nursingjobs.now/jobs/enhabit-home-health-and-hospice/licensed-practical-nurse-lpn-home-health-prn?utm_source=github&utm_medium=lpn-jobs-list) | Warwick, RI |  | Dec 17 |

@@ -5,14 +5,16 @@ description: "Open LPN and LVN jobs at Acadia Healthcare, with the pay each post
 
 # Acadia Healthcare: LPN and LVN jobs (2027)
 
-**9 open LPN and LVN jobs at Acadia Healthcare, from its own job site. Updated Dec 29, 2026.** [Acadia Healthcare on NursingJobs.Now](https://nursingjobs.now/employers/acadia-healthcare?utm_source=github&utm_medium=lpn-jobs-list) has all of its jobs.
+**11 open LPN and LVN jobs at Acadia Healthcare, from its own job site. Updated Dec 30, 2026.** [Acadia Healthcare on NursingJobs.Now](https://nursingjobs.now/employers/acadia-healthcare?utm_source=github&utm_medium=lpn-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
 [All LPN and LVN jobs](../README.md)
 
 | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|
+| [LPN Case Manager](https://nursingjobs.now/jobs/acadia-healthcare/lpn-case-manager?utm_source=github&utm_medium=lpn-jobs-list) | Providence and Woonsocket, RI | $26.64-$34.71/hr | Dec 29 |
+| [LVN Dispensing Nurse](https://nursingjobs.now/jobs/acadia-healthcare/lvn-dispensing-nurse?utm_source=github&utm_medium=lpn-jobs-list) | Oceanside, CA | $35.00 - $37.00 per hour | Dec 29 |
 | [LPN Dispensing Nurse](https://nursingjobs.now/jobs/acadia-healthcare/lpn-dispensing-nurse?utm_source=github&utm_medium=lpn-jobs-list) | Anchorage, AK |  | Dec 16 |
 | [LPN Dispensing Nurse- PRN](https://nursingjobs.now/jobs/acadia-healthcare/lpn-dispensing-nurse-prn?utm_source=github&utm_medium=lpn-jobs-list) | Waterville, ME |  | Dec 16 |
 | [LPN](https://nursingjobs.now/jobs/acadia-healthcare/lpn?utm_source=github&utm_medium=lpn-jobs-list) | New Castle, DE |  | Dec 15 |

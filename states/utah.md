@@ -7,11 +7,11 @@ description: "44 open LPN and LVN jobs in Utah, at Nursa, Maxim Healthcare Servi
 
 Jobs whose page takes you straight to the application come first, then the newest.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
 [New LPN and LVN jobs in Utah by email, three times a week](https://nursingjobs.now/job-alerts?alert=licensed-practical-nurse%2Frole&state=UT&utm_source=github&utm_medium=lpn-jobs-list) · [All LPN and LVN jobs](../README.md) · [Other states](../README.md#by-state)
 
-**44 open in Utah. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $39.89 and $47.85, with $41.00 in the middle. The 14 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/licensed-practical-nurse/utah?utm_source=github&utm_medium=lpn-jobs-list).
+**44 open in Utah. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $39.89 and $47.85, with $41.00 in the middle. The 14 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/licensed-practical-nurse/utah?utm_source=github&utm_medium=lpn-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
