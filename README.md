@@ -12,6 +12,24 @@ LPN and LVN are the same license under two names. It has to be valid where the p
 
 Jump to: [by state](#by-state), [by city](#by-city), [by employer](#by-employer), [jobs](#jobs)
 
+**Additional openings checked Dec 31, 2026.**
+
+## Travel LPN and LVN starts
+
+Choose a first day of work. Confirm the onboarding deadline with the agency.
+
+- [Jan 1 to Jan 15, 2027](https://nursingjobs.now/nursing-jobs-by-start-date?type=travel&license=lpn&from=2027-01-01&to=2027-01-15&utm_campaign=license-starts&utm_source=github&utm_medium=lpn-jobs-list) · 50 contracts
+- [Jan 16 to Jan 31, 2027](https://nursingjobs.now/nursing-jobs-by-start-date?type=travel&license=lpn&from=2027-01-16&to=2027-01-31&utm_campaign=license-starts&utm_source=github&utm_medium=lpn-jobs-list) · 44 contracts
+- [Feb 1 to Feb 15, 2027](https://nursingjobs.now/nursing-jobs-by-start-date?type=travel&license=lpn&from=2027-02-01&to=2027-02-15&utm_campaign=license-starts&utm_source=github&utm_medium=lpn-jobs-list) · 1 contract
+
+## Remote clinical AI projects
+
+Open to US applicants. Check each listing for required experience, state restrictions and hours.
+
+- [Clinical Documentation & Medical Necessity Reviewer (RN/LPN)](https://nursingjobs.now/jobs/mercor/clinical-documentation-medical-necessity-reviewer-rn-lpn?utm_campaign=us-clinical-openings&utm_source=github&utm_medium=lpn-jobs-list) · Mercor · $68/hr
+
+[Compare the posted rates and estimate income for your hours](https://nursingjobs.now/remote-clinical-ai-jobs?utm_campaign=us-clinical-openings&utm_source=github&utm_medium=lpn-jobs-list)
+
 ## By state
 
 Pay is the middle half of the hourly pay in the state's postings: a quarter pay less, a quarter pay more. A state without a figure has too few postings that say what they pay.
