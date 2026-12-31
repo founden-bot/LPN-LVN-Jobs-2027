@@ -50,8 +50,8 @@ description: "Open LPN and LVN jobs at Mercy, with the pay each posting states. 
 | [Licensed Practical Nurse](https://nursingjobs.now/jobs/mercy/licensed-practical-nurse?utm_source=github&utm_medium=lpn-jobs-list) | Paris, AR |  | Nov 30 |
 | [Licensed Practical Nurse or Graduate LPN Nights Cardiac Medical Intermediate 4B](https://nursingjobs.now/jobs/mercy/licensed-practical-nurse-or-graduate-lpn-nights-cardiac-medical-intermediate-4b?utm_source=github&utm_medium=lpn-jobs-list) | Springfield, MO |  | Nov 30 |
 | [Licensed Practical Nurse, LPN, Ortho, FT, Nights](https://nursingjobs.now/jobs/mercy/licensed-practical-nurse-lpn-ortho-ft-nights?utm_source=github&utm_medium=lpn-jobs-list) | St. Louis, MO |  | Nov 30 |
-| [LPN - FT, Days, Stoddard Primary Care Clinics](https://nursingjobs.now/jobs/mercy/lpn-ft-days-stoddard-primary-care-clinics?utm_source=github&utm_medium=lpn-jobs-list) | Cape Girardeau, MO |  | Nov 25 |
 | [LPN - Medical Telemetry (5200/5400) Nights](https://nursingjobs.now/jobs/mercy/lpn-medical-telemetry-5200-5400-nights?utm_source=github&utm_medium=lpn-jobs-list) | Fort Smith, AR |  | Nov 23 |
 | [LPN or LPN-Graduate Nurse Resident (FT, Nights)](https://nursingjobs.now/jobs/mercy/lpn-or-lpn-graduate-nurse-resident-ft-nights?utm_source=github&utm_medium=lpn-jobs-list) | Cape Girardeau, MO |  | Nov 23 |
 | [LPN - Med Surg - Full Time - Nights](https://nursingjobs.now/jobs/mercy/lpn-med-surg-full-time-nights?utm_source=github&utm_medium=lpn-jobs-list) | Troy and Perryville, MO |  | Nov 17 |
+| [LPN - PRN, Days, Primary Care Clinic](https://nursingjobs.now/jobs/mercy/lpn-prn-days-primary-care-clinic?utm_source=github&utm_medium=lpn-jobs-list) | Cape Girardeau, MO |  | Nov 17 |
 | [Licensed Practical Nurse - Surgical 4 (4400/4500) Nights](https://nursingjobs.now/jobs/mercy/licensed-practical-nurse-surgical-4-4400-4500-nights?utm_source=github&utm_medium=lpn-jobs-list) | Fort Smith, AR |  | Oct 7 |

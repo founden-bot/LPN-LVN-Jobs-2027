@@ -1,6 +1,6 @@
 ---
 title: "LPN and LVN Jobs in Virginia (2027)"
-description: "430 open LPN and LVN jobs in Virginia, at Maxim Healthcare Services, Riverside Health, Sentara Health and others, with the pay each posting states. Updated every day."
+description: "430 open LPN and LVN jobs in Virginia, at Maxim Healthcare Services, Nursa, Sentara Health and others, with the pay each posting states. Updated every day."
 ---
 
 # LPN and LVN Jobs in Virginia (2027)
@@ -15,7 +15,7 @@ By city: [Norfolk](../cities/norfolk-va.md) (6), [Salem](../cities/salem-va.md) 
 
 Every open job by city area, with pay and employers: [Virginia Beach, VA](https://nursingjobs.now/occupations/licensed-practical-nurse/in/virginia-beach-va?utm_source=github&utm_medium=lpn-jobs-list) (146), [Washington, DC](https://nursingjobs.now/occupations/licensed-practical-nurse/in/washington-dc?utm_source=github&utm_medium=lpn-jobs-list) (129), [Richmond, VA](https://nursingjobs.now/occupations/licensed-practical-nurse/in/richmond-va?utm_source=github&utm_medium=lpn-jobs-list) (69), [Roanoke, VA](https://nursingjobs.now/occupations/licensed-practical-nurse/in/roanoke-va?utm_source=github&utm_medium=lpn-jobs-list) (37), [Kingsport, TN](https://nursingjobs.now/occupations/licensed-practical-nurse/in/kingsport-tn?utm_source=github&utm_medium=lpn-jobs-list) (33), [Lynchburg, VA](https://nursingjobs.now/occupations/licensed-practical-nurse/in/lynchburg-va?utm_source=github&utm_medium=lpn-jobs-list) (17), [Charlottesville, VA](https://nursingjobs.now/occupations/licensed-practical-nurse/in/charlottesville-va?utm_source=github&utm_medium=lpn-jobs-list) (11), [Winchester, VA](https://nursingjobs.now/occupations/licensed-practical-nurse/in/winchester-va?utm_source=github&utm_medium=lpn-jobs-list) (11), [Harrisonburg, VA](https://nursingjobs.now/occupations/licensed-practical-nurse/in/harrisonburg-va?utm_source=github&utm_medium=lpn-jobs-list) (10), [Blacksburg, VA](https://nursingjobs.now/occupations/licensed-practical-nurse/in/blacksburg-va?utm_source=github&utm_medium=lpn-jobs-list) (7), [Staunton, VA](https://nursingjobs.now/occupations/licensed-practical-nurse/in/staunton-va?utm_source=github&utm_medium=lpn-jobs-list) (7).
 
-**430 open in Virginia. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $29.26 and $34.34, with $31.42 in the middle. The 58 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/licensed-practical-nurse/virginia?utm_source=github&utm_medium=lpn-jobs-list).
+**430 open in Virginia. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $29.26 and $34.34, with $31.42 in the middle. The 59 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/licensed-practical-nurse/virginia?utm_source=github&utm_medium=lpn-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -27,6 +27,7 @@ Every open job by city area, with pay and employers: [Virginia Beach, VA](https:
 | Maxim Healthcare Services | [Licensed Practical Nurse - Trach/Vent Homecare](https://nursingjobs.now/jobs/maxim-healthcare-services/licensed-practical-nurse-trach-vent-homecare?utm_source=github&utm_medium=lpn-jobs-list) | Norfolk, VA | $28 - $34 / per hour | Dec 21 |
 | Maxim Healthcare Services | [LPN - Adult 1-on-1 Care](https://nursingjobs.now/jobs/maxim-healthcare-services/lpn-adult-1-on-1-care?utm_source=github&utm_medium=lpn-jobs-list) | Suffolk, VA | $26 - $34 / per hour | Dec 21 |
 | Maxim Healthcare Services | [LPN - Pediatric Homecare](https://nursingjobs.now/jobs/maxim-healthcare-services/lpn-pediatric-homecare?utm_source=github&utm_medium=lpn-jobs-list) | Virginia Beach and Stephenson, VA | $27-$42/hr | Dec 21 |
+| Westminster-Canterbury of Lynchburg | [Licensed Practical Nurse (LPN) – Healthcare – Nights](https://nursingjobs.now/jobs/westminster-canterbury-of-lynchburg/licensed-practical-nurse-lpn-healthcare-nights?utm_source=github&utm_medium=lpn-jobs-list) | Lynchburg, VA | $28-$38/hr | Dec 17 |
 | Maxim Healthcare Services | [LPN - Adult Ventilator Management](https://nursingjobs.now/jobs/maxim-healthcare-services/lpn-adult-ventilator-management?utm_source=github&utm_medium=lpn-jobs-list) | Gloucester Point, VA | $30-$38/hr | Dec 17 |
 | Maxim Healthcare Services | [LPN - Pediatric Care - 1.1](https://nursingjobs.now/jobs/maxim-healthcare-services/lpn-pediatric-care-1-1?utm_source=github&utm_medium=lpn-jobs-list) | Hampton, VA | $30-$35/hr | Dec 17 |
 | Maxim Healthcare Services | [LPN - Weekly Pay](https://nursingjobs.now/jobs/maxim-healthcare-services/lpn-weekly-pay?utm_source=github&utm_medium=lpn-jobs-list) | Smithfield, VA | $30-$35/hr | Dec 17 |

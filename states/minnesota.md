@@ -1,6 +1,6 @@
 ---
 title: "LPN and LVN Jobs in Minnesota (2027)"
-description: "410 open LPN and LVN jobs in Minnesota, at Sanford Health, Mayo Clinic, Advantis Medical and others, with the pay each posting states. Updated every day."
+description: "410 open LPN and LVN jobs in Minnesota, at Sanford Health, Advantis Medical, Mayo Clinic and others, with the pay each posting states. Updated every day."
 ---
 
 # LPN and LVN Jobs in Minnesota (2027)

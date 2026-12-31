@@ -1,6 +1,6 @@
 ---
 title: "LPN and LVN Jobs in Rhode Island (2027)"
-description: "38 open LPN and LVN jobs in Rhode Island, at Vibra Healthcare, Benchmark Senior Living, Care New England and others, with the pay each posting states. Updated every day."
+description: "38 open LPN and LVN jobs in Rhode Island, at Brookdale Senior Living, Vibra Healthcare, Benchmark Senior Living and others, with the pay each posting states. Updated every day."
 ---
 
 # LPN and LVN Jobs in Rhode Island (2027)

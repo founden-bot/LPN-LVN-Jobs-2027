@@ -1,6 +1,6 @@
 ---
 title: "LPN and LVN Jobs in Ohio (2027)"
-description: "762 open LPN and LVN jobs in Ohio, at Maxim Healthcare Services, Wallick Communities, PACS Group and others, with the pay each posting states. Updated every day."
+description: "762 open LPN and LVN jobs in Ohio, at Maxim Healthcare Services, Wallick Communities, TriHealth and others, with the pay each posting states. Updated every day."
 ---
 
 # LPN and LVN Jobs in Ohio (2027)
@@ -42,7 +42,6 @@ Every open job by city area, with pay and employers: [Cleveland, OH](https://nur
 | Maxim Healthcare Services | [LPN - Pediatric Dayshift](https://nursingjobs.now/jobs/maxim-healthcare-services/lpn-pediatric-dayshift?utm_source=github&utm_medium=lpn-jobs-list) | Findlay, OH | $25-$30/hr | Dec 23 |
 | Wallick Communities | [Licensed Practical Nurse Part time 11pm-7am - Toledo, OH](https://nursingjobs.now/jobs/wallick-communities/licensed-practical-nurse-part-time-11pm-7am-toledo-oh?utm_source=github&utm_medium=lpn-jobs-list) | Toledo, OH |  | Dec 23 |
 | Maxim Healthcare Services | [LPN - Homecare (2nd/3rds)](https://nursingjobs.now/jobs/maxim-healthcare-services/lpn-homecare-2nd-3rds?utm_source=github&utm_medium=lpn-jobs-list) | Toledo, OH | $25-$30/hr | Dec 22 |
-| Maxim Healthcare Services | [LPN Visit Nurse - Homecare](https://nursingjobs.now/jobs/maxim-healthcare-services/lpn-visit-nurse-homecare?utm_source=github&utm_medium=lpn-jobs-list) | McConnelsville, OH |  | Dec 22 |
 | Maxim Healthcare Services | [LPN Visit Nurse Team - Homecare](https://nursingjobs.now/jobs/maxim-healthcare-services/lpn-visit-nurse-team-homecare?utm_source=github&utm_medium=lpn-jobs-list) | Logan and Newark, OH |  | Dec 22 |
 | Maxim Healthcare Services | [Pediatric Homecare - Nights (LPN)](https://nursingjobs.now/jobs/maxim-healthcare-services/pediatric-homecare-nights-lpn?utm_source=github&utm_medium=lpn-jobs-list) | Antwerp, OH | $25-$30/hour | Dec 22 |
 | Wallick Communities | [Nurse (LPN) Full-time 7pm-7am - Cincinnati, OH](https://nursingjobs.now/jobs/wallick-communities/nurse-lpn-full-time-7pm-7am-cincinnati-oh?utm_source=github&utm_medium=lpn-jobs-list) | Cincinnati, OH |  | Dec 21 |
@@ -56,6 +55,7 @@ Every open job by city area, with pay and employers: [Cleveland, OH](https://nur
 | Maxim Healthcare Services | [LPN Homecare - Weekends](https://nursingjobs.now/jobs/maxim-healthcare-services/lpn-homecare-weekends?utm_source=github&utm_medium=lpn-jobs-list) | Columbus and Poland, OH |  | Dec 14 |
 | Maxim Healthcare Services | [LPN Canal Fulton](https://nursingjobs.now/jobs/maxim-healthcare-services/lpn-canal-fulton?utm_source=github&utm_medium=lpn-jobs-list) | Canal Fulton, OH | $27 - $31 / per hour | Dec 10 |
 | Maxim Healthcare Services | [LPN - 1st and 2nd Shift](https://nursingjobs.now/jobs/maxim-healthcare-services/lpn-1st-and-2nd-shift?utm_source=github&utm_medium=lpn-jobs-list) | Lorain, OH | $25 - $35 / per hour | Dec 9 |
+| Maxim Healthcare Services | [LPN - Homecare Overnights and Weekends](https://nursingjobs.now/jobs/maxim-healthcare-services/lpn-homecare-overnights-and-weekends?utm_source=github&utm_medium=lpn-jobs-list) | Sandusky, OH | $25 - $32 / per hour | Dec 9 |
 | Optalis Health & Rehabilitation | [Licensed Practical Nurse (LPN)- Mill Run Health & Rehabilitation Center](https://nursingjobs.now/jobs/optalis-health-and-rehabilitation/licensed-practical-nurse-lpn-mill-run-health-rehabilitation-center?utm_source=github&utm_medium=lpn-jobs-list) | Hilliard, OH |  | Dec 30 |
 | Freedom Caregivers | [Signing Bonus $3,000 / LPN or RN/ Full-time /Canton, Ohio](https://nursingjobs.now/jobs/freedom-caregivers/signing-bonus-3-000-lpn-or-rn-full-time-canton-ohio?utm_source=github&utm_medium=lpn-jobs-list) | Canton, OH |  | Dec 29 |
 | Life Care Centers of America | [LPN Licensed Practical Nurse](https://nursingjobs.now/jobs/life-care-centers-of-america/lpn-licensed-practical-nurse?utm_source=github&utm_medium=lpn-jobs-list) | Elyria, Columbus and 2 more, OH |  | Dec 29 |

@@ -1,6 +1,6 @@
 ---
 title: "LPN and LVN Jobs in Maryland (2027)"
-description: "140 open LPN and LVN jobs in Maryland, at Maxim Healthcare Services, PrimeCare Medical, Advantis Medical and others, with the pay each posting states. Updated every day."
+description: "140 open LPN and LVN jobs in Maryland, at Maxim Healthcare Services, Advantis Medical, PrimeCare Medical and others, with the pay each posting states. Updated every day."
 ---
 
 # LPN and LVN Jobs in Maryland (2027)

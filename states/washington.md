@@ -1,6 +1,6 @@
 ---
 title: "LPN and LVN Jobs in Washington (2027)"
-description: "221 open LPN and LVN jobs in Washington, at Maxim Healthcare Services, Life Care Centers of America, Nursa and others, with the pay each posting states. Updated every day."
+description: "221 open LPN and LVN jobs in Washington, at Life Care Centers of America, Maxim Healthcare Services, Nursa and others, with the pay each posting states. Updated every day."
 ---
 
 # LPN and LVN Jobs in Washington (2027)
@@ -15,7 +15,7 @@ By city: [Tukwila](../cities/tukwila-wa.md) (5)
 
 Every open job by city area, with pay and employers: [Seattle, WA](https://nursingjobs.now/occupations/licensed-practical-nurse/in/seattle-wa?utm_source=github&utm_medium=lpn-jobs-list) (98), [Portland, OR](https://nursingjobs.now/occupations/licensed-practical-nurse/in/portland-or?utm_source=github&utm_medium=lpn-jobs-list) (85), [Olympia, WA](https://nursingjobs.now/occupations/licensed-practical-nurse/in/olympia-wa?utm_source=github&utm_medium=lpn-jobs-list) (29), [Spokane, WA](https://nursingjobs.now/occupations/licensed-practical-nurse/in/spokane-wa?utm_source=github&utm_medium=lpn-jobs-list) (22), [Bremerton, WA](https://nursingjobs.now/occupations/licensed-practical-nurse/in/bremerton-wa?utm_source=github&utm_medium=lpn-jobs-list) (9).
 
-**221 open in Washington. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $38.39 and $44.00, with $40.55 in the middle. The 45 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/licensed-practical-nurse/washington?utm_source=github&utm_medium=lpn-jobs-list).
+**221 open in Washington. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $38.39 and $44.00, with $40.55 in the middle. The 44 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/licensed-practical-nurse/washington?utm_source=github&utm_medium=lpn-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -23,7 +23,6 @@ Every open job by city area, with pay and employers: [Seattle, WA](https://nursi
 | UnitedHealth Group | [Licensed Practical Nurse, Home Health](https://nursingjobs.now/jobs/unitedhealth-group/licensed-practical-nurse-home-health?utm_source=github&utm_medium=lpn-jobs-list) | Olympia and Mountlake Terrace, WA |  | Dec 22 |
 | Maxim Healthcare Services | [LPN Private Duty Nursing](https://nursingjobs.now/jobs/maxim-healthcare-services/lpn-private-duty-nursing?utm_source=github&utm_medium=lpn-jobs-list) | Yelm, WA | $24-$42/hr | Dec 19 |
 | UnitedHealth Group | [LPN Home Health](https://nursingjobs.now/jobs/unitedhealth-group/lpn-home-health?utm_source=github&utm_medium=lpn-jobs-list) | Kennewick, WA | $21.14-$44/hr | Dec 17 |
-| Maxim Healthcare Services | [LPN 1.1 Homecare - Night Shift](https://nursingjobs.now/jobs/maxim-healthcare-services/lpn-1-1-homecare-night-shift?utm_source=github&utm_medium=lpn-jobs-list) | Joint Base Lewis McChord, WA | $35 - $42 / Hour | Dec 15 |
 | Maxim Healthcare Services | [LPN - Weekend Day Shift - 1.1 Pediatrics](https://nursingjobs.now/jobs/maxim-healthcare-services/lpn-weekend-day-shift-1-1-pediatrics?utm_source=github&utm_medium=lpn-jobs-list) | Renton, WA | $42-$46/hr | Dec 5 |
 | Tact Medical Staffing | [Travel LVN/LPN – Ambulatory Care/Clinic/Outpatient - Bellingham, WA](https://nursingjobs.now/jobs/tact-medical-staffing/travel-lvn-lpn-ambulatory-care-clinic-outpatient-bellingham-wa?utm_source=github&utm_medium=lpn-jobs-list) | Bellingham, WA | $1566.72/wk | Dec 30 |
 | Tact Medical Staffing | [Travel LVN/LPN – Home Health - Vancouver, WA](https://nursingjobs.now/jobs/tact-medical-staffing/travel-lvn-lpn-home-health-vancouver-wa?utm_source=github&utm_medium=lpn-jobs-list) | Vancouver, WA | $1958.4/wk | Dec 30 |

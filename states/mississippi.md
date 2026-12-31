@@ -1,6 +1,6 @@
 ---
 title: "LPN and LVN Jobs in Mississippi (2027)"
-description: "152 open LPN and LVN jobs in Mississippi, at Baptist Memorial Health Care, Humana, Gifted Healthcare and others, with the pay each posting states. Updated every day."
+description: "152 open LPN and LVN jobs in Mississippi, at Humana, VitalCore Health Strategies, Pulse Healthcare Services and others, with the pay each posting states. Updated every day."
 ---
 
 # LPN and LVN Jobs in Mississippi (2027)
@@ -15,15 +15,12 @@ By city: [Hattiesburg](../cities/hattiesburg-ms.md) (14), [Flowood](../cities/fl
 
 Every open job by city area, with pay and employers: [Memphis, TN](https://nursingjobs.now/occupations/licensed-practical-nurse/in/memphis-tn?utm_source=github&utm_medium=lpn-jobs-list) (68), [Jackson, MS](https://nursingjobs.now/occupations/licensed-practical-nurse/in/jackson-ms?utm_source=github&utm_medium=lpn-jobs-list) (43), [Gulfport, MS](https://nursingjobs.now/occupations/licensed-practical-nurse/in/gulfport-ms?utm_source=github&utm_medium=lpn-jobs-list) (29).
 
-**152 open in Mississippi. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $23.06 and $26.26, with $24.05 in the middle. The 43 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/licensed-practical-nurse/mississippi?utm_source=github&utm_medium=lpn-jobs-list).
+**152 open in Mississippi. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $23.06 and $26.26, with $24.05 in the middle. The 40 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/licensed-practical-nurse/mississippi?utm_source=github&utm_medium=lpn-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
 | UnitedHealth Group | [Licensed Practical Nurse](https://nursingjobs.now/jobs/unitedhealth-group/licensed-practical-nurse?utm_source=github&utm_medium=lpn-jobs-list) | Wiggins, MS |  | Dec 29 |
 | UnitedHealth Group | [Licensed Practical Nurse- LPN](https://nursingjobs.now/jobs/unitedhealth-group/licensed-practical-nurse-lpn?utm_source=github&utm_medium=lpn-jobs-list) | Southaven and Picayune, MS | $22.39-$37.31/hr | Dec 18 |
-| Baptist Memorial Health Care | [LPN-Expanded II PRN](https://nursingjobs.now/jobs/baptist-memorial-health-care/lpn-expanded-ii-prn?utm_source=github&utm_medium=lpn-jobs-list) | Calhoun City, MS |  | Nov 16 |
-| Baptist Memorial Health Care | [LPN-Expanded II](https://nursingjobs.now/jobs/baptist-memorial-health-care/lpn-expanded-ii?utm_source=github&utm_medium=lpn-jobs-list) | Calhoun City, MS |  | Nov 6 |
-| Baptist Memorial Health Care | [LPN-Seasonal Nurse No Benefits](https://nursingjobs.now/jobs/baptist-memorial-health-care/lpn-seasonal-nurse-no-benefits?utm_source=github&utm_medium=lpn-jobs-list) | Calhoun City, MS |  | Oct 28 |
 | Gifted Healthcare | [Travel MedSurg Licensed Practical Nurse (LPN) job in Hattiesburg, MS - Hattiesburg, MS](https://nursingjobs.now/jobs/gifted-healthcare/travel-medsurg-licensed-practical-nurse-lpn-job-in-hattiesburg-ms-hattiesburg-ms?utm_source=github&utm_medium=lpn-jobs-list) | Hattiesburg, MS |  | Dec 30 |
 | TotalMed | [Travel LPN - Acute Care](https://nursingjobs.now/jobs/totalmed/travel-lpn-acute-care?utm_source=github&utm_medium=lpn-jobs-list) | Hattiesburg, MS |  | Dec 30 |
 | ARMStaffing | [Travel LPN MedSurg - Hattiesburg, MS - $1123 Est. Wkly - Hattiesburg, MS](https://nursingjobs.now/jobs/armstaffing/travel-lpn-medsurg-hattiesburg-ms-1123-est-wkly-hattiesburg-ms?utm_source=github&utm_medium=lpn-jobs-list) | Hattiesburg, MS | $1123.3/wk | Dec 30 |

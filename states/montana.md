@@ -1,6 +1,6 @@
 ---
 title: "LPN and LVN Jobs in Montana (2027)"
-description: "70 open LPN and LVN jobs in Montana, at Triage Staffing, Enhabit Home Health & Hospice, LifePoint Health and others, with the pay each posting states. Updated every day."
+description: "70 open LPN and LVN jobs in Montana, at Triage Staffing, LifePoint Health, Nursa and others, with the pay each posting states. Updated every day."
 ---
 
 # LPN and LVN Jobs in Montana (2027)

@@ -5,7 +5,7 @@ description: "Open LPN and LVN jobs at University Health System - San Antonio, w
 
 # University Health System - San Antonio: LPN and LVN jobs (2027)
 
-**9 open LPN and LVN jobs at University Health System - San Antonio, from its own job site. Updated Dec 30, 2026.** [University Health System - San Antonio on NursingJobs.Now](https://nursingjobs.now/employers/university-health-system-san-antonio?utm_source=github&utm_medium=lpn-jobs-list) has all of its jobs.
+**8 open LPN and LVN jobs at University Health System - San Antonio, from its own job site. Updated Dec 30, 2026.** [University Health System - San Antonio on NursingJobs.Now](https://nursingjobs.now/employers/university-health-system-san-antonio?utm_source=github&utm_medium=lpn-jobs-list) has all of its jobs.
 
 "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
@@ -21,4 +21,3 @@ description: "Open LPN and LVN jobs at University Health System - San Antonio, w
 | [Service Coordinator LVN](https://nursingjobs.now/jobs/university-health-system-san-antonio/service-coordinator-lvn?utm_source=github&utm_medium=lpn-jobs-list) | San Antonio, TX | $20.8-$34.75/hr | Nov 18 |
 | [LVN Renal Dialysis PRN](https://nursingjobs.now/jobs/university-health-system-san-antonio/lvn-renal-dialysis-prn?utm_source=github&utm_medium=lpn-jobs-list) | San Antonio, TX | $19.8-$35/hr | Sep 21 |
 | [LVN Ambulatory PRN](https://nursingjobs.now/jobs/university-health-system-san-antonio/lvn-ambulatory-prn?utm_source=github&utm_medium=lpn-jobs-list) | San Antonio, TX | $25.5/hr | Jul 22 |
-| [LVN Renal Dialysis](https://nursingjobs.now/jobs/university-health-system-san-antonio/lvn-renal-dialysis?utm_source=github&utm_medium=lpn-jobs-list) | San Antonio, TX | $20.3-$33.25/hr | Nov 3, 2025 |

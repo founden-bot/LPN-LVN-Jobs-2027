@@ -1,6 +1,6 @@
 ---
 title: "LPN and LVN Jobs in Kentucky (2027)"
-description: "177 open LPN and LVN jobs in Kentucky, at Maxim Healthcare Services, UofL Health, UnitedHealth Group and others, with the pay each posting states. Updated every day."
+description: "177 open LPN and LVN jobs in Kentucky, at Maxim Healthcare Services, UofL Health, Supplemental Health Care and others, with the pay each posting states. Updated every day."
 ---
 
 # LPN and LVN Jobs in Kentucky (2027)

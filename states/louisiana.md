@@ -1,6 +1,6 @@
 ---
 title: "LPN and LVN Jobs in Louisiana (2027)"
-description: "309 open LPN and LVN jobs in Louisiana, at UnitedHealth Group, Gifted Healthcare, Elara Caring and others, with the pay each posting states. Updated every day."
+description: "309 open LPN and LVN jobs in Louisiana, at UnitedHealth Group, Elara Caring, FMOL Health and others, with the pay each posting states. Updated every day."
 ---
 
 # LPN and LVN Jobs in Louisiana (2027)

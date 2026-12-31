@@ -51,7 +51,6 @@ https://founden-bot.github.io/LPN-LVN-Jobs-2027/cities/hilo-hi.html
 https://founden-bot.github.io/LPN-LVN-Jobs-2027/cities/honolulu-hi.html
 https://founden-bot.github.io/LPN-LVN-Jobs-2027/cities/huntington-wv.html
 https://founden-bot.github.io/LPN-LVN-Jobs-2027/cities/indianapolis-in.html
-https://founden-bot.github.io/LPN-LVN-Jobs-2027/cities/jonesboro-ar.html
 https://founden-bot.github.io/LPN-LVN-Jobs-2027/cities/lakota-nd.html
 https://founden-bot.github.io/LPN-LVN-Jobs-2027/cities/lancaster-pa.html
 https://founden-bot.github.io/LPN-LVN-Jobs-2027/cities/larimore-nd.html
@@ -119,7 +118,6 @@ https://founden-bot.github.io/LPN-LVN-Jobs-2027/employers/angels-of-care-pediatr
 https://founden-bot.github.io/LPN-LVN-Jobs-2027/employers/armstaffing.html
 https://founden-bot.github.io/LPN-LVN-Jobs-2027/employers/ascension.html
 https://founden-bot.github.io/LPN-LVN-Jobs-2027/employers/avenues-recovery.html
-https://founden-bot.github.io/LPN-LVN-Jobs-2027/employers/baptist-memorial-health-care.html
 https://founden-bot.github.io/LPN-LVN-Jobs-2027/employers/bayada.html
 https://founden-bot.github.io/LPN-LVN-Jobs-2027/employers/benchmark-senior-living.html
 https://founden-bot.github.io/LPN-LVN-Jobs-2027/employers/brookdale-senior-living.html

@@ -1,6 +1,6 @@
 ---
 title: "LPN and LVN Jobs in Delaware (2027)"
-description: "63 open LPN and LVN jobs in Delaware, at BAYADA Home Health Care, Harmony Senior Services, Bayhealth and others, with the pay each posting states. Updated every day."
+description: "63 open LPN and LVN jobs in Delaware, at BAYADA Home Health Care, Bayhealth, VitalCore Health Strategies and others, with the pay each posting states. Updated every day."
 ---
 
 # LPN and LVN Jobs in Delaware (2027)

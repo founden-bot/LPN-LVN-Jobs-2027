@@ -1,6 +1,6 @@
 ---
 title: "LPN and LVN Jobs in Arkansas (2027)"
-description: "170 open LPN and LVN jobs in Arkansas, at Mercy, Baptist Memorial Health Care, StoneBridge Senior Living and others, with the pay each posting states. Updated every day."
+description: "170 open LPN and LVN jobs in Arkansas, at Mercy, The Blossoms at West Dixon, LifePoint Health and others, with the pay each posting states. Updated every day."
 ---
 
 # LPN and LVN Jobs in Arkansas (2027)
@@ -11,24 +11,20 @@ Jobs whose page takes you straight to the application come first, then the newes
 
 [New LPN and LVN jobs in Arkansas by email, three times a week](https://nursingjobs.now/job-alerts?alert=licensed-practical-nurse%2Frole&state=AR&utm_source=github&utm_medium=lpn-jobs-list) · [All LPN and LVN jobs](../README.md) · [Other states](../README.md#by-state)
 
-By city: [Fort Smith](../cities/fort-smith-ar.md) (10), [Little Rock](../cities/little-rock-ar.md) (9), [Jonesboro](../cities/jonesboro-ar.md) (7)
+By city: [Fort Smith](../cities/fort-smith-ar.md) (10), [Little Rock](../cities/little-rock-ar.md) (9)
 
 Every open job by city area, with pay and employers: [Memphis, TN](https://nursingjobs.now/occupations/licensed-practical-nurse/in/memphis-tn?utm_source=github&utm_medium=lpn-jobs-list) (68), [Little Rock, AR](https://nursingjobs.now/occupations/licensed-practical-nurse/in/little-rock-ar?utm_source=github&utm_medium=lpn-jobs-list) (31), [Jonesboro, AR](https://nursingjobs.now/occupations/licensed-practical-nurse/in/jonesboro-ar?utm_source=github&utm_medium=lpn-jobs-list) (27), [Fort Smith, AR](https://nursingjobs.now/occupations/licensed-practical-nurse/in/fort-smith-ar?utm_source=github&utm_medium=lpn-jobs-list) (20), [Fayetteville, AR](https://nursingjobs.now/occupations/licensed-practical-nurse/in/fayetteville-ar?utm_source=github&utm_medium=lpn-jobs-list) (15), [Hot Springs, AR](https://nursingjobs.now/occupations/licensed-practical-nurse/in/hot-springs-ar?utm_source=github&utm_medium=lpn-jobs-list) (9), [Texarkana, TX](https://nursingjobs.now/occupations/licensed-practical-nurse/in/texarkana-tx?utm_source=github&utm_medium=lpn-jobs-list) (7).
 
-**170 open in Arkansas. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $25.69 and $30.20, with $30.00 in the middle. The 59 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/licensed-practical-nurse/arkansas?utm_source=github&utm_medium=lpn-jobs-list).
+**170 open in Arkansas. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $25.69 and $30.20, with $30.00 in the middle. The 50 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/licensed-practical-nurse/arkansas?utm_source=github&utm_medium=lpn-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
 | UnitedHealth Group | [Licensed Practical Nurse](https://nursingjobs.now/jobs/unitedhealth-group/licensed-practical-nurse?utm_source=github&utm_medium=lpn-jobs-list) | Marion and El Dorado, AR |  | Dec 29 |
 | UnitedHealth Group | [LPN](https://nursingjobs.now/jobs/unitedhealth-group/lpn?utm_source=github&utm_medium=lpn-jobs-list) | Springdale, AR | $22.39-$38/hr | Dec 29 |
-| Baptist Memorial Health Care | [LPN](https://nursingjobs.now/jobs/baptist-memorial-health-care/lpn?utm_source=github&utm_medium=lpn-jobs-list) | Paragould, AR |  | Dec 22 |
 | Mercy | [Licensed Practical Nurse - Medical 4 (4200/4300) Nights](https://nursingjobs.now/jobs/mercy/licensed-practical-nurse-medical-4-4200-4300-nights?utm_source=github&utm_medium=lpn-jobs-list) | Fort Smith, AR |  | Dec 21 |
 | Mercy | [LPN-Weekend](https://nursingjobs.now/jobs/mercy/lpn-weekend?utm_source=github&utm_medium=lpn-jobs-list) | Booneville, AR |  | Dec 20 |
 | Mercy | [LPN - 79th St Clinic](https://nursingjobs.now/jobs/mercy/lpn-79th-st-clinic?utm_source=github&utm_medium=lpn-jobs-list) | Fort Smith, AR |  | Dec 17 |
 | Mercy | [LPN - Palliative Care Clinic](https://nursingjobs.now/jobs/mercy/lpn-palliative-care-clinic?utm_source=github&utm_medium=lpn-jobs-list) | Fort Smith, AR |  | Dec 15 |
-| Baptist Memorial Health Care | [LPN: Brookland](https://nursingjobs.now/jobs/baptist-memorial-health-care/lpn-brookland?utm_source=github&utm_medium=lpn-jobs-list) | Brookland, AR |  | Dec 11 |
-| Baptist Memorial Health Care | [LPN: Orthopedics](https://nursingjobs.now/jobs/baptist-memorial-health-care/lpn-orthopedics?utm_source=github&utm_medium=lpn-jobs-list) | Jonesboro, AR |  | Dec 11 |
-| Baptist Memorial Health Care | [LPN: Redwolf](https://nursingjobs.now/jobs/baptist-memorial-health-care/lpn-redwolf?utm_source=github&utm_medium=lpn-jobs-list) | Jonesboro, AR |  | Dec 11 |
 | Mercy | [Licensed Practical Nurse - Mansfield Clinic](https://nursingjobs.now/jobs/mercy/licensed-practical-nurse-mansfield-clinic?utm_source=github&utm_medium=lpn-jobs-list) | Fort Smith, AR |  | Dec 11 |
 | Mercy | [LPN - ICU Stepdown (3300) Nights](https://nursingjobs.now/jobs/mercy/lpn-icu-stepdown-3300-nights?utm_source=github&utm_medium=lpn-jobs-list) | Fort Smith, AR |  | Dec 10 |
 | Mercy | [Licensed Practical Nurse (Non-Exempt) (32003N)](https://nursingjobs.now/jobs/mercy/licensed-practical-nurse-non-exempt-32003n?utm_source=github&utm_medium=lpn-jobs-list) | Paris, AR |  | Dec 3 |
@@ -36,13 +32,7 @@ Every open job by city area, with pay and employers: [Memphis, TN](https://nursi
 | Mercy | [Licensed Practical Nurse](https://nursingjobs.now/jobs/mercy/licensed-practical-nurse?utm_source=github&utm_medium=lpn-jobs-list) | Paris, AR |  | Nov 30 |
 | Mercy | [LPN - Podiatry](https://nursingjobs.now/jobs/mercy/lpn-podiatry?utm_source=github&utm_medium=lpn-jobs-list) | Fort Smith, AR |  | Nov 30 |
 | Mercy | [LPN - Medical Telemetry (5200/5400) Nights](https://nursingjobs.now/jobs/mercy/lpn-medical-telemetry-5200-5400-nights?utm_source=github&utm_medium=lpn-jobs-list) | Fort Smith, AR |  | Nov 23 |
-| Baptist Memorial Health Care | [LPN: Cardiology](https://nursingjobs.now/jobs/baptist-memorial-health-care/lpn-cardiology?utm_source=github&utm_medium=lpn-jobs-list) | Jonesboro, AR |  | Nov 18 |
-| Baptist Memorial Health Care | [LPN: Dermatology](https://nursingjobs.now/jobs/baptist-memorial-health-care/lpn-dermatology?utm_source=github&utm_medium=lpn-jobs-list) | Jonesboro, AR |  | Nov 10 |
-| Baptist Memorial Health Care | [LPN: Trumann](https://nursingjobs.now/jobs/baptist-memorial-health-care/lpn-trumann?utm_source=github&utm_medium=lpn-jobs-list) | Trumann, AR |  | Nov 10 |
-| Baptist Memorial Health Care | [LPN: Woodsprimgs](https://nursingjobs.now/jobs/baptist-memorial-health-care/lpn-woodsprimgs?utm_source=github&utm_medium=lpn-jobs-list) | Jonesboro, AR |  | Oct 9 |
 | Mercy | [Licensed Practical Nurse - Surgical 4 (4400/4500) Nights](https://nursingjobs.now/jobs/mercy/licensed-practical-nurse-surgical-4-4400-4500-nights?utm_source=github&utm_medium=lpn-jobs-list) | Fort Smith, AR |  | Oct 7 |
-| Baptist Memorial Health Care | [LPN: Pediatrics](https://nursingjobs.now/jobs/baptist-memorial-health-care/lpn-pediatrics?utm_source=github&utm_medium=lpn-jobs-list) | Jonesboro, AR |  | Sep 23 |
-| Baptist Memorial Health Care | [LPN: Women's Clinic](https://nursingjobs.now/jobs/baptist-memorial-health-care/lpn-women-s-clinic?utm_source=github&utm_medium=lpn-jobs-list) | Jonesboro, AR |  | Jul 30 |
 | Supplemental Health Care | [Travel LPN - Corrections Nurse - Tucker, AR](https://nursingjobs.now/jobs/supplemental-healthcare/travel-lpn-corrections-nurse-tucker-ar?utm_source=github&utm_medium=lpn-jobs-list) | Tucker, AR | $1138-$1239/wk | Dec 29 |
 | Brookdale Senior Living | [LPN or LVN](https://nursingjobs.now/jobs/brookdale-senior-living/lpn-or-lvn?utm_source=github&utm_medium=lpn-jobs-list) | Little Rock, AR |  | Dec 29 |
 | StoneBridge Senior Living | [LPN- Day Shift](https://nursingjobs.now/jobs/stonebridge-senior-living/lpn-day-shift?utm_source=github&utm_medium=lpn-jobs-list) | Pocahontas, AR |  | Dec 29 |
@@ -66,6 +56,7 @@ Every open job by city area, with pay and employers: [Memphis, TN](https://nursi
 | Access Medical Clinic | [LPN Float](https://nursingjobs.now/jobs/access-medical-clinic/lpn-float?utm_source=github&utm_medium=lpn-jobs-list) | Ozark, AR |  | Dec 22 |
 | Sevita | [LPN](https://nursingjobs.now/jobs/sevita/lpn?utm_source=github&utm_medium=lpn-jobs-list) | Benton, AR |  | Dec 22 |
 | Baptist Health (Arkansas) | [LPN](https://nursingjobs.now/jobs/baptist-health-arkansas/lpn?utm_source=github&utm_medium=lpn-jobs-list) | North Little Rock and Monticello, AR |  | Dec 22 |
+| Baptist Memorial Health Care | [LPN](https://nursingjobs.now/jobs/baptist-memorial-health-care/lpn?utm_source=github&utm_medium=lpn-jobs-list) | Paragould, AR |  | Dec 22 |
 | Baptist Memorial Health Care | [LPN: Manilla](https://nursingjobs.now/jobs/baptist-memorial-health-care/lpn-manilla?utm_source=github&utm_medium=lpn-jobs-list) | Manila, AR |  | Dec 22 |
 | Unity Health | [Medical Assistant or LPN (Temporary working FT Hours)](https://nursingjobs.now/jobs/unity-health/medical-assistant-or-lpn-temporary-working-ft-hours?utm_source=github&utm_medium=lpn-jobs-list) | Beebe, AR |  | Dec 21 |
 | Healogics | [Licensed Practical Nurse (LPN)](https://nursingjobs.now/jobs/healogics/licensed-practical-nurse-lpn?utm_source=github&utm_medium=lpn-jobs-list) | Little Rock, AR |  | Dec 21 |

@@ -1,6 +1,6 @@
 ---
 title: "LPN and LVN Jobs in Pennsylvania (2027)"
-description: "784 open LPN and LVN jobs in Pennsylvania, at Maxim Healthcare Services, BAYADA Home Health Care, WellSpan Health and others, with the pay each posting states. Updated every day."
+description: "784 open LPN and LVN jobs in Pennsylvania, at Maxim Healthcare Services, BAYADA Home Health Care, Angels of Care Pediatric Home Health and others, with the pay each posting states. Updated every day."
 ---
 
 # LPN and LVN Jobs in Pennsylvania (2027)

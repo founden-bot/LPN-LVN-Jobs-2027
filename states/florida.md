@@ -1,6 +1,6 @@
 ---
 title: "LPN and LVN Jobs in Florida (2027)"
-description: "686 open LPN and LVN jobs in Florida, at Maxim Healthcare Services, UnitedHealth Group, PACS Group and others, with the pay each posting states. Updated every day."
+description: "686 open LPN and LVN jobs in Florida, at Maxim Healthcare Services, UnitedHealth Group, Life Care Centers of America and others, with the pay each posting states. Updated every day."
 ---
 
 # LPN and LVN Jobs in Florida (2027)

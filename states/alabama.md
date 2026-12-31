@@ -1,6 +1,6 @@
 ---
 title: "LPN and LVN Jobs in Alabama (2027)"
-description: "152 open LPN and LVN jobs in Alabama, at LifePoint Health, Baptist Health Montgomery, Southeast Health and others, with the pay each posting states. Updated every day."
+description: "152 open LPN and LVN jobs in Alabama, at Southeast Health, LifePoint Health, Baptist Health Montgomery and others, with the pay each posting states. Updated every day."
 ---
 
 # LPN and LVN Jobs in Alabama (2027)

@@ -1,6 +1,6 @@
 ---
 title: "LPN and LVN Jobs in New Mexico (2027)"
-description: "86 open LPN and LVN jobs in New Mexico, at Triage Staffing, Addus HomeCare, Tact Medical Staffing and others, with the pay each posting states. Updated every day."
+description: "86 open LPN and LVN jobs in New Mexico, at Triage Staffing, Tact Medical Staffing, Addus HomeCare and others, with the pay each posting states. Updated every day."
 ---
 
 # LPN and LVN Jobs in New Mexico (2027)

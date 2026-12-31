@@ -1,6 +1,6 @@
 ---
 title: "LPN and LVN Jobs in Idaho (2027)"
-description: "41 open LPN and LVN jobs in Idaho, at Life Care Centers of America, Ardent Health, Bingham Memorial Hospital and others, with the pay each posting states. Updated every day."
+description: "41 open LPN and LVN jobs in Idaho, at Life Care Centers of America, Ardent Health, Northpoint Recovery and others, with the pay each posting states. Updated every day."
 ---
 
 # LPN and LVN Jobs in Idaho (2027)

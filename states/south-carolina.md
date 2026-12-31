@@ -1,6 +1,6 @@
 ---
 title: "LPN and LVN Jobs in South Carolina (2027)"
-description: "260 open LPN and LVN jobs in South Carolina, at Maxim Healthcare Services, MUSC Health, PruittHealth and others, with the pay each posting states. Updated every day."
+description: "260 open LPN and LVN jobs in South Carolina, at Maxim Healthcare Services, Angels of Care Pediatric Home Health, MUSC Health and others, with the pay each posting states. Updated every day."
 ---
 
 # LPN and LVN Jobs in South Carolina (2027)

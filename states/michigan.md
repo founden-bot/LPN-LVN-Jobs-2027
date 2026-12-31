@@ -1,6 +1,6 @@
 ---
 title: "LPN and LVN Jobs in Michigan (2027)"
-description: "215 open LPN and LVN jobs in Michigan, at AdvisaCare, Maxim Healthcare Services, Optalis Health & Rehabilitation and others, with the pay each posting states. Updated every day."
+description: "215 open LPN and LVN jobs in Michigan, at Maxim Healthcare Services, AdvisaCare, AMN Healthcare and others, with the pay each posting states. Updated every day."
 ---
 
 # LPN and LVN Jobs in Michigan (2027)
