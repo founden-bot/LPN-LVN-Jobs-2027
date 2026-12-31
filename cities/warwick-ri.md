@@ -5,15 +5,15 @@ description: "8 open LPN and LVN jobs in Warwick, Rhode Island, with the pay eac
 
 # LPN and LVN Jobs in Warwick, RI (2027)
 
-**8 open LPN and LVN jobs in Warwick, RI, are on this list. Updated Dec 30, 2026.** It holds some of each state's jobs: [all 65 LPN and LVN jobs in the Providence, RI area](https://nursingjobs.now/occupations/licensed-practical-nurse/in/providence-ri?utm_source=github&utm_medium=lpn-jobs-list).
+**8 open LPN and LVN jobs in Warwick, RI, are on this list. Updated Dec 31, 2026.** It holds some of each state's jobs: [all 66 LPN and LVN jobs in the Providence, RI area](https://nursingjobs.now/occupations/licensed-practical-nurse/in/providence-ri?utm_source=github&utm_medium=lpn-jobs-list).
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
 
 [This list in Rhode Island](../states/rhode-island.md) · [New ones by email, three times a week](https://nursingjobs.now/job-alerts?alert=licensed-practical-nurse%2Frole&state=RI&utm_source=github&utm_medium=lpn-jobs-list) · [All LPN and LVN jobs](../README.md)
 
 | Employer | Job | Pay in the posting | Posted on |
 |---|---|---|---|
-| UnitedHealth Group | [LPN Home Health](https://nursingjobs.now/jobs/unitedhealth-group/lpn-home-health?utm_source=github&utm_medium=lpn-jobs-list) | $21.14-$44/hr | Dec 17 |
+| UnitedHealth Group | [LPN, Home Health](https://nursingjobs.now/jobs/unitedhealth-group/lpn-home-health?utm_source=github&utm_medium=lpn-jobs-list) | $21.11-$46.68/hr | Dec 30 |
 | Enhabit Home Health & Hospice | [Licensed Practical Nurse (LPN) - Home Health](https://nursingjobs.now/jobs/enhabit-home-health-and-hospice/licensed-practical-nurse-lpn-home-health?utm_source=github&utm_medium=lpn-jobs-list) |  | Dec 17 |
 | Enhabit Home Health & Hospice | [Licensed Practical Nurse (LPN) - Home Health - PRN](https://nursingjobs.now/jobs/enhabit-home-health-and-hospice/licensed-practical-nurse-lpn-home-health-prn?utm_source=github&utm_medium=lpn-jobs-list) |  | Dec 17 |
 | BAYADA Home Health Care | [Licensed Practical Nurse - Home Care](https://nursingjobs.now/jobs/bayada/licensed-practical-nurse-home-care?utm_source=github&utm_medium=lpn-jobs-list) | $26-$35/hr | Dec 11 |

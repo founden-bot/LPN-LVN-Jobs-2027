@@ -1,28 +1,29 @@
 ---
 title: "LPN and LVN Jobs in Idaho (2027)"
-description: "41 open LPN and LVN jobs in Idaho, at Life Care Centers of America, Ardent Health, Northpoint Recovery and others, with the pay each posting states. Updated every day."
+description: "41 open LPN and LVN jobs in Idaho, at Life Care Centers of America, Ardent Health, Kootenai Health and others, with the pay each posting states. Updated every day."
 ---
 
 # LPN and LVN Jobs in Idaho (2027)
 
 Jobs whose page takes you straight to the application come first, then the newest.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
 
 [New LPN and LVN jobs in Idaho by email, three times a week](https://nursingjobs.now/job-alerts?alert=licensed-practical-nurse%2Frole&state=ID&utm_source=github&utm_medium=lpn-jobs-list) · [All LPN and LVN jobs](../README.md) · [Other states](../README.md#by-state)
 
-By city: [Coeur d'Alene](../cities/coeur-d-alene-id.md) (7), [Boise](../cities/boise-id.md) (6)
+By city: [Boise](../cities/boise-id.md) (7), [Coeur d'Alene](../cities/coeur-d-alene-id.md) (6)
 
 Every open job by city area, with pay and employers: [Boise, ID](https://nursingjobs.now/occupations/licensed-practical-nurse/in/boise-id?utm_source=github&utm_medium=lpn-jobs-list) (12), [Coeur d'Alene, ID](https://nursingjobs.now/occupations/licensed-practical-nurse/in/coeur-dalene-id?utm_source=github&utm_medium=lpn-jobs-list) (10), [Pocatello, ID](https://nursingjobs.now/occupations/licensed-practical-nurse/in/pocatello-id?utm_source=github&utm_medium=lpn-jobs-list) (10).
 
-**41 open in Idaho. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $32.00 and $37.31, with $32.00 in the middle. The 36 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/licensed-practical-nurse/idaho?utm_source=github&utm_medium=lpn-jobs-list).
+**41 open in Idaho. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $32.00 and $37.31, with $32.00 in the middle. The 36 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/licensed-practical-nurse/idaho?utm_source=github&utm_medium=lpn-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| Life Care Centers of America | [Unit Care Coordinator (Licensed Practical Nurse/LPN)](https://nursingjobs.now/jobs/life-care-centers-of-america/unit-care-coordinator-licensed-practical-nurse-lpn?utm_source=github&utm_medium=lpn-jobs-list) | Post Falls, ID |  | Dec 29 |
-| Life Care Centers of America | [LPN Licensed Practical Nurse](https://nursingjobs.now/jobs/life-care-centers-of-america/lpn-licensed-practical-nurse?utm_source=github&utm_medium=lpn-jobs-list) | Post Falls, Coeur d'Alene and 2 more, ID |  | Dec 29 |
-| Life Care Centers of America | [Treatment Nurse (Licensed Practical Nurse/LPN)](https://nursingjobs.now/jobs/life-care-centers-of-america/treatment-nurse-licensed-practical-nurse-lpn?utm_source=github&utm_medium=lpn-jobs-list) | Coeur d'Alene, ID |  | Dec 29 |
-| DaVita | [Licensed Practical Nurse](https://nursingjobs.now/jobs/davita/licensed-practical-nurse?utm_source=github&utm_medium=lpn-jobs-list) | Boise, ID |  | Dec 29 |
+| Life Care Centers of America | [LPN Licensed Practical Nurse](https://nursingjobs.now/jobs/life-care-centers-of-america/lpn-licensed-practical-nurse?utm_source=github&utm_medium=lpn-jobs-list) | Twin Falls, Boise and 4 more, ID |  | Dec 30 |
+| North Canyon Medical Center | [LPN/RN / Part-Time](https://nursingjobs.now/jobs/north-canyon-medical-center/lpn-rn-part-time?utm_source=github&utm_medium=lpn-jobs-list) | Gooding, ID |  | Dec 30 |
+| Life Care Centers of America | [LPN Licensed Practical Nurse $7,500 Sign on Bonus](https://nursingjobs.now/jobs/life-care-centers-of-america/lpn-licensed-practical-nurse-7-500-sign-on-bonus?utm_source=github&utm_medium=lpn-jobs-list) | Lewiston, ID |  | Dec 30 |
+| Life Care Centers of America | [Treatment Nurse (Licensed Practical Nurse/LPN)](https://nursingjobs.now/jobs/life-care-centers-of-america/treatment-nurse-licensed-practical-nurse-lpn?utm_source=github&utm_medium=lpn-jobs-list) | Coeur d'Alene, ID |  | Dec 30 |
+| DaVita | [Licensed Practical Nurse](https://nursingjobs.now/jobs/davita/licensed-practical-nurse?utm_source=github&utm_medium=lpn-jobs-list) | Boise, ID |  | Dec 30 |
 | Kootenai Health | [Medical Assistant, Certified (CMA) or Licensed Practical Nurse (LPN)](https://nursingjobs.now/jobs/kootenai-health/medical-assistant-certified-cma-or-licensed-practical-nurse-lpn?utm_source=github&utm_medium=lpn-jobs-list) | Coeur d'Alene, ID |  | Dec 29 |
 | PACS Group | [LPN](https://nursingjobs.now/jobs/pacs-group/lpn?utm_source=github&utm_medium=lpn-jobs-list) | Nampa, ID |  | Dec 29 |
 | Symbii Home Health | [Licensed Practical Nurse (LPN) Weekends PRN/Part Time / Symbii Home Health & Hospice / Pocatello, ID](https://nursingjobs.now/jobs/symbii-home-health/licensed-practical-nurse-lpn-weekends-prn-part-time-symbii-home-health-hospice-pocatello?utm_source=github&utm_medium=lpn-jobs-list) | Chubbuck, ID |  | Dec 29 |
@@ -48,7 +49,6 @@ Every open job by city area, with pay and employers: [Boise, ID](https://nursing
 | Vibra Healthcare | [LPN Licensed Practical Nurse Full Time Days 10K](https://nursingjobs.now/jobs/vibra-healthcare/lpn-licensed-practical-nurse-full-time-days-10k?utm_source=github&utm_medium=lpn-jobs-list) | Boise, ID |  | Dec 9 |
 | Jet Health | [Licensed Practical Nurse - LPN](https://nursingjobs.now/jobs/jet-health/licensed-practical-nurse-lpn?utm_source=github&utm_medium=lpn-jobs-list) | Boise, ID |  | Dec 3 |
 | Northpoint Recovery | [Licensed Practical Nurse (LPN) - Part-Time Day](https://nursingjobs.now/jobs/northpoint-recovery/licensed-practical-nurse-lpn-part-time-day?utm_source=github&utm_medium=lpn-jobs-list) | Meridian, ID | $29-35/hour | Dec 1 |
-| Touchmark | [LPN](https://nursingjobs.now/jobs/touchmark/lpn?utm_source=github&utm_medium=lpn-jobs-list) | Meridian, ID |  | Nov 19 |
 | Minidoka Memorial Hospital | [CMA/LPN/RN - Rural Health Clinic - DAYS - PRN](https://nursingjobs.now/jobs/minidoka-memorial-hospital/cma-lpn-rn-rural-health-clinic-days-prn?utm_source=github&utm_medium=lpn-jobs-list) | Rupert, ID |  | Nov 17 |
 | Northpoint Recovery | [Licensed Practical Nurse (LPN) - PRN](https://nursingjobs.now/jobs/northpoint-recovery/licensed-practical-nurse-lpn-prn?utm_source=github&utm_medium=lpn-jobs-list) | Meridian, ID | $29-35/hour | Nov 9 |
 | Family Health Services | [Nursing Staff - (MA, CMA, LPN) - 388 Clinic](https://nursingjobs.now/jobs/family-health-services/nursing-staff-ma-cma-lpn-388-clinic?utm_source=github&utm_medium=lpn-jobs-list) | Twin Falls, ID |  | Nov 3 |

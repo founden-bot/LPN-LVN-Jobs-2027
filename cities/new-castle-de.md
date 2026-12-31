@@ -5,9 +5,9 @@ description: "6 open LPN and LVN jobs in New Castle, Delaware, with the pay each
 
 # LPN and LVN Jobs in New Castle, DE (2027)
 
-**6 open LPN and LVN jobs in New Castle, DE, are on this list. Updated Dec 30, 2026.** It holds some of each state's jobs: [all of them in Delaware, with filters](https://nursingjobs.now/occupations/licensed-practical-nurse/delaware?utm_source=github&utm_medium=lpn-jobs-list).
+**6 open LPN and LVN jobs in New Castle, DE, are on this list. Updated Dec 31, 2026.** It holds some of each state's jobs: [all of them in Delaware, with filters](https://nursingjobs.now/occupations/licensed-practical-nurse/delaware?utm_source=github&utm_medium=lpn-jobs-list).
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
 
 [This list in Delaware](../states/delaware.md) · [New ones by email, three times a week](https://nursingjobs.now/job-alerts?alert=licensed-practical-nurse%2Frole&state=DE&utm_source=github&utm_medium=lpn-jobs-list) · [All LPN and LVN jobs](../README.md)
 

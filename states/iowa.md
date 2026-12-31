@@ -1,25 +1,32 @@
 ---
 title: "LPN and LVN Jobs in Iowa (2027)"
-description: "255 open LPN and LVN jobs in Iowa, at Maxim Healthcare Services, Advantis Medical, Sanford Health and others, with the pay each posting states. Updated every day."
+description: "267 open LPN and LVN jobs in Iowa, at Maxim Healthcare Services, Nursa, Sanford Health and others, with the pay each posting states. Updated every day."
 ---
 
 # LPN and LVN Jobs in Iowa (2027)
 
 Jobs whose page takes you straight to the application come first, then the newest.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
 
 [New LPN and LVN jobs in Iowa by email, three times a week](https://nursingjobs.now/job-alerts?alert=licensed-practical-nurse%2Frole&state=IA&utm_source=github&utm_medium=lpn-jobs-list) · [All LPN and LVN jobs](../README.md) · [Other states](../README.md#by-state)
 
-By city: [Clive](../cities/clive-ia.md) (9), [West Union](../cities/west-union-ia.md) (8)
+## Travel LPN and LVN starts in IA
 
-Every open job by city area, with pay and employers: [Des Moines, IA](https://nursingjobs.now/occupations/licensed-practical-nurse/in/des-moines-ia?utm_source=github&utm_medium=lpn-jobs-list) (69), [Omaha, NE](https://nursingjobs.now/occupations/licensed-practical-nurse/in/omaha-ne?utm_source=github&utm_medium=lpn-jobs-list) (50), [Iowa City, IA](https://nursingjobs.now/occupations/licensed-practical-nurse/in/iowa-city-ia?utm_source=github&utm_medium=lpn-jobs-list) (27), [Davenport, IA](https://nursingjobs.now/occupations/licensed-practical-nurse/in/davenport-ia?utm_source=github&utm_medium=lpn-jobs-list) (24), [Cedar Rapids, IA](https://nursingjobs.now/occupations/licensed-practical-nurse/in/cedar-rapids-ia?utm_source=github&utm_medium=lpn-jobs-list) (17), [Dubuque, IA](https://nursingjobs.now/occupations/licensed-practical-nurse/in/dubuque-ia?utm_source=github&utm_medium=lpn-jobs-list) (13), [Waterloo, IA](https://nursingjobs.now/occupations/licensed-practical-nurse/in/waterloo-ia?utm_source=github&utm_medium=lpn-jobs-list) (13), [Sioux City, IA](https://nursingjobs.now/occupations/licensed-practical-nurse/in/sioux-city-ia?utm_source=github&utm_medium=lpn-jobs-list) (8).
+Choose a first day of work. Confirm the onboarding deadline with the agency.
 
-**255 open in Iowa. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $30.00 and $41.50, with $34.00 in the middle. The 45 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/licensed-practical-nurse/iowa?utm_source=github&utm_medium=lpn-jobs-list).
+- [Jan 1 to Jan 15, 2027](https://nursingjobs.now/nursing-jobs-by-start-date?type=travel&license=lpn&state=IA&from=2027-01-01&to=2027-01-15&utm_campaign=license-starts&utm_source=github&utm_medium=lpn-jobs-list) · 1 contract
+- [Jan 16 to Jan 31, 2027](https://nursingjobs.now/nursing-jobs-by-start-date?type=travel&license=lpn&state=IA&from=2027-01-16&to=2027-01-31&utm_campaign=license-starts&utm_source=github&utm_medium=lpn-jobs-list) · 2 contracts
+
+By city: [Clive](../cities/clive-ia.md) (8), [West Union](../cities/west-union-ia.md) (7)
+
+Every open job by city area, with pay and employers: [Des Moines, IA](https://nursingjobs.now/occupations/licensed-practical-nurse/in/des-moines-ia?utm_source=github&utm_medium=lpn-jobs-list) (76), [Omaha, NE](https://nursingjobs.now/occupations/licensed-practical-nurse/in/omaha-ne?utm_source=github&utm_medium=lpn-jobs-list) (52), [Iowa City, IA](https://nursingjobs.now/occupations/licensed-practical-nurse/in/iowa-city-ia?utm_source=github&utm_medium=lpn-jobs-list) (27), [Davenport, IA](https://nursingjobs.now/occupations/licensed-practical-nurse/in/davenport-ia?utm_source=github&utm_medium=lpn-jobs-list) (24), [Cedar Rapids, IA](https://nursingjobs.now/occupations/licensed-practical-nurse/in/cedar-rapids-ia?utm_source=github&utm_medium=lpn-jobs-list) (17), [Waterloo, IA](https://nursingjobs.now/occupations/licensed-practical-nurse/in/waterloo-ia?utm_source=github&utm_medium=lpn-jobs-list) (14), [Sioux City, IA](https://nursingjobs.now/occupations/licensed-practical-nurse/in/sioux-city-ia?utm_source=github&utm_medium=lpn-jobs-list) (8).
+
+**267 open in Iowa. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $30.00 and $41.00, with $34.00 in the middle. The 46 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/licensed-practical-nurse/iowa?utm_source=github&utm_medium=lpn-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| Maxim Healthcare Services | [LPN Homecare](https://nursingjobs.now/jobs/maxim-healthcare-services/lpn-homecare?utm_source=github&utm_medium=lpn-jobs-list) | Boone, IA |  | Dec 29 |
+| Maxim Healthcare Services | [LPN Homecare](https://nursingjobs.now/jobs/maxim-healthcare-services/lpn-homecare?utm_source=github&utm_medium=lpn-jobs-list) | Boone, IA |  | Dec 31 |
 | Maxim Healthcare Services | [LPN Homecare - $34/hr](https://nursingjobs.now/jobs/maxim-healthcare-services/lpn-homecare-34-hr?utm_source=github&utm_medium=lpn-jobs-list) | Argyle, Tiffin and 10 more, IA |  | Dec 29 |
 | Maxim Healthcare Services | [LPN Homecare - $34/ Hour](https://nursingjobs.now/jobs/maxim-healthcare-services/lpn-homecare-34-hour?utm_source=github&utm_medium=lpn-jobs-list) | Clinton, Altoona and 10 more, IA | $34/ Hour | Dec 23 |
 | Sanford Health | [LPN / Licensed Practical Nurse - FT Days](https://nursingjobs.now/jobs/sanford-health/lpn-licensed-practical-nurse-ft-days?utm_source=github&utm_medium=lpn-jobs-list) | George and Waukon, IA | $24-$36/hr | Dec 21 |
@@ -27,41 +34,42 @@ Every open job by city area, with pay and employers: [Des Moines, IA](https://nu
 | Maxim Healthcare Services | [LPN Homecare- Davenport](https://nursingjobs.now/jobs/maxim-healthcare-services/lpn-homecare-davenport?utm_source=github&utm_medium=lpn-jobs-list) | Davenport, IA | $ 45 - 48 / hour | Dec 16 |
 | Maxim Healthcare Services | [LPN Homecare - $36/hr](https://nursingjobs.now/jobs/maxim-healthcare-services/lpn-homecare-36-hr?utm_source=github&utm_medium=lpn-jobs-list) | Newton, Ankeny and 9 more, IA | $34-36/hour | Dec 8 |
 | Sanford Health | [LPN - Licensed Practical Nurse](https://nursingjobs.now/jobs/sanford-health/lpn-licensed-practical-nurse?utm_source=github&utm_medium=lpn-jobs-list) | West Union, IA | $24.00 - $36.00/hour | Dec 2 |
-| TotalMed | [Travel LPN - Long-Term Care (LTC)](https://nursingjobs.now/jobs/totalmed/travel-lpn-long-term-care-ltc?utm_source=github&utm_medium=lpn-jobs-list) | West Union and Waukon, IA | $718-$1,972/wk | Dec 30 |
-| TotalMed | [Travel LPN - Rehabilitation](https://nursingjobs.now/jobs/totalmed/travel-lpn-rehabilitation?utm_source=github&utm_medium=lpn-jobs-list) | Clive, IA | $1,203-$1,455/wk | Dec 30 |
-| Advantis Medical | [Long Term Care / SNF LPN Travel](https://nursingjobs.now/jobs/advantis-medical/long-term-care-snf-lpn-travel?utm_source=github&utm_medium=lpn-jobs-list) | Dubuque and Woodbine, IA | $1,173-$1,646/wk | Dec 30 |
+| TotalMed | [Travel LPN - Long-Term Care (LTC)](https://nursingjobs.now/jobs/totalmed/travel-lpn-long-term-care-ltc?utm_source=github&utm_medium=lpn-jobs-list) | West Union and Waukon, IA | $718-$1,972/wk | Dec 31 |
+| TotalMed | [Travel LPN - Rehabilitation](https://nursingjobs.now/jobs/totalmed/travel-lpn-rehabilitation?utm_source=github&utm_medium=lpn-jobs-list) | Clive, IA | $1,203-$1,455/wk | Dec 31 |
+| StoryPoint | [Licensed Practical Nurse](https://nursingjobs.now/jobs/storypoint/licensed-practical-nurse?utm_source=github&utm_medium=lpn-jobs-list) | Bettendorf and Urbandale, IA |  | Dec 31 |
+| Advantis Medical | [LPN Travel](https://nursingjobs.now/jobs/advantis-medical/lpn-travel?utm_source=github&utm_medium=lpn-jobs-list) | Polk City, IA | $1,088-$2,016/wk | Dec 31 |
+| Pulse Healthcare Services | [Licensed Practical Nurse, Rehab](https://nursingjobs.now/jobs/pulse-healthcare-services/licensed-practical-nurse-rehab?utm_source=github&utm_medium=lpn-jobs-list) | Clive, IA |  | Dec 31 |
+| AMN Healthcare | [Licensed Practical Nurse - Rehabilitation](https://nursingjobs.now/jobs/amn-healthcare/licensed-practical-nurse-rehabilitation?utm_source=github&utm_medium=lpn-jobs-list) | Clive, IA | $1,217-$2,050/wk | Dec 30 |
+| Pulse Healthcare Services | [Licensed Practical Nurse, LTC](https://nursingjobs.now/jobs/pulse-healthcare-services/licensed-practical-nurse-ltc?utm_source=github&utm_medium=lpn-jobs-list) | Polk City, Lansing and 14 more, IA |  | Dec 30 |
+| Supplemental Health Care | [Travel Lpn/lvn - Rehab Facility - Clive, IA](https://nursingjobs.now/jobs/supplemental-healthcare/travel-lpn-lvn-rehab-facility-clive-ia?utm_source=github&utm_medium=lpn-jobs-list) | Clive, IA | $1426-$1555/wk | Dec 30 |
+| Converdia Health Staffing | [Travel LPN - LTC](https://nursingjobs.now/jobs/converdia-health-staffing/travel-lpn-ltc?utm_source=github&utm_medium=lpn-jobs-list) | West Union and George, IA | $1,030-$2,171/wk | Dec 30 |
+| Convergence Medical Staffing | [Travel LPN - Wound Care](https://nursingjobs.now/jobs/convergence-medical-staffing/travel-lpn-wound-care?utm_source=github&utm_medium=lpn-jobs-list) | Iowa | $1,987/week | Dec 30 |
+| Convergence Medical Staffing | [Travel LPN - Behavioral Health](https://nursingjobs.now/jobs/convergence-medical-staffing/travel-lpn-behavioral-health?utm_source=github&utm_medium=lpn-jobs-list) | Keokuk, IA | $1,627/week | Dec 30 |
+| Clear Choice Resources | [LVN/LPN - LTC](https://nursingjobs.now/jobs/clear-choice-resources/lvn-lpn-ltc?utm_source=github&utm_medium=lpn-jobs-list) | Waukon, George and 1 more, IA | $615-$1,440/wk | Dec 30 |
+| Clear Choice Resources | [Travel LVN/LPN - LTC](https://nursingjobs.now/jobs/clear-choice-resources/travel-lvn-lpn-ltc?utm_source=github&utm_medium=lpn-jobs-list) | Waukon, Hubbard and 2 more, IA | $818-$1,943/wk | Dec 30 |
+| Openwork Health | [Travel LPN - Rehab](https://nursingjobs.now/jobs/openwork-health/travel-lpn-rehab?utm_source=github&utm_medium=lpn-jobs-list) | Clive, IA | $1,200-$1,604/wk | Dec 30 |
+| Amare Medical Network | [Travel LPN/LVN - LTC](https://nursingjobs.now/jobs/amare-medical-network/travel-lpn-lvn-ltc?utm_source=github&utm_medium=lpn-jobs-list) | Clarinda, Des Moines and 5 more, IA | $23.28-$54.46/hr | Dec 30 |
+| Concentric Healthcare Solutions | [LPNT IRF: PER DIEM - LPN - Rehab (DAYS)- MercyOne Rehab Hosp - Clive, IA](https://nursingjobs.now/jobs/concentric-healthcare-solutions/lpnt-irf-per-diem-lpn-rehab-days-mercyone-rehab-hosp-clive-ia?utm_source=github&utm_medium=lpn-jobs-list) | Clive, IA |  | Dec 30 |
+| Amare Medical Network | [Travel LPN/LVN - Ambulatory](https://nursingjobs.now/jobs/amare-medical-network/travel-lpn-lvn-ambulatory?utm_source=github&utm_medium=lpn-jobs-list) | Keokuk, IA | $36.90/hr | Dec 30 |
+| Amare Medical Network | [Travel LPN/LVN - Home Health](https://nursingjobs.now/jobs/amare-medical-network/travel-lpn-lvn-home-health?utm_source=github&utm_medium=lpn-jobs-list) | Burlington, IA | $31.60/hr | Dec 30 |
+| Advantis Medical | [Long Term Care / SNF LPN Travel](https://nursingjobs.now/jobs/advantis-medical/long-term-care-snf-lpn-travel?utm_source=github&utm_medium=lpn-jobs-list) | Dubuque and Woodbine, IA | $1,225-$1,646/wk | Dec 30 |
+| Stone Harbor Staffing Group (Tidepoint) | [Travel LPN/LVN](https://nursingjobs.now/jobs/stone-harbor-staffing/travel-lpn-lvn?utm_source=github&utm_medium=lpn-jobs-list) | Charles City, IA | $957-$2,677/wk | Dec 30 |
 | Ventura MedStaff | [Travel LPN - Charles City, IA](https://nursingjobs.now/jobs/ventura-medstaff/travel-lpn-charles-city-ia?utm_source=github&utm_medium=lpn-jobs-list) | Charles City, IA | $1664/wk | Dec 30 |
 | Ventura MedStaff | [Travel LPN - Clive, IA](https://nursingjobs.now/jobs/ventura-medstaff/travel-lpn-clive-ia?utm_source=github&utm_medium=lpn-jobs-list) | Clive, IA | $1492/wk | Dec 30 |
-| Pulse Healthcare Services | [Licensed Practical Nurse, Rehab](https://nursingjobs.now/jobs/pulse-healthcare-services/licensed-practical-nurse-rehab?utm_source=github&utm_medium=lpn-jobs-list) | Clive, IA |  | Dec 29 |
-| AMN Healthcare | [Licensed Practical Nurse - Rehabilitation](https://nursingjobs.now/jobs/amn-healthcare/licensed-practical-nurse-rehabilitation?utm_source=github&utm_medium=lpn-jobs-list) | Clive, IA | $1,217-$2,050/wk | Dec 29 |
-| Advantis Medical | [LPN Travel](https://nursingjobs.now/jobs/advantis-medical/lpn-travel?utm_source=github&utm_medium=lpn-jobs-list) | Lansing, Des Moines and 11 more, IA | $1,026-$1,839/wk | Dec 29 |
-| LifePoint Health | [Licensed Practical Nurse (LPN) Rehabilitation](https://nursingjobs.now/jobs/lifepoint-health/licensed-practical-nurse-lpn-rehabilitation?utm_source=github&utm_medium=lpn-jobs-list) | Clive, IA |  | Dec 29 |
-| Pulse Healthcare Services | [Licensed Practical Nurse, LTC](https://nursingjobs.now/jobs/pulse-healthcare-services/licensed-practical-nurse-ltc?utm_source=github&utm_medium=lpn-jobs-list) | Lansing, West Union and 13 more, IA |  | Dec 29 |
+| Advantis Medical | [LPN LPN Travel](https://nursingjobs.now/jobs/advantis-medical/lpn-lpn-travel?utm_source=github&utm_medium=lpn-jobs-list) | Lansing, Glenwood and 15 more, IA | $1,051-$1,977/wk | Dec 29 |
 | Octapharma Plasma | [Medical Professional, LPN](https://nursingjobs.now/jobs/octapharma-plasma/medical-professional-lpn?utm_source=github&utm_medium=lpn-jobs-list) | Sioux City, IA |  | Dec 29 |
 | Sevita | [Licensed Practical Nurse](https://nursingjobs.now/jobs/sevita/licensed-practical-nurse?utm_source=github&utm_medium=lpn-jobs-list) | Cedar Rapids, Coralville and 1 more, IA |  | Dec 29 |
-| StoryPoint | [Licensed Practical Nurse](https://nursingjobs.now/jobs/storypoint/licensed-practical-nurse?utm_source=github&utm_medium=lpn-jobs-list) | Bettendorf and Urbandale, IA |  | Dec 29 |
+| Cell Staff | [Licensed Practical / Vocational Nurse - Corrections - Newton, IA - $1,750.00 - Job ID: 75699](https://nursingjobs.now/jobs/cell-staff/licensed-practical-vocational-nurse-corrections-newton-ia-1-750-00-job-id-75699?utm_source=github&utm_medium=lpn-jobs-list) | Newton, IA |  | Dec 29 |
 | Medcor | [EMT, Paramedic or LPN (Full-time)](https://nursingjobs.now/jobs/medcor/emt-paramedic-or-lpn-full-time?utm_source=github&utm_medium=lpn-jobs-list) | Cedar Falls, IA |  | Dec 29 |
-| Advantis Medical | [LPN LPN Travel](https://nursingjobs.now/jobs/advantis-medical/lpn-lpn-travel?utm_source=github&utm_medium=lpn-jobs-list) | Missouri Valley, Mediapolis and 8 more, IA | $1,078-$1,977/wk | Dec 29 |
 | Atlas MedStaff | [LPN/LVN: Rehab](https://nursingjobs.now/jobs/atlas-medstaff/lpn-lvn-rehab?utm_source=github&utm_medium=lpn-jobs-list) | Clive, IA |  | Dec 29 |
 | Cassia | [Licensed Practical Nurse LPN 5000 Bonus](https://nursingjobs.now/jobs/cassia/licensed-practical-nurse-lpn-5000-bonus?utm_source=github&utm_medium=lpn-jobs-list) | Newton and Boone, IA |  | Dec 29 |
 | Premise Health | [Licensed Practical Nurse](https://nursingjobs.now/jobs/premise-health/licensed-practical-nurse?utm_source=github&utm_medium=lpn-jobs-list) | Pella, IA |  | Dec 29 |
 | Pulse Healthcare Services | [Licensed Practical Nurse, Skilled Nursing](https://nursingjobs.now/jobs/pulse-healthcare-services/licensed-practical-nurse-skilled-nursing?utm_source=github&utm_medium=lpn-jobs-list) | Decorah and Tabor, IA |  | Dec 28 |
 | Cross Country Healthcare | [Travel Licensed Practical Nurse - Long Term Care - West Union, IA](https://nursingjobs.now/jobs/cross-country-healthcare/travel-licensed-practical-nurse-long-term-care-west-union-ia?utm_source=github&utm_medium=lpn-jobs-list) | West Union, IA | $1797/wk | Dec 28 |
-| Malone Healthcare | [LTC/SNF - LVN / LPN](https://nursingjobs.now/jobs/malone-healthcare/ltc-snf-lvn-lpn?utm_source=github&utm_medium=lpn-jobs-list) | Hubbard, George and 3 more, IA |  | Dec 28 |
 | Nursa | [Per Diem Licensed Practical Nurse LPN - Long Term Care $39.42 per hour - Eagle Grove, IA](https://nursingjobs.now/jobs/nursa/per-diem-licensed-practical-nurse-lpn-long-term-care-39-42-per-hour-eagle-grove-ia?utm_source=github&utm_medium=lpn-jobs-list) | Eagle Grove, IA | $39.42/hr | Dec 28 |
 | Nursa | [Per Diem Licensed Practical Nurse LPN - Long Term Care $41.50 per hour - Kanawha, IA](https://nursingjobs.now/jobs/nursa/per-diem-licensed-practical-nurse-lpn-long-term-care-41-50-per-hour-kanawha-ia?utm_source=github&utm_medium=lpn-jobs-list) | Kanawha, IA | $41.5/hr | Dec 28 |
 | Nursa | [Per Diem Licensed Practical Nurse LPN - Long Term Care $44.82 per hour - Kanawha, IA](https://nursingjobs.now/jobs/nursa/per-diem-licensed-practical-nurse-lpn-long-term-care-44-82-per-hour-kanawha-ia?utm_source=github&utm_medium=lpn-jobs-list) | Kanawha, IA | $44.82/hr | Dec 28 |
-| Stone Harbor Staffing Group (Tidepoint) | [Travel LPN/LVN](https://nursingjobs.now/jobs/stone-harbor-staffing/travel-lpn-lvn?utm_source=github&utm_medium=lpn-jobs-list) | Charles City, IA | $957-$2,677/wk | Dec 28 |
+| Malone Healthcare | [LTC/SNF - LVN / LPN](https://nursingjobs.now/jobs/malone-healthcare/ltc-snf-lvn-lpn?utm_source=github&utm_medium=lpn-jobs-list) | Hubbard, George and 3 more, IA |  | Dec 27 |
 | American Traveler | [Travel LPN - West Union, IA](https://nursingjobs.now/jobs/american-traveler/travel-lpn-west-union-ia?utm_source=github&utm_medium=lpn-jobs-list) | West Union, IA | $1848.15/wk | Dec 26 |
 | Trustaff | [Travel LPN/LVN - West Union, IA](https://nursingjobs.now/jobs/trustaff/travel-lpn-lvn-west-union-ia?utm_source=github&utm_medium=lpn-jobs-list) | West Union, IA | $1,841/wk | Dec 26 |
-| Arcadia Care | [Licensed Practical Nurse (LPN) $10K Sign-On Bonus](https://nursingjobs.now/jobs/arcadia-care/licensed-practical-nurse-lpn-10k-sign-on-bonus?utm_source=github&utm_medium=lpn-jobs-list) | Riverdale, IA | $37-$44/hr | Dec 26 |
-| Triage Staffing | [Travel Licensed Practical/Vocational Nurse LPN/LVN - West Union, IA](https://nursingjobs.now/jobs/triage-staffing/travel-licensed-practical-vocational-nurse-lpn-lvn-west-union-ia?utm_source=github&utm_medium=lpn-jobs-list) | West Union, IA | $1,176-$1,692/wk | Dec 26 |
-| Malone Healthcare | [Rehab - LVN / LPN](https://nursingjobs.now/jobs/malone-healthcare/rehab-lvn-lpn?utm_source=github&utm_medium=lpn-jobs-list) | Clive, IA | $1,520-$1,694/wk | Dec 25 |
-| Pioneer Healthcare Services | [LPN/LVN](https://nursingjobs.now/jobs/pioneer-healthcare-services/lpn-lvn?utm_source=github&utm_medium=lpn-jobs-list) | Clive, Anamosa and 1 more, IA | $795-$1,583/wk | Dec 24 |
-| Prime Time Healthcare | [Travel LPN LTC - Dubuque, IA](https://nursingjobs.now/jobs/prime-time-healthcare/travel-lpn-ltc-dubuque-ia?utm_source=github&utm_medium=lpn-jobs-list) | Dubuque, IA | $1321.24-$1476.68/wk | Dec 24 |
-| Compassus | [Hospice Licensed Practical Nurse - PRN LPN](https://nursingjobs.now/jobs/compassus/hospice-licensed-practical-nurse-prn-lpn?utm_source=github&utm_medium=lpn-jobs-list) | Washington, IA |  | Dec 23 |
-| Supplemental Health Care | [Travel Lpn/lvn - Rehab Facility - Clive, IA](https://nursingjobs.now/jobs/supplemental-healthcare/travel-lpn-lvn-rehab-facility-clive-ia?utm_source=github&utm_medium=lpn-jobs-list) | Clive, IA | $1426-$1555/wk | Dec 23 |
-| American Traveler | [Travel LPN - Johnston, IA](https://nursingjobs.now/jobs/american-traveler/travel-lpn-johnston-ia?utm_source=github&utm_medium=lpn-jobs-list) | Johnston, IA | $1537.28/wk | Dec 23 |
-| OneStaff Medical | [Travel Licensed Practical Nurse LPN Long Term Acute Care LTAC - Johnston, IA](https://nursingjobs.now/jobs/onestaff-medical/travel-licensed-practical-nurse-lpn-long-term-acute-care-ltac-johnston-ia?utm_source=github&utm_medium=lpn-jobs-list) | Johnston, IA | $1294.19/wk | Dec 23 |
-| BioLife Plasma Services | [Plasma Center Nurse- LPN](https://nursingjobs.now/jobs/biolife-plasma-services/plasma-center-nurse-lpn?utm_source=github&utm_medium=lpn-jobs-list) | Dubuque, Coralville and 6 more, IA |  | Dec 23 |
 

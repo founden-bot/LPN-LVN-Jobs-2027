@@ -1,37 +1,42 @@
 ---
 title: "LPN and LVN Jobs in Hawaii (2027)"
-description: "34 open LPN and LVN jobs in Hawaii, at State of Hawaii (Public Health & State Hospitals), Kaiser Permanente, Maui Medical Group and others, with the pay each posting states. Updated every day."
+description: "40 open LPN and LVN jobs in Hawaii, at Kaiser Permanente, State of Hawaii (Public Health & State Hospitals), BAYADA Home Health Care and others, with the pay each posting states. Updated every day."
 ---
 
 # LPN and LVN Jobs in Hawaii (2027)
 
 Jobs whose page takes you straight to the application come first, then the newest.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
 
 [New LPN and LVN jobs in Hawaii by email, three times a week](https://nursingjobs.now/job-alerts?alert=licensed-practical-nurse%2Frole&state=HI&utm_source=github&utm_medium=lpn-jobs-list) · [All LPN and LVN jobs](../README.md) · [Other states](../README.md#by-state)
 
-By city: [Hilo](../cities/hilo-hi.md) (9), [Honolulu](../cities/honolulu-hi.md) (6)
+By city: [Hilo](../cities/hilo-hi.md) (7), [Honolulu](../cities/honolulu-hi.md) (7)
 
-Every open job by city area, with pay and employers: [Honolulu, HI](https://nursingjobs.now/occupations/licensed-practical-nurse/in/honolulu-hi?utm_source=github&utm_medium=lpn-jobs-list) (10), [Kahului, HI](https://nursingjobs.now/occupations/licensed-practical-nurse/in/kahului-hi?utm_source=github&utm_medium=lpn-jobs-list) (7).
+Every open job by city area, with pay and employers: [Honolulu, HI](https://nursingjobs.now/occupations/licensed-practical-nurse/in/honolulu-hi?utm_source=github&utm_medium=lpn-jobs-list) (13), [Kahului, HI](https://nursingjobs.now/occupations/licensed-practical-nurse/in/kahului-hi?utm_source=github&utm_medium=lpn-jobs-list) (8).
 
-**34 open in Hawaii. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $31.64 and $35.06, with $34.13 in the middle. The 30 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/licensed-practical-nurse/hawaii?utm_source=github&utm_medium=lpn-jobs-list).
+**40 open in Hawaii. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $32.19 and $35.95, with $34.71 in the middle. The 35 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/licensed-practical-nurse/hawaii?utm_source=github&utm_medium=lpn-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| TotalMed | [Travel LPN - Long-Term Care (LTC)](https://nursingjobs.now/jobs/totalmed/travel-lpn-long-term-care-ltc?utm_source=github&utm_medium=lpn-jobs-list) | Hilo, HI | $718-$1,972/wk | Dec 30 |
-| Life Care Centers of America | [LPN Licensed Practical Nurse](https://nursingjobs.now/jobs/life-care-centers-of-america/lpn-licensed-practical-nurse?utm_source=github&utm_medium=lpn-jobs-list) | Hilo, Kapolei and 1 more, HI |  | Dec 29 |
-| AMN Healthcare | [Licensed Practical Nurse - Skilled](https://nursingjobs.now/jobs/amn-healthcare/licensed-practical-nurse-skilled?utm_source=github&utm_medium=lpn-jobs-list) | Hilo, HI | $1,363-$1,958/wk | Dec 29 |
-| Advantis Medical | [LPN Travel](https://nursingjobs.now/jobs/advantis-medical/lpn-travel?utm_source=github&utm_medium=lpn-jobs-list) | Waimea, HI | $1,026-$1,839/wk | Dec 29 |
-| Kaiser Permanente | [LPN - Clinic I (Meds)](https://nursingjobs.now/jobs/kaiser-permanente/lpn-clinic-i-meds?utm_source=github&utm_medium=lpn-jobs-list) | Wailuku, Hilo and 4 more, HI | $32.93-$38.97/hr | Dec 29 |
-| Kaiser Permanente | [LPN - Clinic II (Meds)](https://nursingjobs.now/jobs/kaiser-permanente/lpn-clinic-ii-meds?utm_source=github&utm_medium=lpn-jobs-list) | Kaneohe, Hilo and 3 more, HI | $31.79-$37.62/hr | Dec 29 |
-| Malone Healthcare | [LTC/SNF - LVN / LPN](https://nursingjobs.now/jobs/malone-healthcare/ltc-snf-lvn-lpn?utm_source=github&utm_medium=lpn-jobs-list) | Hilo, HI |  | Dec 28 |
-| Stone Harbor Staffing Group (Tidepoint) | [Travel LPN/LVN](https://nursingjobs.now/jobs/stone-harbor-staffing/travel-lpn-lvn?utm_source=github&utm_medium=lpn-jobs-list) | Kamuela, HI | $957-$2,677/wk | Dec 28 |
+| TotalMed | [Travel LPN - Long-Term Care (LTC)](https://nursingjobs.now/jobs/totalmed/travel-lpn-long-term-care-ltc?utm_source=github&utm_medium=lpn-jobs-list) | Hilo, HI | $718-$1,972/wk | Dec 31 |
+| Advantis Medical | [LPN Travel](https://nursingjobs.now/jobs/advantis-medical/lpn-travel?utm_source=github&utm_medium=lpn-jobs-list) | Waimea, HI | $1,088-$2,016/wk | Dec 31 |
+| Kaiser Permanente | [LPN - Clinic I (MEDS)](https://nursingjobs.now/jobs/kaiser-permanente/lpn-clinic-i-meds?utm_source=github&utm_medium=lpn-jobs-list) | Kailua, Wailuku and 5 more, HI | $32.93-$38.97/hr | Dec 31 |
+| Kaiser Permanente | [LPN - Clinic II (Meds)](https://nursingjobs.now/jobs/kaiser-permanente/lpn-clinic-ii-meds?utm_source=github&utm_medium=lpn-jobs-list) | Kailua, Kaneohe and 4 more, HI | $31.79-$37.62/hr | Dec 31 |
+| Life Care Centers of America | [LPN Licensed Practical Nurse](https://nursingjobs.now/jobs/life-care-centers-of-america/lpn-licensed-practical-nurse?utm_source=github&utm_medium=lpn-jobs-list) | Hilo, Kapolei and 1 more, HI |  | Dec 30 |
+| Health Advocates Network | [LPN - Corrections](https://nursingjobs.now/jobs/health-advocates-network/lpn-corrections?utm_source=github&utm_medium=lpn-jobs-list) | Aiea, HI |  | Dec 30 |
+| Platinum Healthcare Staffing | [Travel LPN/LVN - Flu Clinic](https://nursingjobs.now/jobs/platinum-healthcare-staffing/travel-lpn-lvn-flu-clinic?utm_source=github&utm_medium=lpn-jobs-list) | Hilo, HI | $42.43/hr | Dec 30 |
+| Concentric Healthcare Solutions | [LVN / LPN - Ambulatory Care/Clinic/Outpatient](https://nursingjobs.now/jobs/concentric-healthcare-solutions/lvn-lpn-ambulatory-care-clinic-outpatient?utm_source=github&utm_medium=lpn-jobs-list) | Waimea, HI |  | Dec 30 |
+| Stone Harbor Staffing Group (Tidepoint) | [Travel LPN/LVN](https://nursingjobs.now/jobs/stone-harbor-staffing/travel-lpn-lvn?utm_source=github&utm_medium=lpn-jobs-list) | Kamuela, HI | $957-$2,677/wk | Dec 30 |
+| Malone Healthcare | [LTC/SNF - LVN / LPN](https://nursingjobs.now/jobs/malone-healthcare/ltc-snf-lvn-lpn?utm_source=github&utm_medium=lpn-jobs-list) | Hilo, HI |  | Dec 27 |
 | BAYADA Home Health Care | [Licensed Practical Nurse - Visits](https://nursingjobs.now/jobs/bayada/licensed-practical-nurse-visits?utm_source=github&utm_medium=lpn-jobs-list) | Wailuku, HI |  | Dec 23 |
 | Prime Time Healthcare | [Travel LPN LTC - Hilo, HI](https://nursingjobs.now/jobs/prime-time-healthcare/travel-lpn-ltc-hilo-hi?utm_source=github&utm_medium=lpn-jobs-list) | Hilo, HI | $1688.4-$1876/wk | Dec 23 |
 | BAYADA Home Health Care | [LPN Service Supervisor](https://nursingjobs.now/jobs/bayada/lpn-service-supervisor?utm_source=github&utm_medium=lpn-jobs-list) | Honolulu, HI | $72,000/year | Dec 19 |
 | Cross Country Healthcare | [Travel Licensed Practical Nurse - Long Term Care - Hilo, HI](https://nursingjobs.now/jobs/cross-country-healthcare/travel-licensed-practical-nurse-long-term-care-hilo-hi?utm_source=github&utm_medium=lpn-jobs-list) | Hilo, HI | $1867/wk | Dec 18 |
 | Navian Hawaii | [Licensed Practical Nurse (LPN)](https://nursingjobs.now/jobs/navian-hawaii/licensed-practical-nurse-lpn?utm_source=github&utm_medium=lpn-jobs-list) | Honolulu, HI | $52,000 - $66,000 per year | Dec 17 |
+| Cell Staff | [Licensed Practical / Vocational Nurse - Corrections - Aiea, Hawaii - Please apply for details - Job ID: 74423](https://nursingjobs.now/jobs/cell-staff/licensed-practical-vocational-nurse-corrections-aiea-hawaii-please-apply-for-details-job?utm_source=github&utm_medium=lpn-jobs-list) | Aiea, HI |  | Dec 16 |
+| Cell Staff | [Licensed Practical / Vocational Nurse - Corrections - Honolulu, Hawaii - Please apply for details - Job ID: 74412](https://nursingjobs.now/jobs/cell-staff/licensed-practical-vocational-nurse-corrections-honolulu-hawaii-please-apply-for-details?utm_source=github&utm_medium=lpn-jobs-list) | Honolulu, HI |  | Dec 16 |
+| Cell Staff | [Licensed Practical / Vocational Nurse - Corrections - Wailuku, Hawaii - Please apply for details - Job ID: 74400](https://nursingjobs.now/jobs/cell-staff/licensed-practical-vocational-nurse-corrections-wailuku-hawaii-please-apply-for-details?utm_source=github&utm_medium=lpn-jobs-list) | Wailuku, HI |  | Dec 16 |
 | American Traveler | [Travel LPN - Kamuela, HI](https://nursingjobs.now/jobs/american-traveler/travel-lpn-kamuela-hi?utm_source=github&utm_medium=lpn-jobs-list) | Kamuela, HI | $1061.32/wk | Dec 15 |
 | CrossMed | [LTC LPN](https://nursingjobs.now/jobs/crossmed/ltc-lpn?utm_source=github&utm_medium=lpn-jobs-list) | Hilo, HI |  | Dec 10 |
 | BAYADA Home Health Care | [LPN, Licensed Practical Nurse- Visits](https://nursingjobs.now/jobs/bayada/lpn-licensed-practical-nurse-visits?utm_source=github&utm_medium=lpn-jobs-list) | Honolulu, HI | $50 - $55/hour | Dec 8 |

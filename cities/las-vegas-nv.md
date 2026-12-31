@@ -1,22 +1,24 @@
 ---
 title: "LPN and LVN Jobs in Las Vegas, NV (2027)"
-description: "18 open LPN and LVN jobs in Las Vegas, Nevada, with the pay each posting states. Updated every day."
+description: "20 open LPN and LVN jobs in Las Vegas, Nevada, with the pay each posting states. Updated every day."
 ---
 
 # LPN and LVN Jobs in Las Vegas, NV (2027)
 
-**18 open LPN and LVN jobs in Las Vegas, NV, are on this list. Updated Dec 30, 2026.** It holds some of each state's jobs: [all 35 LPN and LVN jobs in the Las Vegas, NV area](https://nursingjobs.now/occupations/licensed-practical-nurse/in/las-vegas-nv?utm_source=github&utm_medium=lpn-jobs-list).
+**20 open LPN and LVN jobs in Las Vegas, NV, are on this list. Updated Dec 31, 2026.** It holds some of each state's jobs: [all 36 LPN and LVN jobs in the Las Vegas, NV area](https://nursingjobs.now/occupations/licensed-practical-nurse/in/las-vegas-nv?utm_source=github&utm_medium=lpn-jobs-list).
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
 
 [This list in Nevada](../states/nevada.md) · [New ones by email, three times a week](https://nursingjobs.now/job-alerts?alert=licensed-practical-nurse%2Frole&state=NV&utm_source=github&utm_medium=lpn-jobs-list) · [All LPN and LVN jobs](../README.md)
 
 | Employer | Job | Pay in the posting | Posted on |
 |---|---|---|---|
 | Maxim Healthcare Services | [LPN Private Duty Nursing](https://nursingjobs.now/jobs/maxim-healthcare-services/lpn-private-duty-nursing?utm_source=github&utm_medium=lpn-jobs-list) | $24-$42/hr | Dec 19 |
-| PACS Group | [LPN (Part-Time)](https://nursingjobs.now/jobs/pacs-group/lpn-part-time?utm_source=github&utm_medium=lpn-jobs-list) |  | Dec 29 |
+| Nursa | [Per Diem Licensed Practical Nurse LPN - Acute Care $39.39 per hour - Las Vegas, NV](https://nursingjobs.now/jobs/nursa/per-diem-licensed-practical-nurse-lpn-acute-care-39-39-per-hour-las-vegas-nv?utm_source=github&utm_medium=lpn-jobs-list) | $39.39/hr | Dec 30 |
+| PACS Group | [LPN Nurse](https://nursingjobs.now/jobs/pacs-group/lpn-nurse?utm_source=github&utm_medium=lpn-jobs-list) |  | Dec 30 |
+| PACS Group | [LPN-Part Time](https://nursingjobs.now/jobs/pacs-group/lpn-part-time?utm_source=github&utm_medium=lpn-jobs-list) |  | Dec 30 |
+| Nursa | [Per Diem Licensed Practical Nurse LPN - Acute Care $37.40 per hour - Las Vegas, NV](https://nursingjobs.now/jobs/nursa/per-diem-licensed-practical-nurse-lpn-acute-care-37-40-per-hour-las-vegas-nv?utm_source=github&utm_medium=lpn-jobs-list) | $37.4/hr | Dec 29 |
 | Encompass Health | [LPN/LVN](https://nursingjobs.now/jobs/encompass-health/lpn-lvn?utm_source=github&utm_medium=lpn-jobs-list) |  | Dec 28 |
-| PACS Group | [LVN/LPN](https://nursingjobs.now/jobs/pacs-group/lvn-lpn?utm_source=github&utm_medium=lpn-jobs-list) |  | Dec 23 |
 | UnitedHealth Group | [LPN Adult Medicine](https://nursingjobs.now/jobs/unitedhealth-group/lpn-adult-medicine?utm_source=github&utm_medium=lpn-jobs-list) | $20-$36/hr | Dec 23 |
 | LifeCare Home Health | [Hospice Phone Triage (LPN) - Remote](https://nursingjobs.now/jobs/lifecare-home-health/hospice-phone-triage-lpn-remote?utm_source=github&utm_medium=lpn-jobs-list) | $50000-$60000/yr | Dec 22 |
 | Lorian Health | [Home Health LVN - Per Diem](https://nursingjobs.now/jobs/lorian-health/home-health-lvn-per-diem?utm_source=github&utm_medium=lpn-jobs-list) |  | Dec 18 |
