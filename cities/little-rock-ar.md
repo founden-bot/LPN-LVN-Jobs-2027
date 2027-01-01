@@ -5,16 +5,16 @@ description: "7 open LPN and LVN jobs in Little Rock, Arkansas, with the pay eac
 
 # LPN and LVN Jobs in Little Rock, AR (2027)
 
-**7 open LPN and LVN jobs in Little Rock, AR, are on this list. Updated Dec 31, 2026.** It holds some of each state's jobs: [all 31 LPN and LVN jobs in the Little Rock, AR area](https://nursingjobs.now/occupations/licensed-practical-nurse/in/little-rock-ar?utm_source=github&utm_medium=lpn-jobs-list).
+**7 open LPN and LVN jobs in Little Rock, AR, are on this list. Updated Jan 1, 2027.** It holds some of each state's jobs: [all 31 LPN and LVN jobs in the Little Rock, AR area](https://nursingjobs.now/occupations/licensed-practical-nurse/in/little-rock-ar?utm_source=github&utm_medium=lpn-jobs-list).
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [This list in Arkansas](../states/arkansas.md) · [New ones by email, three times a week](https://nursingjobs.now/job-alerts?alert=licensed-practical-nurse%2Frole&state=AR&utm_source=github&utm_medium=lpn-jobs-list) · [All LPN and LVN jobs](../README.md)
 
 | Employer | Job | Pay in the posting | Posted on |
 |---|---|---|---|
+| Brookdale Senior Living | [LPN or LVN](https://nursingjobs.now/jobs/brookdale-senior-living/lpn-or-lvn?utm_source=github&utm_medium=lpn-jobs-list) |  | Dec 31 |
 | Carpenter Health Network | [Licensed Practical Nurse (LPN)](https://nursingjobs.now/jobs/carpenter-health-network/licensed-practical-nurse-lpn?utm_source=github&utm_medium=lpn-jobs-list) |  | Dec 31 |
-| Brookdale Senior Living | [LPN or LVN](https://nursingjobs.now/jobs/brookdale-senior-living/lpn-or-lvn?utm_source=github&utm_medium=lpn-jobs-list) |  | Dec 30 |
 | Baptist Health (Arkansas) | [Clinic Nurse LPN](https://nursingjobs.now/jobs/baptist-health-arkansas/clinic-nurse-lpn?utm_source=github&utm_medium=lpn-jobs-list) |  | Dec 29 |
 | Sono Bello | [Licensed Practical Nurse](https://nursingjobs.now/jobs/sono-bello/licensed-practical-nurse?utm_source=github&utm_medium=lpn-jobs-list) |  | Dec 28 |
 | Healogics | [Licensed Practical Nurse (LPN)](https://nursingjobs.now/jobs/healogics/licensed-practical-nurse-lpn?utm_source=github&utm_medium=lpn-jobs-list) |  | Dec 21 |

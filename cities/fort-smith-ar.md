@@ -1,18 +1,20 @@
 ---
 title: "LPN and LVN Jobs in Fort Smith, AR (2027)"
-description: "8 open LPN and LVN jobs in Fort Smith, Arkansas, with the pay each posting states. Updated every day."
+description: "10 open LPN and LVN jobs in Fort Smith, Arkansas, with the pay each posting states. Updated every day."
 ---
 
 # LPN and LVN Jobs in Fort Smith, AR (2027)
 
-**8 open LPN and LVN jobs in Fort Smith, AR, are on this list. Updated Dec 31, 2026.** It holds some of each state's jobs: [all 18 LPN and LVN jobs in the Fort Smith, AR area](https://nursingjobs.now/occupations/licensed-practical-nurse/in/fort-smith-ar?utm_source=github&utm_medium=lpn-jobs-list).
+**10 open LPN and LVN jobs in Fort Smith, AR, are on this list. Updated Jan 1, 2027.** It holds some of each state's jobs: [all 19 LPN and LVN jobs in the Fort Smith, AR area](https://nursingjobs.now/occupations/licensed-practical-nurse/in/fort-smith-ar?utm_source=github&utm_medium=lpn-jobs-list).
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [This list in Arkansas](../states/arkansas.md) · [New ones by email, three times a week](https://nursingjobs.now/job-alerts?alert=licensed-practical-nurse%2Frole&state=AR&utm_source=github&utm_medium=lpn-jobs-list) · [All LPN and LVN jobs](../README.md)
 
 | Employer | Job | Pay in the posting | Posted on |
 |---|---|---|---|
+| Mercy | [LPN - Med 3 (Nights)](https://nursingjobs.now/jobs/mercy/lpn-med-3-nights?utm_source=github&utm_medium=lpn-jobs-list) |  | Dec 31 |
+| Mercy | [Primary Care Assistant - LPN - Chaffee Crossing Clinic](https://nursingjobs.now/jobs/mercy/primary-care-assistant-lpn-chaffee-crossing-clinic?utm_source=github&utm_medium=lpn-jobs-list) |  | Dec 31 |
 | Mercy | [Licensed Practical Nurse - Medical 4 (4200/4300) Nights](https://nursingjobs.now/jobs/mercy/licensed-practical-nurse-medical-4-4200-4300-nights?utm_source=github&utm_medium=lpn-jobs-list) |  | Dec 21 |
 | Mercy | [LPN - 79th St Clinic](https://nursingjobs.now/jobs/mercy/lpn-79th-st-clinic?utm_source=github&utm_medium=lpn-jobs-list) |  | Dec 17 |
 | Mercy | [Licensed Practical Nurse - Mansfield Clinic](https://nursingjobs.now/jobs/mercy/licensed-practical-nurse-mansfield-clinic?utm_source=github&utm_medium=lpn-jobs-list) |  | Dec 11 |

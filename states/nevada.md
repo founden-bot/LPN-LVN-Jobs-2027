@@ -1,42 +1,43 @@
 ---
 title: "LPN and LVN Jobs in Nevada (2027)"
-description: "65 open LPN and LVN jobs in Nevada, at Care Options for Kids, LifeCare Home Health, Maxim Healthcare Services and others, with the pay each posting states. Updated every day."
+description: "62 open LPN and LVN jobs in Nevada, at Care Options for Kids, LifeCare Home Health, Lorian Health and others, with the pay each posting states. Updated every day."
 ---
 
 # LPN and LVN Jobs in Nevada (2027)
 
 Jobs whose page takes you straight to the application come first, then the newest.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [New LPN and LVN jobs in Nevada by email, three times a week](https://nursingjobs.now/job-alerts?alert=licensed-practical-nurse%2Frole&state=NV&utm_source=github&utm_medium=lpn-jobs-list) · [All LPN and LVN jobs](../README.md) · [Other states](../README.md#by-state)
 
-By city: [Las Vegas](../cities/las-vegas-nv.md) (20), [Carson City](../cities/carson-city-nv.md) (5), [Henderson](../cities/henderson-nv.md) (5), [Reno](../cities/reno-nv.md) (5)
+By city: [Las Vegas](../cities/las-vegas-nv.md) (20), [Carson City](../cities/carson-city-nv.md) (5)
 
-Every open job by city area, with pay and employers: [Las Vegas, NV](https://nursingjobs.now/occupations/licensed-practical-nurse/in/las-vegas-nv?utm_source=github&utm_medium=lpn-jobs-list) (36), [Reno, NV](https://nursingjobs.now/occupations/licensed-practical-nurse/in/reno-nv?utm_source=github&utm_medium=lpn-jobs-list) (12), [Carson City, NV](https://nursingjobs.now/occupations/licensed-practical-nurse/in/carson-city-nv?utm_source=github&utm_medium=lpn-jobs-list) (9).
+Every open job by city area, with pay and employers: [Las Vegas, NV](https://nursingjobs.now/occupations/licensed-practical-nurse/in/las-vegas-nv?utm_source=github&utm_medium=lpn-jobs-list) (34), [Reno, NV](https://nursingjobs.now/occupations/licensed-practical-nurse/in/reno-nv?utm_source=github&utm_medium=lpn-jobs-list) (11), [Carson City, NV](https://nursingjobs.now/occupations/licensed-practical-nurse/in/carson-city-nv?utm_source=github&utm_medium=lpn-jobs-list) (9).
 
-**65 open in Nevada. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $29.49 and $40.30, with $34.18 in the middle. The 40 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/licensed-practical-nurse/nevada?utm_source=github&utm_medium=lpn-jobs-list).
+**62 open in Nevada. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $28.50 and $39.66, with $34.00 in the middle. The 40 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/licensed-practical-nurse/nevada?utm_source=github&utm_medium=lpn-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| Maxim Healthcare Services | [LPN Private Duty Nursing](https://nursingjobs.now/jobs/maxim-healthcare-services/lpn-private-duty-nursing?utm_source=github&utm_medium=lpn-jobs-list) | Las Vegas, NV | $24-$42/hr | Dec 19 |
-| Maxim Healthcare Services | [Home Health, Fallon LPN](https://nursingjobs.now/jobs/maxim-healthcare-services/home-health-fallon-lpn?utm_source=github&utm_medium=lpn-jobs-list) | Reno, NV | $30 - $35/hour | Dec 8 |
-| Maxim Healthcare Services | [Home Health, LPN](https://nursingjobs.now/jobs/maxim-healthcare-services/home-health-lpn?utm_source=github&utm_medium=lpn-jobs-list) | Reno, NV |  | Dec 2 |
+| CVS Health | [Licensed Practical Nurse (LPN)](https://nursingjobs.now/jobs/cvs-health/licensed-practical-nurse-lpn?utm_source=github&utm_medium=lpn-jobs-list) | Henderson, NV | $21.10-$58.40/hr | Dec 31 |
 | Life Care Centers of America | [LPN Licensed Practical Nurse](https://nursingjobs.now/jobs/life-care-centers-of-america/lpn-licensed-practical-nurse?utm_source=github&utm_medium=lpn-jobs-list) | Reno, NV |  | Dec 30 |
+| Maxim Healthcare Services | [Home Health, Fallon LPN](https://nursingjobs.now/jobs/maxim-healthcare-services/home-health-fallon-lpn?utm_source=github&utm_medium=lpn-jobs-list) | Reno, NV | $30 - $35/hour | Dec 8 |
+| Care Options for Kids | [Pediatric Licensed Practical Nurse (LPN)](https://nursingjobs.now/jobs/care-options-for-kids/pediatric-licensed-practical-nurse-lpn?utm_source=github&utm_medium=lpn-jobs-list) | Cold Creek, NV |  | Dec 31 |
+| Carson Tahoe Health | [Licensed Practical Nurse Float Pool](https://nursingjobs.now/jobs/carson-tahoe-health/licensed-practical-nurse-float-pool?utm_source=github&utm_medium=lpn-jobs-list) | Carson City, NV |  | Dec 31 |
+| PACS Group | [LPN](https://nursingjobs.now/jobs/pacs-group/lpn?utm_source=github&utm_medium=lpn-jobs-list) | Carson City, NV |  | Dec 31 |
+| PACS Group | [LPN Full Time](https://nursingjobs.now/jobs/pacs-group/lpn-full-time?utm_source=github&utm_medium=lpn-jobs-list) | Carson City, NV |  | Dec 31 |
 | Humana | [Home Health Licensed Practical Nurse](https://nursingjobs.now/jobs/humana/home-health-licensed-practical-nurse?utm_source=github&utm_medium=lpn-jobs-list) | Reno, NV | $47,700-$87,600/yr | Dec 30 |
 | Nursa | [Per Diem Licensed Practical Nurse LPN - Acute Care $39.39 per hour - Las Vegas, NV](https://nursingjobs.now/jobs/nursa/per-diem-licensed-practical-nurse-lpn-acute-care-39-39-per-hour-las-vegas-nv?utm_source=github&utm_medium=lpn-jobs-list) | Las Vegas, NV | $39.39/hr | Dec 30 |
-| Nursa | [Per Diem Licensed Practical Nurse LPN - Long Term Care, Skilled Nursing $41.96 per hour - Henderson, NV](https://nursingjobs.now/jobs/nursa/per-diem-licensed-practical-nurse-lpn-long-term-care-skilled-nursing-41-96-per-hour?utm_source=github&utm_medium=lpn-jobs-list) | Henderson, NV | $41.96/hr | Dec 30 |
 | PACS Group | [LPN Nurse](https://nursingjobs.now/jobs/pacs-group/lpn-nurse?utm_source=github&utm_medium=lpn-jobs-list) | Las Vegas, NV |  | Dec 30 |
-| PACS Group | [LPN-Part Time](https://nursingjobs.now/jobs/pacs-group/lpn-part-time?utm_source=github&utm_medium=lpn-jobs-list) | Carson City and Las Vegas, NV |  | Dec 30 |
 | Nursa | [Per Diem Licensed Practical Nurse LPN - Acute Care $37.40 per hour - Las Vegas, NV](https://nursingjobs.now/jobs/nursa/per-diem-licensed-practical-nurse-lpn-acute-care-37-40-per-hour-las-vegas-nv?utm_source=github&utm_medium=lpn-jobs-list) | Las Vegas, NV | $37.4/hr | Dec 29 |
-| PACS Group | [LPN](https://nursingjobs.now/jobs/pacs-group/lpn?utm_source=github&utm_medium=lpn-jobs-list) | Carson City, NV |  | Dec 29 |
 | Encompass Health | [LPN/LVN](https://nursingjobs.now/jobs/encompass-health/lpn-lvn?utm_source=github&utm_medium=lpn-jobs-list) | Las Vegas, NV |  | Dec 28 |
+| Nursa | [Per Diem Licensed Practical Nurse LPN - Skilled Nursing $34.98 per hour - North Las Vegas, NV](https://nursingjobs.now/jobs/nursa/per-diem-licensed-practical-nurse-lpn-skilled-nursing-34-98-per-hour-north-las-vegas-nv?utm_source=github&utm_medium=lpn-jobs-list) | North Las Vegas, NV | $34.98/hr | Dec 28 |
 | UnitedHealth Group | [LPN Adult Medicine](https://nursingjobs.now/jobs/unitedhealth-group/lpn-adult-medicine?utm_source=github&utm_medium=lpn-jobs-list) | Las Vegas, NV | $20-$36/hr | Dec 23 |
 | LifeCare Home Health | [Hospice Phone Triage (LPN) - Remote](https://nursingjobs.now/jobs/lifecare-home-health/hospice-phone-triage-lpn-remote?utm_source=github&utm_medium=lpn-jobs-list) | Las Vegas, NV | $50000-$60000/yr | Dec 22 |
 | Intermountain Health | [Licensed Practical Nurse Home Health](https://nursingjobs.now/jobs/intermountain-health/licensed-practical-nurse-home-health?utm_source=github&utm_medium=lpn-jobs-list) | Nevada | $26.74-$45.39/hr | Dec 22 |
 | Humana | [Home Health Licensed Practical Nurse PRN](https://nursingjobs.now/jobs/humana/home-health-licensed-practical-nurse-prn?utm_source=github&utm_medium=lpn-jobs-list) | Carson City, NV | $47,700-$87,600/yr | Dec 21 |
+| Maxim Healthcare Services | [LPN Private Duty Nursing](https://nursingjobs.now/jobs/maxim-healthcare-services/lpn-private-duty-nursing?utm_source=github&utm_medium=lpn-jobs-list) | Las Vegas, NV | $24-$38/hr | Dec 19 |
 | Lorian Health | [Home Health LVN - Per Diem](https://nursingjobs.now/jobs/lorian-health/home-health-lvn-per-diem?utm_source=github&utm_medium=lpn-jobs-list) | Las Vegas, NV |  | Dec 18 |
-| CVS Health | [Licensed Practical Nurse (LPN)](https://nursingjobs.now/jobs/cvs-health/licensed-practical-nurse-lpn?utm_source=github&utm_medium=lpn-jobs-list) | Henderson, NV | $21.10-$58.40/hr | Dec 18 |
 | LifeCare Home Health | [LPN - Licensed Practical Nurse - Home Health - FT - Southwest LV](https://nursingjobs.now/jobs/lifecare-home-health/lpn-licensed-practical-nurse-home-health-ft-southwest-lv?utm_source=github&utm_medium=lpn-jobs-list) | Las Vegas, NV |  | Dec 17 |
 | LifeCare Home Health | [LPN - Licensed Practical Nurse - Home Health - FT](https://nursingjobs.now/jobs/lifecare-home-health/lpn-licensed-practical-nurse-home-health-ft?utm_source=github&utm_medium=lpn-jobs-list) | Las Vegas, NV |  | Dec 17 |
 | Enhabit Home Health & Hospice | [Licensed Practical Nurse (LPN) - Home Health - PRN](https://nursingjobs.now/jobs/enhabit-home-health-and-hospice/licensed-practical-nurse-lpn-home-health-prn?utm_source=github&utm_medium=lpn-jobs-list) | Henderson, NV |  | Dec 17 |
@@ -44,7 +45,6 @@ Every open job by city area, with pay and employers: [Las Vegas, NV](https://nur
 | Lorian Health | [Home Health LVN Full-time](https://nursingjobs.now/jobs/lorian-health/home-health-lvn-full-time?utm_source=github&utm_medium=lpn-jobs-list) | Las Vegas, NV |  | Dec 16 |
 | Enhabit Home Health & Hospice | [Licensed Practical Nurse (LPN) - Home Health - Full Time](https://nursingjobs.now/jobs/enhabit-home-health-and-hospice/licensed-practical-nurse-lpn-home-health-full-time?utm_source=github&utm_medium=lpn-jobs-list) | Pahrump, NV |  | Dec 16 |
 | UnitedHealth Group | [Call Center LPN Home Health](https://nursingjobs.now/jobs/unitedhealth-group/call-center-lpn-home-health?utm_source=github&utm_medium=lpn-jobs-list) | Las Vegas, NV | $20.00 - $36.00 per hour | Dec 14 |
-| Carson Tahoe Health | [Licensed Practical Nurse Float Pool](https://nursingjobs.now/jobs/carson-tahoe-health/licensed-practical-nurse-float-pool?utm_source=github&utm_medium=lpn-jobs-list) | Carson City, NV |  | Dec 10 |
 | UnitedHealth Group | [LPN Allergy Injections](https://nursingjobs.now/jobs/unitedhealth-group/lpn-allergy-injections?utm_source=github&utm_medium=lpn-jobs-list) | Henderson, NV | $20.00 to $36.00 per hour | Dec 10 |
 | Vironix AI | [Clinical Patient Care Coordinator(CMA, CCMA, LVN, LPN, NRP)](https://nursingjobs.now/jobs/vironix-ai/clinical-patient-care-coordinator-cma-ccma-lvn-lpn-nrp?utm_source=github&utm_medium=lpn-jobs-list) | Las Vegas, NV | $24-$32/hour | Dec 10 |
 | Marquis Companies | [Licensed Nurse (LPN/RN) - PT Eve Shift - Sat/Sun](https://nursingjobs.now/jobs/marquis-companies/licensed-nurse-lpn-rn-pt-eve-shift-sat-sun?utm_source=github&utm_medium=lpn-jobs-list) | Las Vegas, NV |  | Dec 8 |
@@ -57,6 +57,6 @@ Every open job by city area, with pay and employers: [Las Vegas, NV](https://nur
 | Adaptive Home Health | [Licensed Practical Nurse (LPN)](https://nursingjobs.now/jobs/adaptive-home-health/licensed-practical-nurse-lpn?utm_source=github&utm_medium=lpn-jobs-list) | Las Vegas, NV |  | Nov 18 |
 | Care Options for Kids | [Pediatric Homecare Licensed Practical Nurse (LPN)](https://nursingjobs.now/jobs/care-options-for-kids/pediatric-homecare-licensed-practical-nurse-lpn?utm_source=github&utm_medium=lpn-jobs-list) | Las Vegas, NV | $24.00 - $30.00 / hour | Nov 5 |
 | Care Options for Kids | [Pediatric Homecare Licensed Practical Nurse (LPN) - Nights](https://nursingjobs.now/jobs/care-options-for-kids/pediatric-homecare-licensed-practical-nurse-lpn-nights?utm_source=github&utm_medium=lpn-jobs-list) | Las Vegas, NV | $24.00 - $30.00 / hour | Nov 5 |
-| Care Options for Kids | [Pediatric Licensed Practical Nurse (LPN)](https://nursingjobs.now/jobs/care-options-for-kids/pediatric-licensed-practical-nurse-lpn?utm_source=github&utm_medium=lpn-jobs-list) | Cold Creek, NV |  | Nov 5 |
 | Brookdale Senior Living | [LPN Nurse Supervisor](https://nursingjobs.now/jobs/brookdale-senior-living/lpn-nurse-supervisor?utm_source=github&utm_medium=lpn-jobs-list) | Sparks, NV |  | Oct 23 |
+| Lorian Health | [Hospice LVN Per Diem](https://nursingjobs.now/jobs/lorian-health/hospice-lvn-per-diem?utm_source=github&utm_medium=lpn-jobs-list) | Las Vegas, NV |  | Oct 23 |
 

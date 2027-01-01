@@ -5,18 +5,18 @@ description: "Open LPN and LVN jobs at Cross Country Healthcare, with the pay ea
 
 # Cross Country Healthcare: LPN and LVN jobs (2027)
 
-**14 open LPN and LVN jobs at Cross Country Healthcare, from its own job site. Updated Dec 31, 2026.** [Cross Country Healthcare on NursingJobs.Now](https://nursingjobs.now/employers/cross-country-healthcare?utm_source=github&utm_medium=lpn-jobs-list) has all of its jobs.
+**14 open LPN and LVN jobs at Cross Country Healthcare, from its own job site. Updated Jan 1, 2027.** [Cross Country Healthcare on NursingJobs.Now](https://nursingjobs.now/employers/cross-country-healthcare?utm_source=github&utm_medium=lpn-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [All LPN and LVN jobs](../README.md)
 
 | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|
+| [Travel Licensed Practical Nurse - Behavioral Health - Brattleboro, VT](https://nursingjobs.now/jobs/cross-country-healthcare/travel-licensed-practical-nurse-behavioral-health-brattleboro-vt?utm_source=github&utm_medium=lpn-jobs-list) | Brattleboro, VT | $1777/wk | Dec 31 |
 | [Travel Licensed Practical Nurse - Clinic (No Specific Specialty) - Havre, MT](https://nursingjobs.now/jobs/cross-country-healthcare/travel-licensed-practical-nurse-clinic-no-specific-specialty-havre-mt?utm_source=github&utm_medium=lpn-jobs-list) | Havre, MT | $1910/wk | Dec 30 |
 | [Travel Licensed Practical Nurse - Emergency Room Urgent Care - Chesapeake, VA](https://nursingjobs.now/jobs/cross-country-healthcare/travel-licensed-practical-nurse-emergency-room-urgent-care-chesapeake-va?utm_source=github&utm_medium=lpn-jobs-list) | Chesapeake, VA | $1352/wk | Dec 30 |
 | [Travel Licensed Practical Nurse - Long Term Acute Care - Oklahoma City, OK](https://nursingjobs.now/jobs/cross-country-healthcare/travel-licensed-practical-nurse-long-term-acute-care-oklahoma-city-ok?utm_source=github&utm_medium=lpn-jobs-list) | Oklahoma City, OK | $1503/wk | Dec 29 |
-| [Travel Licensed Practical Nurse - Medical Surgical Rehabilitation Floor - Springfield, MO](https://nursingjobs.now/jobs/cross-country-healthcare/travel-licensed-practical-nurse-medical-surgical-rehabilitation-floor-springfield-mo?utm_source=github&utm_medium=lpn-jobs-list) | Springfield, MO | $1499/wk | Dec 29 |
 | [Travel Licensed Practical Nurse - Long Term Care - Canistota, SD](https://nursingjobs.now/jobs/cross-country-healthcare/travel-licensed-practical-nurse-long-term-care-canistota-sd?utm_source=github&utm_medium=lpn-jobs-list) | Canistota, SD | $1650/wk | Dec 28 |
 | [Travel Licensed Practical Nurse - Long Term Care - Crisfield, MD](https://nursingjobs.now/jobs/cross-country-healthcare/travel-licensed-practical-nurse-long-term-care-crisfield-md?utm_source=github&utm_medium=lpn-jobs-list) | Crisfield, MD | $2158/wk | Dec 28 |
 | [Travel Licensed Practical Nurse - Long Term Care - Lakota, ND](https://nursingjobs.now/jobs/cross-country-healthcare/travel-licensed-practical-nurse-long-term-care-lakota-nd?utm_source=github&utm_medium=lpn-jobs-list) | Lakota, ND | $1501/wk | Dec 28 |

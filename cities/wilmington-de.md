@@ -5,9 +5,9 @@ description: "6 open LPN and LVN jobs in Wilmington, Delaware, with the pay each
 
 # LPN and LVN Jobs in Wilmington, DE (2027)
 
-**6 open LPN and LVN jobs in Wilmington, DE, are on this list. Updated Dec 31, 2026.** It holds some of each state's jobs: [all 265 LPN and LVN jobs in the Philadelphia, PA area](https://nursingjobs.now/occupations/licensed-practical-nurse/in/philadelphia-pa?utm_source=github&utm_medium=lpn-jobs-list).
+**6 open LPN and LVN jobs in Wilmington, DE, are on this list. Updated Jan 1, 2027.** It holds some of each state's jobs: [all 297 LPN and LVN jobs in the Philadelphia, PA area](https://nursingjobs.now/occupations/licensed-practical-nurse/in/philadelphia-pa?utm_source=github&utm_medium=lpn-jobs-list).
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [This list in Delaware](../states/delaware.md) · [New ones by email, three times a week](https://nursingjobs.now/job-alerts?alert=licensed-practical-nurse%2Frole&state=DE&utm_source=github&utm_medium=lpn-jobs-list) · [All LPN and LVN jobs](../README.md)
 

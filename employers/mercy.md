@@ -5,14 +5,16 @@ description: "Open LPN and LVN jobs at Mercy, with the pay each posting states. 
 
 # Mercy: LPN and LVN jobs (2027)
 
-**40 open LPN and LVN jobs at Mercy, from its own job site. Updated Dec 31, 2026.** [Mercy on NursingJobs.Now](https://nursingjobs.now/employers/mercy?utm_source=github&utm_medium=lpn-jobs-list) has all of its jobs.
+**42 open LPN and LVN jobs at Mercy, from its own job site. Updated Jan 1, 2027.** [Mercy on NursingJobs.Now](https://nursingjobs.now/employers/mercy?utm_source=github&utm_medium=lpn-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [All LPN and LVN jobs](../README.md)
 
 | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|
+| [LPN - Med 3 (Nights)](https://nursingjobs.now/jobs/mercy/lpn-med-3-nights?utm_source=github&utm_medium=lpn-jobs-list) | Fort Smith, AR |  | Dec 31 |
+| [Primary Care Assistant - LPN - Chaffee Crossing Clinic](https://nursingjobs.now/jobs/mercy/primary-care-assistant-lpn-chaffee-crossing-clinic?utm_source=github&utm_medium=lpn-jobs-list) | Fort Smith, AR |  | Dec 31 |
 | [LPN - Infectious Disease Springfield (Full Time)](https://nursingjobs.now/jobs/mercy/lpn-infectious-disease-springfield-full-time?utm_source=github&utm_medium=lpn-jobs-list) | Springfield, MO |  | Dec 30 |
 | [LPN or LPN Graduate 6C Neuro/Medical](https://nursingjobs.now/jobs/mercy/lpn-or-lpn-graduate-6c-neuro-medical?utm_source=github&utm_medium=lpn-jobs-list) | Springfield, MO |  | Dec 30 |
 | [Licensed Practical Nurse or Graduate LPN 6B Medical Telemetry](https://nursingjobs.now/jobs/mercy/licensed-practical-nurse-or-graduate-lpn-6b-medical-telemetry?utm_source=github&utm_medium=lpn-jobs-list) | Springfield, MO |  | Dec 30 |
@@ -23,17 +25,11 @@ description: "Open LPN and LVN jobs at Mercy, with the pay each posting states. 
 | [Licensed Practical Nurse - Medical 4 (4200/4300) Nights](https://nursingjobs.now/jobs/mercy/licensed-practical-nurse-medical-4-4200-4300-nights?utm_source=github&utm_medium=lpn-jobs-list) | Fort Smith, AR |  | Dec 21 |
 | [Specialty - LPN (Non-Exempt) (34003N)](https://nursingjobs.now/jobs/mercy/specialty-lpn-non-exempt-34003n?utm_source=github&utm_medium=lpn-jobs-list) | Cape Girardeau, MO |  | Dec 21 |
 | [LPN - 79th St Clinic](https://nursingjobs.now/jobs/mercy/lpn-79th-st-clinic?utm_source=github&utm_medium=lpn-jobs-list) | Fort Smith, AR |  | Dec 17 |
-| [LPN - Regional Float Pool - Full Time - Nights - Mercy Southeast (Cape Girardeau) and Surrounding Communities](https://nursingjobs.now/jobs/mercy/lpn-regional-float-pool-full-time-nights-mercy-southeast-cape-girardeau-and-surrounding?utm_source=github&utm_medium=lpn-jobs-list) | Cape Girardeau, MO |  | Dec 16 |
 | [Specialty-LPN Heartcare Clinic](https://nursingjobs.now/jobs/mercy/specialty-lpn-heartcare-clinic?utm_source=github&utm_medium=lpn-jobs-list) | Joplin, MO |  | Dec 16 |
-| [LPN - Regional Float Pool - Full Time - Nights - Mercy Jefferson and Surrounding Communities](https://nursingjobs.now/jobs/mercy/lpn-regional-float-pool-full-time-nights-mercy-jefferson-and-surrounding-communities?utm_source=github&utm_medium=lpn-jobs-list) | Festus, MO |  | Dec 15 |
-| [LPN - Regional Float Pool - Full Time - Nights - Mercy Lincoln and Surrounding Communities](https://nursingjobs.now/jobs/mercy/lpn-regional-float-pool-full-time-nights-mercy-lincoln-and-surrounding-communities?utm_source=github&utm_medium=lpn-jobs-list) | Troy, MO |  | Dec 15 |
-| [LPN - Regional Float Pool - Full Time - Nights - Mercy Perry and Surrounding Communities](https://nursingjobs.now/jobs/mercy/lpn-regional-float-pool-full-time-nights-mercy-perry-and-surrounding-communities?utm_source=github&utm_medium=lpn-jobs-list) | Perryville, MO |  | Dec 15 |
-| [LPN - Regional Float Pool - Full Time - Nights - Mercy South and Surrounding Communities](https://nursingjobs.now/jobs/mercy/lpn-regional-float-pool-full-time-nights-mercy-south-and-surrounding-communities?utm_source=github&utm_medium=lpn-jobs-list) | St. Louis, MO |  | Dec 15 |
-| [LPN - Regional Float Pool - Full Time - Nights - Mercy St Louis and Surrounding Communities](https://nursingjobs.now/jobs/mercy/lpn-regional-float-pool-full-time-nights-mercy-st-louis-and-surrounding-communities?utm_source=github&utm_medium=lpn-jobs-list) | St. Louis, MO |  | Dec 15 |
-| [LPN - Regional Float Pool - Part Time - Nights - Mercy St Louis and Surrounding Communities](https://nursingjobs.now/jobs/mercy/lpn-regional-float-pool-part-time-nights-mercy-st-louis-and-surrounding-communities?utm_source=github&utm_medium=lpn-jobs-list) | St. Louis, MO |  | Dec 15 |
 | [LPN- Surgical Stepdown- PT, Nights](https://nursingjobs.now/jobs/mercy/lpn-surgical-stepdown-pt-nights?utm_source=github&utm_medium=lpn-jobs-list) | St. Louis, MO |  | Dec 15 |
 | [LPN - Branson Clinic (Weekdays, Full Time)](https://nursingjobs.now/jobs/mercy/lpn-branson-clinic-weekdays-full-time?utm_source=github&utm_medium=lpn-jobs-list) | Springfield, MO |  | Dec 14 |
 | [Licensed Practical Nurse - Mansfield Clinic](https://nursingjobs.now/jobs/mercy/licensed-practical-nurse-mansfield-clinic?utm_source=github&utm_medium=lpn-jobs-list) | Fort Smith, AR |  | Dec 11 |
+| [Primary Care Assistant MA or LPN - Crimson Spire](https://nursingjobs.now/jobs/mercy/primary-care-assistant-ma-or-lpn-crimson-spire?utm_source=github&utm_medium=lpn-jobs-list) | Oklahoma City, OK |  | Dec 11 |
 | [LPN - ICU Stepdown (3300) Nights](https://nursingjobs.now/jobs/mercy/lpn-icu-stepdown-3300-nights?utm_source=github&utm_medium=lpn-jobs-list) | Fort Smith, AR |  | Dec 10 |
 | [LPN - 7 Medical Cardiac](https://nursingjobs.now/jobs/mercy/lpn-7-medical-cardiac?utm_source=github&utm_medium=lpn-jobs-list) | Joplin, MO |  | Dec 9 |
 | [LPN, Med Surg, General Surgery, Nights, 36hr.](https://nursingjobs.now/jobs/mercy/lpn-med-surg-general-surgery-nights-36hr?utm_source=github&utm_medium=lpn-jobs-list) | St. Louis, MO |  | Dec 8 |
@@ -45,11 +41,17 @@ description: "Open LPN and LVN jobs at Mercy, with the pay each posting states. 
 | [LPN, Med Surg, FT, Nights](https://nursingjobs.now/jobs/mercy/lpn-med-surg-ft-nights?utm_source=github&utm_medium=lpn-jobs-list) | St. Louis, MO |  | Dec 2 |
 | [LPN, Ortho, PRN](https://nursingjobs.now/jobs/mercy/lpn-ortho-prn?utm_source=github&utm_medium=lpn-jobs-list) | St. Louis, MO |  | Dec 2 |
 | [Licensed Practical Nurse, LPN, PT, Nights](https://nursingjobs.now/jobs/mercy/licensed-practical-nurse-lpn-pt-nights?utm_source=github&utm_medium=lpn-jobs-list) | St. Louis, MO |  | Dec 2 |
+| [Certified Medical Assistant OR LPN - Plastic and Hand Surgery Clinic-Part Time](https://nursingjobs.now/jobs/mercy/certified-medical-assistant-or-lpn-plastic-and-hand-surgery-clinic-part-time?utm_source=github&utm_medium=lpn-jobs-list) | Washington, MO |  | Dec 1 |
+| [LPN Specialty Clinic - Pulmonology (P/T Days)](https://nursingjobs.now/jobs/mercy/lpn-specialty-clinic-pulmonology-p-t-days?utm_source=github&utm_medium=lpn-jobs-list) | St. Louis, MO |  | Dec 1 |
 | [Licensed Practical Nurse - OBGYN Clinic](https://nursingjobs.now/jobs/mercy/licensed-practical-nurse-obgyn-clinic?utm_source=github&utm_medium=lpn-jobs-list) | Fort Smith, AR |  | Dec 1 |
 | [LPN - Podiatry](https://nursingjobs.now/jobs/mercy/lpn-podiatry?utm_source=github&utm_medium=lpn-jobs-list) | Fort Smith, AR |  | Nov 30 |
 | [Licensed Practical Nurse](https://nursingjobs.now/jobs/mercy/licensed-practical-nurse?utm_source=github&utm_medium=lpn-jobs-list) | Paris, AR |  | Nov 30 |
 | [Licensed Practical Nurse or Graduate LPN Nights Cardiac Medical Intermediate 4B](https://nursingjobs.now/jobs/mercy/licensed-practical-nurse-or-graduate-lpn-nights-cardiac-medical-intermediate-4b?utm_source=github&utm_medium=lpn-jobs-list) | Springfield, MO |  | Nov 30 |
 | [Licensed Practical Nurse, LPN, Ortho, FT, Nights](https://nursingjobs.now/jobs/mercy/licensed-practical-nurse-lpn-ortho-ft-nights?utm_source=github&utm_medium=lpn-jobs-list) | St. Louis, MO |  | Nov 30 |
 | [LPN or LPN-Graduate Nurse Resident (FT, Nights)](https://nursingjobs.now/jobs/mercy/lpn-or-lpn-graduate-nurse-resident-ft-nights?utm_source=github&utm_medium=lpn-jobs-list) | Cape Girardeau, MO |  | Nov 23 |
+| [LPN - Med Surg - Full Time - Nights](https://nursingjobs.now/jobs/mercy/lpn-med-surg-full-time-nights?utm_source=github&utm_medium=lpn-jobs-list) | Troy and Perryville, MO |  | Nov 17 |
+| [LPN - PRN, Days, Primary Care Clinic](https://nursingjobs.now/jobs/mercy/lpn-prn-days-primary-care-clinic?utm_source=github&utm_medium=lpn-jobs-list) | Cape Girardeau, MO |  | Nov 17 |
+| [Primary Care Assistant-LPN - Mountain Grove Family Med (Full Time, Weekdays)](https://nursingjobs.now/jobs/mercy/primary-care-assistant-lpn-mountain-grove-family-med-full-time-weekdays?utm_source=github&utm_medium=lpn-jobs-list) | Springfield, MO |  | Nov 12 |
+| [LPN GN - Ortho 3C part time nights](https://nursingjobs.now/jobs/mercy/lpn-gn-ortho-3c-part-time-nights?utm_source=github&utm_medium=lpn-jobs-list) | Springfield, MO |  | Nov 11 |
+| [LPN GN-Neuro- PT Days](https://nursingjobs.now/jobs/mercy/lpn-gn-neuro-pt-days?utm_source=github&utm_medium=lpn-jobs-list) | St. Louis, MO |  | Nov 6 |
 | [Licensed Practical Nurse - Surgical 4 (4400/4500) Nights](https://nursingjobs.now/jobs/mercy/licensed-practical-nurse-surgical-4-4400-4500-nights?utm_source=github&utm_medium=lpn-jobs-list) | Fort Smith, AR |  | Oct 7 |
-| [LPN-Weekend](https://nursingjobs.now/jobs/mercy/lpn-weekend?utm_source=github&utm_medium=lpn-jobs-list) | Booneville, AR |  | Dec 20 |

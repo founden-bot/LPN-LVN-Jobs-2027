@@ -5,16 +5,16 @@ description: "Open LPN and LVN jobs at Kaiser Permanente, with the pay each post
 
 # Kaiser Permanente: LPN and LVN jobs (2027)
 
-**14 open LPN and LVN jobs at Kaiser Permanente, from its own job site. Updated Dec 31, 2026.** [Kaiser Permanente on NursingJobs.Now](https://nursingjobs.now/employers/kaiser-permanente?utm_source=github&utm_medium=lpn-jobs-list) has all of its jobs.
+**14 open LPN and LVN jobs at Kaiser Permanente, from its own job site. Updated Jan 1, 2027.** [Kaiser Permanente on NursingJobs.Now](https://nursingjobs.now/employers/kaiser-permanente?utm_source=github&utm_medium=lpn-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [All LPN and LVN jobs](../README.md)
 
 | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|
 | [LPN - Clinic I (MEDS)](https://nursingjobs.now/jobs/kaiser-permanente/lpn-clinic-i-meds?utm_source=github&utm_medium=lpn-jobs-list) | Kailua, Wailuku and 5 more, HI | $32.93-$38.97/hr | Dec 31 |
-| [LPN - Clinic II (Meds)](https://nursingjobs.now/jobs/kaiser-permanente/lpn-clinic-ii-meds?utm_source=github&utm_medium=lpn-jobs-list) | Kailua, Kaneohe and 4 more, HI | $31.79-$37.62/hr | Dec 31 |
+| [LPN - Clinic II (Meds)](https://nursingjobs.now/jobs/kaiser-permanente/lpn-clinic-ii-meds?utm_source=github&utm_medium=lpn-jobs-list) | Wailuku, Kailua and 4 more, HI | $31.79-$37.62/hr | Dec 31 |
 | [LVN - Outpatient-Lvl I - Riverside Med Center - Obstetrics/Gyn-Reg Clinic - On Call](https://nursingjobs.now/jobs/kaiser-permanente/lvn-outpatient-lvl-i-riverside-med-center-obstetrics-gyn-reg-clinic-on-call?utm_source=github&utm_medium=lpn-jobs-list) | Murrieta, CA | $35.89-$38.83/hr | Dec 31 |
 | [LVN III - Baldwin Park - Radiology - Temporary Part Time](https://nursingjobs.now/jobs/kaiser-permanente/lvn-iii-baldwin-park-radiology-temporary-part-time?utm_source=github&utm_medium=lpn-jobs-list) | Baldwin Park, CA | $40.82-$45.21/hr | Dec 31 |
 | [Licensed Vocational Nurse II](https://nursingjobs.now/jobs/kaiser-permanente/licensed-vocational-nurse-ii?utm_source=github&utm_medium=lpn-jobs-list) | Los Angeles and Pasadena, CA | $39.31-$43.54/hr | Dec 31 |

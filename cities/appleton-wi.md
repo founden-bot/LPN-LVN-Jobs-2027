@@ -5,9 +5,9 @@ description: "7 open LPN and LVN jobs in Appleton, Wisconsin, with the pay each 
 
 # LPN and LVN Jobs in Appleton, WI (2027)
 
-**7 open LPN and LVN jobs in Appleton, WI, are on this list. Updated Dec 31, 2026.** It holds some of each state's jobs: [all 31 LPN and LVN jobs in the Appleton, WI area](https://nursingjobs.now/occupations/licensed-practical-nurse/in/appleton-wi?utm_source=github&utm_medium=lpn-jobs-list).
+**7 open LPN and LVN jobs in Appleton, WI, are on this list. Updated Jan 1, 2027.** It holds some of each state's jobs: [all 30 LPN and LVN jobs in the Appleton, WI area](https://nursingjobs.now/occupations/licensed-practical-nurse/in/appleton-wi?utm_source=github&utm_medium=lpn-jobs-list).
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [This list in Wisconsin](../states/wisconsin.md) · [New ones by email, three times a week](https://nursingjobs.now/job-alerts?alert=licensed-practical-nurse%2Frole&state=WI&utm_source=github&utm_medium=lpn-jobs-list) · [All LPN and LVN jobs](../README.md)
 
@@ -17,6 +17,6 @@ description: "7 open LPN and LVN jobs in Appleton, Wisconsin, with the pay each 
 | Maxim Healthcare Services | [Homecare Nurse (LPN)](https://nursingjobs.now/jobs/maxim-healthcare-services/homecare-nurse-lpn?utm_source=github&utm_medium=lpn-jobs-list) | $32-$40/hr | Dec 10 |
 | ThedaCare | [Licensed Practical Nurse- Oncology](https://nursingjobs.now/jobs/thedacare/licensed-practical-nurse-oncology?utm_source=github&utm_medium=lpn-jobs-list) |  | Nov 9 |
 | ThedaCare | [LPN - Inpatient Cardiac - Very Part Time](https://nursingjobs.now/jobs/thedacare/lpn-inpatient-cardiac-very-part-time?utm_source=github&utm_medium=lpn-jobs-list) |  | Nov 3 |
+| ThedaCare | [Clinic Assistant - CMA - LPN - ThedaCare at Work](https://nursingjobs.now/jobs/thedacare/clinic-assistant-cma-lpn-thedacare-at-work?utm_source=github&utm_medium=lpn-jobs-list) |  | Dec 31 |
 | Acadia Healthcare | [LPN Dispensing Nurse](https://nursingjobs.now/jobs/acadia-healthcare/lpn-dispensing-nurse?utm_source=github&utm_medium=lpn-jobs-list) |  | Dec 30 |
 | Premise Health | [Licensed Practical Nurse](https://nursingjobs.now/jobs/premise-health/licensed-practical-nurse?utm_source=github&utm_medium=lpn-jobs-list) |  | Dec 29 |
-| ThedaCare | [Clinic Assistant - CMA - LPN - ThedaCare At Work](https://nursingjobs.now/jobs/thedacare/clinic-assistant-cma-lpn-thedacare-at-work?utm_source=github&utm_medium=lpn-jobs-list) |  | Dec 29 |

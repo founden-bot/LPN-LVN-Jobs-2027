@@ -5,9 +5,9 @@ description: "Open LPN and LVN jobs at Tact Medical Staffing, with the pay each 
 
 # Tact Medical Staffing: LPN and LVN jobs (2027)
 
-**11 open LPN and LVN jobs at Tact Medical Staffing, from its own job site. Updated Dec 31, 2026.** [Tact Medical Staffing on NursingJobs.Now](https://nursingjobs.now/employers/tact-medical-staffing?utm_source=github&utm_medium=lpn-jobs-list) has all of its jobs.
+**10 open LPN and LVN jobs at Tact Medical Staffing, from its own job site. Updated Jan 1, 2027.** [Tact Medical Staffing on NursingJobs.Now](https://nursingjobs.now/employers/tact-medical-staffing?utm_source=github&utm_medium=lpn-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [All LPN and LVN jobs](../README.md)
 
@@ -18,7 +18,6 @@ description: "Open LPN and LVN jobs at Tact Medical Staffing, with the pay each 
 | [Travel LVN/LPN – Home Health - Vancouver, WA](https://nursingjobs.now/jobs/tact-medical-staffing/travel-lvn-lpn-home-health-vancouver-wa?utm_source=github&utm_medium=lpn-jobs-list) | Vancouver, WA | $1958.4/wk | Dec 30 |
 | [Travel LVN/LPN – LTC/SNF - Dunbar, WV](https://nursingjobs.now/jobs/tact-medical-staffing/travel-lvn-lpn-ltc-snf-dunbar-wv?utm_source=github&utm_medium=lpn-jobs-list) | Dunbar, WV | $1083.24/wk | Dec 30 |
 | [Travel LVN - LPN – LTC/SNF - Albuquerque, NM](https://nursingjobs.now/jobs/tact-medical-staffing/travel-lvn-lpn-ltc-snf-albuquerque-nm?utm_source=github&utm_medium=lpn-jobs-list) | Albuquerque, NM | $381-$1,144/wk | Dec 29 |
-| [Travel LVN - LPN – LTC/SNF - Silver City, NM](https://nursingjobs.now/jobs/tact-medical-staffing/travel-lvn-lpn-ltc-snf-silver-city-nm?utm_source=github&utm_medium=lpn-jobs-list) | Silver City, NM | $1064.88/wk | Dec 29 |
 | [Travel LVN/LPN – LTC/SNF - Rio Rancho, NM](https://nursingjobs.now/jobs/tact-medical-staffing/travel-lvn-lpn-ltc-snf-rio-rancho-nm?utm_source=github&utm_medium=lpn-jobs-list) | Rio Rancho, NM | $1144.44/wk | Dec 29 |
 | [Travel LVN/LPN – LTC/SNF - Claremont, NH](https://nursingjobs.now/jobs/tact-medical-staffing/travel-lvn-lpn-ltc-snf-claremont-nh?utm_source=github&utm_medium=lpn-jobs-list) | Claremont, NH |  | Dec 28 |
 | [Travel LVN/LPN – Telemetry - Alexandria, LA](https://nursingjobs.now/jobs/tact-medical-staffing/travel-lvn-lpn-telemetry-alexandria-la?utm_source=github&utm_medium=lpn-jobs-list) | Alexandria, LA | $1,224-$1,346/wk | Dec 24 |

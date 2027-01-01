@@ -5,9 +5,9 @@ description: "9 open LPN and LVN jobs in Dover, Delaware, with the pay each post
 
 # LPN and LVN Jobs in Dover, DE (2027)
 
-**9 open LPN and LVN jobs in Dover, DE, are on this list. Updated Dec 31, 2026.** It holds some of each state's jobs: [all 19 LPN and LVN jobs in the Dover, DE area](https://nursingjobs.now/occupations/licensed-practical-nurse/in/dover-de?utm_source=github&utm_medium=lpn-jobs-list).
+**9 open LPN and LVN jobs in Dover, DE, are on this list. Updated Jan 1, 2027.** It holds some of each state's jobs: [all 18 LPN and LVN jobs in the Dover, DE area](https://nursingjobs.now/occupations/licensed-practical-nurse/in/dover-de?utm_source=github&utm_medium=lpn-jobs-list).
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [This list in Delaware](../states/delaware.md) · [New ones by email, three times a week](https://nursingjobs.now/job-alerts?alert=licensed-practical-nurse%2Frole&state=DE&utm_source=github&utm_medium=lpn-jobs-list) · [All LPN and LVN jobs](../README.md)
 
@@ -16,8 +16,8 @@ description: "9 open LPN and LVN jobs in Dover, Delaware, with the pay each post
 | BAYADA Home Health Care | [LPN - Pediatric Home Care](https://nursingjobs.now/jobs/bayada/lpn-pediatric-home-care?utm_source=github&utm_medium=lpn-jobs-list) | $28-$40/hr | Dec 28 |
 | BAYADA Home Health Care | [LPN - Overnight Nursing](https://nursingjobs.now/jobs/bayada/lpn-overnight-nursing?utm_source=github&utm_medium=lpn-jobs-list) | up to $40 HOURLY | Nov 25 |
 | BAYADA Home Health Care | [LPN – Adult Private Duty Nursing](https://nursingjobs.now/jobs/bayada/lpn-adult-private-duty-nursing?utm_source=github&utm_medium=lpn-jobs-list) | $30-40 HOURLY | Nov 25 |
+| Brookdale Senior Living | [LPN](https://nursingjobs.now/jobs/brookdale-senior-living/lpn?utm_source=github&utm_medium=lpn-jobs-list) |  | Dec 31 |
 | Acadia Healthcare | [LPN Dispensing Nurse](https://nursingjobs.now/jobs/acadia-healthcare/lpn-dispensing-nurse?utm_source=github&utm_medium=lpn-jobs-list) |  | Dec 30 |
-| Brookdale Senior Living | [LPN](https://nursingjobs.now/jobs/brookdale-senior-living/lpn?utm_source=github&utm_medium=lpn-jobs-list) |  | Dec 7 |
 | Bayhealth | [Licensed Practical Nurse - Occupational Health](https://nursingjobs.now/jobs/bayhealth/licensed-practical-nurse-occupational-health?utm_source=github&utm_medium=lpn-jobs-list) |  | Dec 2 |
 | Complete Care at Silver Lake | [Licensed Practical Nurse LPN](https://nursingjobs.now/jobs/complete-care-at-silver-lake/licensed-practical-nurse-lpn?utm_source=github&utm_medium=lpn-jobs-list) |  | Nov 21 |
 | Bayhealth | [Physician Practice LPN - ENT](https://nursingjobs.now/jobs/bayhealth/physician-practice-lpn-ent?utm_source=github&utm_medium=lpn-jobs-list) |  | Jul 23 |
