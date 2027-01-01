@@ -1,6 +1,6 @@
 ---
 title: "LPN and LVN Jobs in Indiana (2027)"
-description: "429 open LPN and LVN jobs in Indiana, at Maxim Healthcare Services, CHS (Community Health Systems), Concentric Healthcare Solutions and others, with the pay each posting states. Updated every day."
+description: "429 open LPN and LVN jobs in Indiana, at Maxim Healthcare Services, Concentric Healthcare Solutions, StoryPoint and others, with the pay each posting states. Updated every day."
 ---
 
 # LPN and LVN Jobs in Indiana (2027)

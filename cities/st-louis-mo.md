@@ -1,11 +1,11 @@
 ---
 title: "LPN and LVN Jobs in St. Louis, MO (2027)"
-description: "17 open LPN and LVN jobs in St. Louis, Missouri, with the pay each posting states. Updated every day."
+description: "18 open LPN and LVN jobs in St. Louis, Missouri, with the pay each posting states. Updated every day."
 ---
 
 # LPN and LVN Jobs in St. Louis, MO (2027)
 
-**17 open LPN and LVN jobs in St. Louis, MO, are on this list. Updated Dec 31, 2026.** It holds some of each state's jobs: [all 185 LPN and LVN jobs in the St. Louis, MO area](https://nursingjobs.now/occupations/licensed-practical-nurse/in/st-louis-mo?utm_source=github&utm_medium=lpn-jobs-list).
+**18 open LPN and LVN jobs in St. Louis, MO, are on this list. Updated Dec 31, 2026.** It holds some of each state's jobs: [all 185 LPN and LVN jobs in the St. Louis, MO area](https://nursingjobs.now/occupations/licensed-practical-nurse/in/st-louis-mo?utm_source=github&utm_medium=lpn-jobs-list).
 
 "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
 
@@ -14,6 +14,7 @@ description: "17 open LPN and LVN jobs in St. Louis, Missouri, with the pay each
 | Employer | Job | Pay in the posting | Posted on |
 |---|---|---|---|
 | Mercy | [LPN, Med Surg, Part-time 24hrs, Weekend](https://nursingjobs.now/jobs/mercy/lpn-med-surg-part-time-24hrs-weekend?utm_source=github&utm_medium=lpn-jobs-list) |  | Dec 28 |
+| Mercy | [LPN - Regional Float Pool - Full Time - Nights - Mercy South and Surrounding Communities](https://nursingjobs.now/jobs/mercy/lpn-regional-float-pool-full-time-nights-mercy-south-and-surrounding-communities?utm_source=github&utm_medium=lpn-jobs-list) |  | Dec 15 |
 | Mercy | [LPN - Regional Float Pool - Full Time - Nights - Mercy St Louis and Surrounding Communities](https://nursingjobs.now/jobs/mercy/lpn-regional-float-pool-full-time-nights-mercy-st-louis-and-surrounding-communities?utm_source=github&utm_medium=lpn-jobs-list) |  | Dec 15 |
 | Mercy | [LPN - Regional Float Pool - Part Time - Nights - Mercy St Louis and Surrounding Communities](https://nursingjobs.now/jobs/mercy/lpn-regional-float-pool-part-time-nights-mercy-st-louis-and-surrounding-communities?utm_source=github&utm_medium=lpn-jobs-list) |  | Dec 15 |
 | Mercy | [LPN- Surgical Stepdown- PT, Nights](https://nursingjobs.now/jobs/mercy/lpn-surgical-stepdown-pt-nights?utm_source=github&utm_medium=lpn-jobs-list) |  | Dec 15 |

@@ -1,6 +1,6 @@
 ---
 title: "LPN and LVN Jobs in Michigan (2027)"
-description: "246 open LPN and LVN jobs in Michigan, at AdvisaCare, Concentric Healthcare Solutions, Maxim Healthcare Services and others, with the pay each posting states. Updated every day."
+description: "246 open LPN and LVN jobs in Michigan, at Concentric Healthcare Solutions, AdvisaCare, Maxim Healthcare Services and others, with the pay each posting states. Updated every day."
 ---
 
 # LPN and LVN Jobs in Michigan (2027)

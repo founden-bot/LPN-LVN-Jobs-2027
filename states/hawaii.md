@@ -1,6 +1,6 @@
 ---
 title: "LPN and LVN Jobs in Hawaii (2027)"
-description: "40 open LPN and LVN jobs in Hawaii, at BAYADA Home Health Care, Cell Staff, Maui Medical Group and others, with the pay each posting states. Updated every day."
+description: "40 open LPN and LVN jobs in Hawaii, at Maui Medical Group, State of Hawaii (Public Health & State Hospitals), Cell Staff and others, with the pay each posting states. Updated every day."
 ---
 
 # LPN and LVN Jobs in Hawaii (2027)

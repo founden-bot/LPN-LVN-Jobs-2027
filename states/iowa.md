@@ -1,6 +1,6 @@
 ---
 title: "LPN and LVN Jobs in Iowa (2027)"
-description: "267 open LPN and LVN jobs in Iowa, at Maxim Healthcare Services, Advantis Medical, Nursa and others, with the pay each posting states. Updated every day."
+description: "267 open LPN and LVN jobs in Iowa, at Maxim Healthcare Services, Advantis Medical, Sanford Health and others, with the pay each posting states. Updated every day."
 ---
 
 # LPN and LVN Jobs in Iowa (2027)

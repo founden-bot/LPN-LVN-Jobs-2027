@@ -1,6 +1,6 @@
 ---
 title: "LPN and LVN Jobs in New Hampshire (2027)"
-description: "124 open LPN and LVN jobs in New Hampshire, at Benchmark Senior Living, Advantis Medical, TotalMed and others, with the pay each posting states. Updated every day."
+description: "124 open LPN and LVN jobs in New Hampshire, at Benchmark Senior Living, Advantis Medical, Tact Medical Staffing and others, with the pay each posting states. Updated every day."
 ---
 
 # LPN and LVN Jobs in New Hampshire (2027)

@@ -1310,7 +1310,6 @@
    "where": "Sahuarita, Surprise and 1 more, AZ",
    "states": [
     "AZ",
-    "FL",
     "IN",
     "KY",
     "NV",
@@ -4109,7 +4108,8 @@
    "where": "Smyrna, DE",
    "states": [
     "DE",
-    "NJ"
+    "NJ",
+    "PA"
    ],
    "posted_on": "2026-12-09",
    "url": "https://nursingjobs.now/jobs/care-options-for-kids/licensed-practical-nurse-lpn?utm_source=github&utm_medium=lpn-jobs-list"
@@ -4308,17 +4308,6 @@
    "url": "https://nursingjobs.now/jobs/maxim-healthcare-services/lpn-1-1-pediatric-home-care?utm_source=github&utm_medium=lpn-jobs-list"
   },
   {
-   "title": "LPN Home Health",
-   "employer": "Maxim Healthcare Services",
-   "where": "Kissimmee, FL",
-   "states": [
-    "FL",
-    "PA"
-   ],
-   "posted_on": "2026-12-23",
-   "url": "https://nursingjobs.now/jobs/maxim-healthcare-services/lpn-home-health?utm_source=github&utm_medium=lpn-jobs-list"
-  },
-  {
    "title": "Licensed Practical Nurse -Weekend Nights",
    "employer": "Maxim Healthcare Services",
    "where": "Orlando, FL",
@@ -4328,18 +4317,6 @@
    "pay": "$30 - $32 / per hour",
    "posted_on": "2026-12-16",
    "url": "https://nursingjobs.now/jobs/maxim-healthcare-services/licensed-practical-nurse-weekend-nights?utm_source=github&utm_medium=lpn-jobs-list"
-  },
-  {
-   "title": "LPN 1.1 Homecare",
-   "employer": "Maxim Healthcare Services",
-   "where": "St. Augustine, FL",
-   "states": [
-    "FL",
-    "NC"
-   ],
-   "pay": "$30–$35/hr",
-   "posted_on": "2026-12-16",
-   "url": "https://nursingjobs.now/jobs/maxim-healthcare-services/lpn-1-1-homecare?utm_source=github&utm_medium=lpn-jobs-list"
   },
   {
    "title": "LPN Homecare Nurse 1450 Weekly",
@@ -7627,8 +7604,7 @@
    "employer": "Maxim Healthcare Services",
    "where": "Bardstown, Edmonton and 1 more, KY",
    "states": [
-    "KY",
-    "TN"
+    "KY"
    ],
    "pay": "$26–$34/hr",
    "posted_on": "2026-12-02",
@@ -10153,6 +10129,16 @@
    "url": "https://nursingjobs.now/jobs/mercy/specialty-lpn-non-exempt-34003n?utm_source=github&utm_medium=lpn-jobs-list"
   },
   {
+   "title": "LPN - Regional Float Pool - Full Time - Nights - Mercy Southeast (Cape Girardeau) and Surrounding Communities",
+   "employer": "Mercy",
+   "where": "Cape Girardeau, MO",
+   "states": [
+    "MO"
+   ],
+   "posted_on": "2026-12-16",
+   "url": "https://nursingjobs.now/jobs/mercy/lpn-regional-float-pool-full-time-nights-mercy-southeast-cape-girardeau-and-surrounding?utm_source=github&utm_medium=lpn-jobs-list"
+  },
+  {
    "title": "Specialty-LPN Heartcare Clinic",
    "employer": "Mercy",
    "where": "Joplin, MO",
@@ -10161,6 +10147,16 @@
    ],
    "posted_on": "2026-12-16",
    "url": "https://nursingjobs.now/jobs/mercy/specialty-lpn-heartcare-clinic?utm_source=github&utm_medium=lpn-jobs-list"
+  },
+  {
+   "title": "LPN - Regional Float Pool - Full Time - Nights - Mercy Jefferson and Surrounding Communities",
+   "employer": "Mercy",
+   "where": "Festus, MO",
+   "states": [
+    "MO"
+   ],
+   "posted_on": "2026-12-15",
+   "url": "https://nursingjobs.now/jobs/mercy/lpn-regional-float-pool-full-time-nights-mercy-jefferson-and-surrounding-communities?utm_source=github&utm_medium=lpn-jobs-list"
   },
   {
    "title": "LPN - Regional Float Pool - Full Time - Nights - Mercy Lincoln and Surrounding Communities",
@@ -10183,6 +10179,16 @@
    "url": "https://nursingjobs.now/jobs/mercy/lpn-regional-float-pool-full-time-nights-mercy-perry-and-surrounding-communities?utm_source=github&utm_medium=lpn-jobs-list"
   },
   {
+   "title": "LPN - Regional Float Pool - Full Time - Nights - Mercy South and Surrounding Communities",
+   "employer": "Mercy",
+   "where": "St. Louis, MO",
+   "states": [
+    "MO"
+   ],
+   "posted_on": "2026-12-15",
+   "url": "https://nursingjobs.now/jobs/mercy/lpn-regional-float-pool-full-time-nights-mercy-south-and-surrounding-communities?utm_source=github&utm_medium=lpn-jobs-list"
+  },
+  {
    "title": "LPN - Regional Float Pool - Full Time - Nights - Mercy St Louis and Surrounding Communities",
    "employer": "Mercy",
    "where": "St. Louis, MO",
@@ -10191,16 +10197,6 @@
    ],
    "posted_on": "2026-12-15",
    "url": "https://nursingjobs.now/jobs/mercy/lpn-regional-float-pool-full-time-nights-mercy-st-louis-and-surrounding-communities?utm_source=github&utm_medium=lpn-jobs-list"
-  },
-  {
-   "title": "LPN - Regional Float Pool - Full Time - Nights - Mercy Washington and Surrounding Communities",
-   "employer": "Mercy",
-   "where": "Washington, MO",
-   "states": [
-    "MO"
-   ],
-   "posted_on": "2026-12-15",
-   "url": "https://nursingjobs.now/jobs/mercy/lpn-regional-float-pool-full-time-nights-mercy-washington-and-surrounding-communities?utm_source=github&utm_medium=lpn-jobs-list"
   },
   {
    "title": "LPN - Regional Float Pool - Part Time - Nights - Mercy St Louis and Surrounding Communities",
@@ -10395,26 +10391,6 @@
    ],
    "posted_on": "2026-11-23",
    "url": "https://nursingjobs.now/jobs/mercy/lpn-or-lpn-graduate-nurse-resident-ft-nights?utm_source=github&utm_medium=lpn-jobs-list"
-  },
-  {
-   "title": "LPN - Med Surg - Full Time - Nights",
-   "employer": "Mercy",
-   "where": "Troy and Perryville, MO",
-   "states": [
-    "MO"
-   ],
-   "posted_on": "2026-11-17",
-   "url": "https://nursingjobs.now/jobs/mercy/lpn-med-surg-full-time-nights?utm_source=github&utm_medium=lpn-jobs-list"
-  },
-  {
-   "title": "LPN - PRN, Days, Primary Care Clinic",
-   "employer": "Mercy",
-   "where": "Cape Girardeau, MO",
-   "states": [
-    "MO"
-   ],
-   "posted_on": "2026-11-17",
-   "url": "https://nursingjobs.now/jobs/mercy/lpn-prn-days-primary-care-clinic?utm_source=github&utm_medium=lpn-jobs-list"
   },
   {
    "title": "Licensed Practical Nurse (LPN) │Full-Time │2:45p-11:15p │ $5.00/hr Shift Differential",
@@ -12029,17 +12005,6 @@
    "url": "https://nursingjobs.now/jobs/bayada/licensed-practical-nurse-lpn-adult-1-1-home-care?utm_source=github&utm_medium=lpn-jobs-list"
   },
   {
-   "title": "LPN-Licensed Practical Nurse-ED Full Time Nights",
-   "employer": "RWJBarnabas Health",
-   "where": "Lakewood Township, NJ",
-   "states": [
-    "NJ"
-   ],
-   "pay": "$30.04-$36.86/hr",
-   "posted_on": "2026-12-01",
-   "url": "https://nursingjobs.now/jobs/rwjbarnabas-health/lpn-licensed-practical-nurse-ed-full-time-nights?utm_source=github&utm_medium=lpn-jobs-list"
-  },
-  {
    "title": "LPN - PDN",
    "employer": "BAYADA Home Health Care",
    "where": "Morristown, NJ",
@@ -13003,6 +12968,17 @@
    "pay": "$32.00-$34.00/hr",
    "posted_on": "2026-12-17",
    "url": "https://nursingjobs.now/jobs/maxim-healthcare-services/lpn-all-shifts?utm_source=github&utm_medium=lpn-jobs-list"
+  },
+  {
+   "title": "LPN 1.1 Homecare",
+   "employer": "Maxim Healthcare Services",
+   "where": "Lumberton, NC",
+   "states": [
+    "NC"
+   ],
+   "pay": "$30–$35/hr",
+   "posted_on": "2026-12-16",
+   "url": "https://nursingjobs.now/jobs/maxim-healthcare-services/lpn-1-1-homecare?utm_source=github&utm_medium=lpn-jobs-list"
   },
   {
    "title": "Homecare - LPN",
@@ -14739,6 +14715,16 @@
    "url": "https://nursingjobs.now/jobs/maxim-healthcare-services/overnight-lpn-rn-homecare?utm_source=github&utm_medium=lpn-jobs-list"
   },
   {
+   "title": "LPN Home Health",
+   "employer": "Maxim Healthcare Services",
+   "where": "Mountain Top, PA",
+   "states": [
+    "PA"
+   ],
+   "posted_on": "2026-12-23",
+   "url": "https://nursingjobs.now/jobs/maxim-healthcare-services/lpn-home-health?utm_source=github&utm_medium=lpn-jobs-list"
+  },
+  {
    "title": "LPN Evenings Homecare",
    "employer": "Maxim Healthcare Services",
    "where": "Allentown, PA",
@@ -14901,6 +14887,38 @@
    "url": "https://nursingjobs.now/jobs/care-options-for-kids/licensed-practical-nurse-pediatric?utm_source=github&utm_medium=lpn-jobs-list"
   },
   {
+   "title": "Licensed Practical Nurse -SIGN ON BONUS",
+   "employer": "Care Options for Kids",
+   "where": "Towanda, PA",
+   "states": [
+    "PA"
+   ],
+   "posted_on": "2026-11-05",
+   "url": "https://nursingjobs.now/jobs/care-options-for-kids/licensed-practical-nurse-sign-on-bonus?utm_source=github&utm_medium=lpn-jobs-list"
+  },
+  {
+   "title": "LPN License Practical Nurse (LPN) - SIGN ON BONUS",
+   "employer": "Care Options for Kids",
+   "where": "Butler and Williamsport, PA",
+   "states": [
+    "PA"
+   ],
+   "pay": "$30–$37/hr",
+   "posted_on": "2026-11-05",
+   "url": "https://nursingjobs.now/jobs/care-options-for-kids/lpn-license-practical-nurse-lpn-sign-on-bonus?utm_source=github&utm_medium=lpn-jobs-list"
+  },
+  {
+   "title": "New Grad Licensed Practical Nurse (LPN)/ Registered Nurse (RN)",
+   "employer": "Care Options for Kids",
+   "where": "State College, PA",
+   "states": [
+    "PA"
+   ],
+   "pay": "$30.00 - $32.00 / hour",
+   "posted_on": "2026-11-05",
+   "url": "https://nursingjobs.now/jobs/care-options-for-kids/new-grad-licensed-practical-nurse-lpn-registered-nurse-rn?utm_source=github&utm_medium=lpn-jobs-list"
+  },
+  {
    "title": "New Graduate Licensed Practical Nurse (LPN) / Registered Nurse (RN) – SIGN ON BONUS",
    "employer": "Care Options for Kids",
    "where": "Harrisburg, PA",
@@ -14912,6 +14930,17 @@
    "url": "https://nursingjobs.now/jobs/care-options-for-kids/new-graduate-licensed-practical-nurse-lpn-registered-nurse-rn-sign-on-bonus?utm_source=github&utm_medium=lpn-jobs-list"
   },
   {
+   "title": "New Graduate Pediatric Nurse LPN",
+   "employer": "Care Options for Kids",
+   "where": "Pittsburgh, PA",
+   "states": [
+    "PA"
+   ],
+   "pay": "$62400.00 - $76960.00 / year",
+   "posted_on": "2026-11-05",
+   "url": "https://nursingjobs.now/jobs/care-options-for-kids/new-graduate-pediatric-nurse-lpn?utm_source=github&utm_medium=lpn-jobs-list"
+  },
+  {
    "title": "PANU - Licensed Practical Nurse (LPN) – SIGN ON BONUS",
    "employer": "Care Options for Kids",
    "where": "Kutztown, PA",
@@ -14921,6 +14950,17 @@
    "pay": "$62400.00 - $72800.00 / year",
    "posted_on": "2026-11-05",
    "url": "https://nursingjobs.now/jobs/care-options-for-kids/panu-licensed-practical-nurse-lpn-sign-on-bonus?utm_source=github&utm_medium=lpn-jobs-list"
+  },
+  {
+   "title": "Pediatric Licensed Practical Nurse (LPN) - SIGN ON BONUS",
+   "employer": "Care Options for Kids",
+   "where": "Pittston, Scranton and 4 more, PA",
+   "states": [
+    "PA"
+   ],
+   "pay": "$30.00 - $35.00 / hour",
+   "posted_on": "2026-11-05",
+   "url": "https://nursingjobs.now/jobs/care-options-for-kids/pediatric-licensed-practical-nurse-lpn-sign-on-bonus?utm_source=github&utm_medium=lpn-jobs-list"
   },
   {
    "title": "Travel LPN LTC — Girard, PA — $1644 Est. Wkly - Girard, PA",

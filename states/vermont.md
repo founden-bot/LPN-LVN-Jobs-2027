@@ -1,6 +1,6 @@
 ---
 title: "LPN and LVN Jobs in Vermont (2027)"
-description: "61 open LPN and LVN jobs in Vermont, at Benchmark Senior Living, Central Vermont Medical Center, Southwestern Vermont Health Care and others, with the pay each posting states. Updated every day."
+description: "61 open LPN and LVN jobs in Vermont, at Central Vermont Medical Center, Benchmark Senior Living, Triage Staffing and others, with the pay each posting states. Updated every day."
 ---
 
 # LPN and LVN Jobs in Vermont (2027)

@@ -1,6 +1,6 @@
 ---
 title: "LPN and LVN Jobs in Wyoming (2027)"
-description: "26 open LPN and LVN jobs in Wyoming, at CorrHealth, Campbell County Health, Enhabit Home Health & Hospice and others, with the pay each posting states. Updated every day."
+description: "26 open LPN and LVN jobs in Wyoming, at CorrHealth, Triage Staffing, Enhabit Home Health & Hospice and others, with the pay each posting states. Updated every day."
 ---
 
 # LPN and LVN Jobs in Wyoming (2027)

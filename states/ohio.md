@@ -1,6 +1,6 @@
 ---
 title: "LPN and LVN Jobs in Ohio (2027)"
-description: "766 open LPN and LVN jobs in Ohio, at Maxim Healthcare Services, Wallick Communities, PACS Group and others, with the pay each posting states. Updated every day."
+description: "766 open LPN and LVN jobs in Ohio, at Maxim Healthcare Services, Wallick Communities, Cleveland Clinic and others, with the pay each posting states. Updated every day."
 ---
 
 # LPN and LVN Jobs in Ohio (2027)

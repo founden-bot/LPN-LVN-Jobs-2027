@@ -1,6 +1,6 @@
 ---
 title: "LPN and LVN Jobs in New Mexico (2027)"
-description: "216 open LPN and LVN jobs in New Mexico, at Cell Staff, Tact Medical Staffing, Triage Staffing and others, with the pay each posting states. Updated every day."
+description: "216 open LPN and LVN jobs in New Mexico, at Tact Medical Staffing, Triage Staffing, Cell Staff and others, with the pay each posting states. Updated every day."
 ---
 
 # LPN and LVN Jobs in New Mexico (2027)

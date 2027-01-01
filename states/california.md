@@ -1,6 +1,6 @@
 ---
 title: "LPN and LVN Jobs in California (2027)"
-description: "837 open LPN and LVN jobs in California, at Maxim Healthcare Services, Providence, Health Advocates Network and others, with the pay each posting states. Updated every day."
+description: "837 open LPN and LVN jobs in California, at Maxim Healthcare Services, Providence, Platinum Healthcare Staffing and others, with the pay each posting states. Updated every day."
 ---
 
 # LPN and LVN Jobs in California (2027)

@@ -1,6 +1,6 @@
 ---
 title: "LPN and LVN Jobs in Tennessee (2027)"
-description: "381 open LPN and LVN jobs in Tennessee, at Maxim Healthcare Services, UnitedHealth Group, PACS Group and others, with the pay each posting states. Updated every day."
+description: "381 open LPN and LVN jobs in Tennessee, at Maxim Healthcare Services, UnitedHealth Group, Life Care Centers of America and others, with the pay each posting states. Updated every day."
 ---
 
 # LPN and LVN Jobs in Tennessee (2027)
@@ -21,7 +21,7 @@ By city: [Nashville](../cities/nashville-tn.md) (11), [Memphis](../cities/memphi
 
 Every open job by city area, with pay and employers: [Nashville, TN](https://nursingjobs.now/occupations/licensed-practical-nurse/in/nashville-tn?utm_source=github&utm_medium=lpn-jobs-list) (127), [Memphis, TN](https://nursingjobs.now/occupations/licensed-practical-nurse/in/memphis-tn?utm_source=github&utm_medium=lpn-jobs-list) (64), [Knoxville, TN](https://nursingjobs.now/occupations/licensed-practical-nurse/in/knoxville-tn?utm_source=github&utm_medium=lpn-jobs-list) (52), [Chattanooga, TN](https://nursingjobs.now/occupations/licensed-practical-nurse/in/chattanooga-tn?utm_source=github&utm_medium=lpn-jobs-list) (45), [Kingsport, TN](https://nursingjobs.now/occupations/licensed-practical-nurse/in/kingsport-tn?utm_source=github&utm_medium=lpn-jobs-list) (31), [Johnson City, TN](https://nursingjobs.now/occupations/licensed-practical-nurse/in/johnson-city-tn?utm_source=github&utm_medium=lpn-jobs-list) (23), [Clarksville, TN](https://nursingjobs.now/occupations/licensed-practical-nurse/in/clarksville-tn?utm_source=github&utm_medium=lpn-jobs-list) (22), [Jackson, TN](https://nursingjobs.now/occupations/licensed-practical-nurse/in/jackson-tn?utm_source=github&utm_medium=lpn-jobs-list) (16), [Cleveland, TN](https://nursingjobs.now/occupations/licensed-practical-nurse/in/cleveland-tn?utm_source=github&utm_medium=lpn-jobs-list) (11), [Morristown, TN](https://nursingjobs.now/occupations/licensed-practical-nurse/in/morristown-tn?utm_source=github&utm_medium=lpn-jobs-list) (11).
 
-**381 open in Tennessee. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $27.59 and $33.00, with $29.54 in the middle. The 56 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/licensed-practical-nurse/tennessee?utm_source=github&utm_medium=lpn-jobs-list).
+**381 open in Tennessee. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $27.59 and $33.00, with $29.54 in the middle. The 55 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/licensed-practical-nurse/tennessee?utm_source=github&utm_medium=lpn-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -42,7 +42,6 @@ Every open job by city area, with pay and employers: [Nashville, TN](https://nur
 | Maxim Healthcare Services | [LPN (Novice Nurse) / 1.1](https://nursingjobs.now/jobs/maxim-healthcare-services/lpn-novice-nurse-1-1?utm_source=github&utm_medium=lpn-jobs-list) | Bristol, TN | $24 - $28 / per hour | Dec 10 |
 | Maxim Healthcare Services | [LPN (Novice Nurse) / 1.1 PDN](https://nursingjobs.now/jobs/maxim-healthcare-services/lpn-novice-nurse-1-1-pdn?utm_source=github&utm_medium=lpn-jobs-list) | Kingsport, TN | $24 - $28 / per hour | Dec 10 |
 | Maxim Healthcare Services | [Trach Homecare LPN/RN](https://nursingjobs.now/jobs/maxim-healthcare-services/trach-homecare-lpn-rn?utm_source=github&utm_medium=lpn-jobs-list) | Maryville, TN | $28 - $32 / per hour | Dec 9 |
-| Maxim Healthcare Services | [Licensed Practical Nurse - Private Duty Nursing](https://nursingjobs.now/jobs/maxim-healthcare-services/licensed-practical-nurse-private-duty-nursing?utm_source=github&utm_medium=lpn-jobs-list) | Knoxville, TN | $26-$34/hr | Dec 2 |
 | Addus HomeCare | [Licensed Practical Nurse](https://nursingjobs.now/jobs/addus-homecare/licensed-practical-nurse?utm_source=github&utm_medium=lpn-jobs-list) | Wildersville, Clarksville and 2 more, TN |  | Dec 31 |
 | StoryPoint | [Licensed Practical Nurse](https://nursingjobs.now/jobs/storypoint/licensed-practical-nurse?utm_source=github&utm_medium=lpn-jobs-list) | Chattanooga, Knoxville and 2 more, TN |  | Dec 31 |
 | StoryPoint | [Licensed Practical Nurse (LPN)](https://nursingjobs.now/jobs/storypoint/licensed-practical-nurse-lpn?utm_source=github&utm_medium=lpn-jobs-list) | Hixson, TN |  | Dec 31 |

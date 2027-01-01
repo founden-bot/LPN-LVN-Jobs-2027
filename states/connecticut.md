@@ -1,6 +1,6 @@
 ---
 title: "LPN and LVN Jobs in Connecticut (2027)"
-description: "171 open LPN and LVN jobs in Connecticut, at Benchmark Senior Living, Affirmed Home Care, Cell Staff and others, with the pay each posting states. Updated every day."
+description: "171 open LPN and LVN jobs in Connecticut, at Benchmark Senior Living, Concentric Healthcare Solutions, Cell Staff and others, with the pay each posting states. Updated every day."
 ---
 
 # LPN and LVN Jobs in Connecticut (2027)

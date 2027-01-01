@@ -1,6 +1,6 @@
 ---
 title: "LPN and LVN Jobs in South Dakota (2027)"
-description: "203 open LPN and LVN jobs in South Dakota, at TRS Healthcare, TotalMed, Clear Choice Resources and others, with the pay each posting states. Updated every day."
+description: "203 open LPN and LVN jobs in South Dakota, at TRS Healthcare, Sanford Health, Clear Choice Resources and others, with the pay each posting states. Updated every day."
 ---
 
 # LPN and LVN Jobs in South Dakota (2027)

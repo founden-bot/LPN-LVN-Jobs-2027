@@ -1,6 +1,6 @@
 ---
 title: "LPN and LVN Jobs in Kansas (2027)"
-description: "211 open LPN and LVN jobs in Kansas, at Phoenix Home Care and Hospice, Angels Care Home Health, Maxim Healthcare Services and others, with the pay each posting states. Updated every day."
+description: "211 open LPN and LVN jobs in Kansas, at Brookdale Senior Living, Angels Care Home Health, Phoenix Home Care and Hospice and others, with the pay each posting states. Updated every day."
 ---
 
 # LPN and LVN Jobs in Kansas (2027)
