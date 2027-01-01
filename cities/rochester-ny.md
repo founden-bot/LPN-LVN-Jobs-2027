@@ -1,11 +1,11 @@
 ---
 title: "LPN and LVN Jobs in Rochester, NY (2027)"
-description: "8 open LPN and LVN jobs in Rochester, New York, with the pay each posting states. Updated every day."
+description: "6 open LPN and LVN jobs in Rochester, New York, with the pay each posting states. Updated every day."
 ---
 
 # LPN and LVN Jobs in Rochester, NY (2027)
 
-**8 open LPN and LVN jobs in Rochester, NY, are on this list. Updated Jan 1, 2027.** It holds some of each state's jobs: [all 173 LPN and LVN jobs in the Rochester, NY area](https://nursingjobs.now/occupations/licensed-practical-nurse/in/rochester-ny?utm_source=github&utm_medium=lpn-jobs-list).
+**6 open LPN and LVN jobs in Rochester, NY, are on this list. Updated Jan 1, 2027.** It holds some of each state's jobs: [all 173 LPN and LVN jobs in the Rochester, NY area](https://nursingjobs.now/occupations/licensed-practical-nurse/in/rochester-ny?utm_source=github&utm_medium=lpn-jobs-list).
 
 "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
@@ -13,8 +13,6 @@ description: "8 open LPN and LVN jobs in Rochester, New York, with the pay each 
 
 | Employer | Job | Pay in the posting | Posted on |
 |---|---|---|---|
-| Rochester Regional Health | [Licensed Practical Nurse - Cardiovascular Unit - Rochester, NY](https://nursingjobs.now/jobs/rochester-regional-health/licensed-practical-nurse-cardiovascular-unit-rochester-ny?utm_source=github&utm_medium=lpn-jobs-list) |  | Dec 28 |
-| Rochester Regional Health | [LPN - GI - Rochester, NY](https://nursingjobs.now/jobs/rochester-regional-health/lpn-gi-rochester-ny?utm_source=github&utm_medium=lpn-jobs-list) | $27.54 - $33.66/hour | Dec 15 |
 | Rochester Regional Health | [LPN - Central Team - Rochester, NY](https://nursingjobs.now/jobs/rochester-regional-health/lpn-central-team-rochester-ny?utm_source=github&utm_medium=lpn-jobs-list) | $26.52 - $32.64/hour | Dec 3 |
 | Rochester Regional Health | [LPN - Family Medicine St. Mary's - Float - Rochester, NY](https://nursingjobs.now/jobs/rochester-regional-health/lpn-family-medicine-st-mary-s-float-rochester-ny?utm_source=github&utm_medium=lpn-jobs-list) | $26.52 - $32.64/hour | Nov 18 |
 | Rochester Regional Health | [LPN- Float - Rochester, NY](https://nursingjobs.now/jobs/rochester-regional-health/lpn-float-rochester-ny?utm_source=github&utm_medium=lpn-jobs-list) | $26.52 - $32.64/hour | Oct 22 |

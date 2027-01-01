@@ -29,7 +29,6 @@ Every open job by city area, with pay and employers: [Omaha, NE](https://nursing
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| Maxim Healthcare Services | [LPN Homecare](https://nursingjobs.now/jobs/maxim-healthcare-services/lpn-homecare?utm_source=github&utm_medium=lpn-jobs-list) | Omaha, NE |  | Dec 31 |
 | Maxim Healthcare Services | [LPN Homecare - $34/hr](https://nursingjobs.now/jobs/maxim-healthcare-services/lpn-homecare-34-hr?utm_source=github&utm_medium=lpn-jobs-list) | Lincoln, NE |  | Dec 29 |
 | Maxim Healthcare Services | [LPN Schools $38 / Hour](https://nursingjobs.now/jobs/maxim-healthcare-services/lpn-schools-38-hour?utm_source=github&utm_medium=lpn-jobs-list) | Lincoln, NE | $38 / hour | Dec 29 |
 | Maxim Healthcare Services | [LPN 1.1 Homecare - $34/ Hour](https://nursingjobs.now/jobs/maxim-healthcare-services/lpn-1-1-homecare-34-hour?utm_source=github&utm_medium=lpn-jobs-list) | Pilger, NE | $34 / hour | Dec 22 |
@@ -48,6 +47,7 @@ Every open job by city area, with pay and employers: [Omaha, NE](https://nursing
 | Malone Healthcare | [LTC/SNF - LVN / LPN](https://nursingjobs.now/jobs/malone-healthcare/ltc-snf-lvn-lpn?utm_source=github&utm_medium=lpn-jobs-list) | Bloomfield, York and 7 more, NE |  | Jan 1 |
 | Ventura MedStaff | [Travel LPN - Gothenburg, NE](https://nursingjobs.now/jobs/ventura-medstaff/travel-lpn-gothenburg-ne?utm_source=github&utm_medium=lpn-jobs-list) | Gothenburg, NE | $1464/wk | Jan 1 |
 | Vetter Senior Living | [LPN/RN - Make Nursing Meaningful Again!](https://nursingjobs.now/jobs/vetter-senior-living/lpn-rn-make-nursing-meaningful-again?utm_source=github&utm_medium=lpn-jobs-list) | Wahoo and Seward, NE |  | Dec 31 |
+| Maxim Healthcare Services | [LPN Homecare](https://nursingjobs.now/jobs/maxim-healthcare-services/lpn-homecare?utm_source=github&utm_medium=lpn-jobs-list) | Omaha, NE |  | Dec 31 |
 | Sanford Health | [LPN - Licensed Practical Nurse - FT Nights](https://nursingjobs.now/jobs/sanford-health/lpn-licensed-practical-nurse-ft-nights?utm_source=github&utm_medium=lpn-jobs-list) | Auburn and Albion, NE | $24.00 - $36.00/hour | Dec 31 |
 | Wayward Medical | [Travel LVN/LPN: LTC - Lincoln, NE](https://nursingjobs.now/jobs/wayward/travel-lvn-lpn-ltc-lincoln-ne?utm_source=github&utm_medium=lpn-jobs-list) | Lincoln, NE | $1450/wk | Dec 31 |
 | Life Care Centers of America | [LPN Licensed Practical Nurse](https://nursingjobs.now/jobs/life-care-centers-of-america/lpn-licensed-practical-nurse?utm_source=github&utm_medium=lpn-jobs-list) | Omaha, NE |  | Dec 30 |

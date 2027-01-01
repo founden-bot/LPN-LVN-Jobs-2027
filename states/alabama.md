@@ -20,7 +20,6 @@ Every open job by city area, with pay and employers: [Birmingham, AL](https://nu
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
 | UnitedHealth Group | [Licensed Practical Nurse](https://nursingjobs.now/jobs/unitedhealth-group/licensed-practical-nurse?utm_source=github&utm_medium=lpn-jobs-list) | Demopolis and Tuscaloosa, AL |  | Dec 31 |
-| UnitedHealth Group | [LPN, Home Health](https://nursingjobs.now/jobs/unitedhealth-group/lpn-home-health?utm_source=github&utm_medium=lpn-jobs-list) | Opp and Arab, AL | $21.11-$46.68/hr | Dec 30 |
 | Maxim Healthcare Services | [LPN Homecare - Weekends](https://nursingjobs.now/jobs/maxim-healthcare-services/lpn-homecare-weekends?utm_source=github&utm_medium=lpn-jobs-list) | Prattville, AL |  | Dec 14 |
 | Maxim Healthcare Services | [LPN Homecare - Veteran](https://nursingjobs.now/jobs/maxim-healthcare-services/lpn-homecare-veteran?utm_source=github&utm_medium=lpn-jobs-list) | Montgomery, AL | $35-$40/hr | Dec 9 |
 | Gifted Healthcare | [Travel MedSurg Licensed Practical Nurse (LPN) job in Enterprise, AL - Enterprise, AL](https://nursingjobs.now/jobs/gifted-healthcare/travel-medsurg-licensed-practical-nurse-lpn-job-in-enterprise-al-enterprise-al?utm_source=github&utm_medium=lpn-jobs-list) | Enterprise, AL |  | Jan 1 |
@@ -49,6 +48,7 @@ Every open job by city area, with pay and employers: [Birmingham, AL](https://nu
 | Baptist Health Montgomery | [Occupational Health LPN](https://nursingjobs.now/jobs/baptist-health-montgomery/occupational-health-lpn?utm_source=github&utm_medium=lpn-jobs-list) | Montgomery, AL |  | Dec 30 |
 | Humana | [Home Health Licensed Practical Nurse](https://nursingjobs.now/jobs/humana/home-health-licensed-practical-nurse?utm_source=github&utm_medium=lpn-jobs-list) | Russellville and Hoover, AL | $47,700-$87,600/yr | Dec 30 |
 | UAB Medicine | [LPN - Licensed Practical Clinic Nurse - OBGYN Clinic](https://nursingjobs.now/jobs/uab-medicine/lpn-licensed-practical-clinic-nurse-obgyn-clinic?utm_source=github&utm_medium=lpn-jobs-list) | Birmingham, AL |  | Dec 30 |
+| UnitedHealth Group | [LPN, Home Health](https://nursingjobs.now/jobs/unitedhealth-group/lpn-home-health?utm_source=github&utm_medium=lpn-jobs-list) | Opp and Arab, AL | $21.11-$46.68/hr | Dec 30 |
 | LifePoint Health | [Licensed Practical Nurse (LPN) Clinic](https://nursingjobs.now/jobs/lifepoint-health/licensed-practical-nurse-lpn-clinic?utm_source=github&utm_medium=lpn-jobs-list) | Florence, AL |  | Dec 29 |
 | Octapharma Plasma | [Medical Professional, LPN](https://nursingjobs.now/jobs/octapharma-plasma/medical-professional-lpn?utm_source=github&utm_medium=lpn-jobs-list) | Florence, AL |  | Dec 29 |
 | Sono Bello | [Licensed Practical Nurse](https://nursingjobs.now/jobs/sono-bello/licensed-practical-nurse?utm_source=github&utm_medium=lpn-jobs-list) | Mobile and Birmingham, AL |  | Dec 28 |

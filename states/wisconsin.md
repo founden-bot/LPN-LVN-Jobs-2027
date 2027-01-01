@@ -1,6 +1,6 @@
 ---
 title: "LPN and LVN Jobs in Wisconsin (2027)"
-description: "373 open LPN and LVN jobs in Wisconsin, at ThedaCare, Maxim Healthcare Services, Wayward Medical and others, with the pay each posting states. Updated every day."
+description: "373 open LPN and LVN jobs in Wisconsin, at Maxim Healthcare Services, ThedaCare, Wayward Medical and others, with the pay each posting states. Updated every day."
 ---
 
 # LPN and LVN Jobs in Wisconsin (2027)
@@ -21,27 +21,20 @@ One schedule from these dates
 
 - [1 LPN contract starting Jan 4, 2027 at 36 hours a week](https://nursingjobs.now/nursing-jobs-by-start-date?type=travel&license=lpn&from=2027-01-04&hours=36&state=WI&utm_campaign=travel-hours&utm_source=github&utm_medium=lpn-jobs-list#results)
 
-By city: [Appleton](../cities/appleton-wi.md) (7)
-
 Every open job by city area, with pay and employers: [Minneapolis-St. Paul, MN](https://nursingjobs.now/occupations/licensed-practical-nurse/in/minneapolis-st-paul-mn?utm_source=github&utm_medium=lpn-jobs-list) (182), [Milwaukee, WI](https://nursingjobs.now/occupations/licensed-practical-nurse/in/milwaukee-wi?utm_source=github&utm_medium=lpn-jobs-list) (91), [Appleton, WI](https://nursingjobs.now/occupations/licensed-practical-nurse/in/appleton-wi?utm_source=github&utm_medium=lpn-jobs-list) (30), [Duluth, MN](https://nursingjobs.now/occupations/licensed-practical-nurse/in/duluth-mn?utm_source=github&utm_medium=lpn-jobs-list) (29), [Oshkosh, WI](https://nursingjobs.now/occupations/licensed-practical-nurse/in/oshkosh-wi?utm_source=github&utm_medium=lpn-jobs-list) (28), [Green Bay, WI](https://nursingjobs.now/occupations/licensed-practical-nurse/in/green-bay-wi?utm_source=github&utm_medium=lpn-jobs-list) (22), [Madison, WI](https://nursingjobs.now/occupations/licensed-practical-nurse/in/madison-wi?utm_source=github&utm_medium=lpn-jobs-list) (21), [Wausau, WI](https://nursingjobs.now/occupations/licensed-practical-nurse/in/wausau-wi?utm_source=github&utm_medium=lpn-jobs-list) (21), [Fond du Lac, WI](https://nursingjobs.now/occupations/licensed-practical-nurse/in/fond-du-lac-wi?utm_source=github&utm_medium=lpn-jobs-list) (19), [Janesville, WI](https://nursingjobs.now/occupations/licensed-practical-nurse/in/janesville-wi?utm_source=github&utm_medium=lpn-jobs-list) (18), [Sheboygan, WI](https://nursingjobs.now/occupations/licensed-practical-nurse/in/sheboygan-wi?utm_source=github&utm_medium=lpn-jobs-list) (12), [Racine, WI](https://nursingjobs.now/occupations/licensed-practical-nurse/in/racine-wi?utm_source=github&utm_medium=lpn-jobs-list) (10), [Kenosha, WI](https://nursingjobs.now/occupations/licensed-practical-nurse/in/kenosha-wi?utm_source=github&utm_medium=lpn-jobs-list) (9), [Eau Claire, WI](https://nursingjobs.now/occupations/licensed-practical-nurse/in/eau-claire-wi?utm_source=github&utm_medium=lpn-jobs-list) (8).
 
-**373 open in Wisconsin. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $30.14 and $35.50, with $32.96 in the middle. The 52 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/licensed-practical-nurse/wisconsin?utm_source=github&utm_medium=lpn-jobs-list).
+**373 open in Wisconsin. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $30.14 and $35.50, with $32.96 in the middle. The 47 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/licensed-practical-nurse/wisconsin?utm_source=github&utm_medium=lpn-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
 | Mayo Clinic | [Licensed Practical Nurse -Dialysis - LPN](https://nursingjobs.now/jobs/mayo-clinic/licensed-practical-nurse-dialysis-lpn?utm_source=github&utm_medium=lpn-jobs-list) | Menomonie and Eau Claire, WI | $24.55-$35.65/hr | Dec 30 |
-| ThedaCare | [Licensed Practical Nurse](https://nursingjobs.now/jobs/thedacare/licensed-practical-nurse?utm_source=github&utm_medium=lpn-jobs-list) | Appleton, WI |  | Dec 29 |
 | Maxim Healthcare Services | [1.1 In-Home Nurse (LPN)](https://nursingjobs.now/jobs/maxim-healthcare-services/1-1-in-home-nurse-lpn?utm_source=github&utm_medium=lpn-jobs-list) | Janesville and Galesville, WI | $32-$37/hr | Dec 24 |
 | Maxim Healthcare Services | [1.1 In-Home Nursing (LPN)](https://nursingjobs.now/jobs/maxim-healthcare-services/1-1-in-home-nursing-lpn?utm_source=github&utm_medium=lpn-jobs-list) | Beloit, WI | $32-$36/hr | Dec 24 |
 | Maxim Healthcare Services | [In-Home Nurse (LPN)](https://nursingjobs.now/jobs/maxim-healthcare-services/in-home-nurse-lpn?utm_source=github&utm_medium=lpn-jobs-list) | Evansville, Madison and 4 more, WI | $32-$45/hr | Dec 24 |
-| Ro Health | [School Nurse - LPN](https://nursingjobs.now/jobs/ro-health/school-nurse-lpn?utm_source=github&utm_medium=lpn-jobs-list) | Racine, WI |  | Dec 23 |
 | Maxim Healthcare Services | [LPN Homecare - Veteran Patient](https://nursingjobs.now/jobs/maxim-healthcare-services/lpn-homecare-veteran-patient?utm_source=github&utm_medium=lpn-jobs-list) | Waupun, WI | $35 - $40 / hour | Dec 18 |
-| ThedaCare | [LPN - CMA - Family Practice](https://nursingjobs.now/jobs/thedacare/lpn-cma-family-practice?utm_source=github&utm_medium=lpn-jobs-list) | Shawano, WI |  | Dec 18 |
 | Maxim Healthcare Services | [Homecare Nurse (LPN)](https://nursingjobs.now/jobs/maxim-healthcare-services/homecare-nurse-lpn?utm_source=github&utm_medium=lpn-jobs-list) | Appleton, Wauwatosa and 5 more, WI | $32-$40/hr | Dec 10 |
-| ThedaCare | [LPN, Emergency Room](https://nursingjobs.now/jobs/thedacare/lpn-emergency-room?utm_source=github&utm_medium=lpn-jobs-list) | Neenah, WI |  | Nov 11 |
-| ThedaCare | [Licensed Practical Nurse- Oncology](https://nursingjobs.now/jobs/thedacare/licensed-practical-nurse-oncology?utm_source=github&utm_medium=lpn-jobs-list) | Appleton, WI |  | Nov 9 |
-| ThedaCare | [LPN - Inpatient Cardiac - Very Part Time](https://nursingjobs.now/jobs/thedacare/lpn-inpatient-cardiac-very-part-time?utm_source=github&utm_medium=lpn-jobs-list) | Appleton, WI |  | Nov 3 |
-| ThedaCare | [Trauma ER - LPN](https://nursingjobs.now/jobs/thedacare/trauma-er-lpn?utm_source=github&utm_medium=lpn-jobs-list) | Neenah, WI |  | Oct 14 |
+| Burnett Medical Center | [Licensed Practical Nurse](https://nursingjobs.now/jobs/burnett-medical-center/licensed-practical-nurse?utm_source=github&utm_medium=lpn-jobs-list) | Grantsburg, WI |  | Oct 1 |
+| Burnett Medical Center | [Licensed Practical Nurse (LPN)](https://nursingjobs.now/jobs/burnett-medical-center/licensed-practical-nurse-lpn?utm_source=github&utm_medium=lpn-jobs-list) | Grantsburg, WI |  | Aug 12, 2025 |
 | TotalMed | [Travel LPN - Long-Term Care (LTC)](https://nursingjobs.now/jobs/totalmed/travel-lpn-long-term-care-ltc?utm_source=github&utm_medium=lpn-jobs-list) | New Lisbon and Berlin, WI | $718-$2,221/wk | Jan 1 |
 | Health Advocates Network | [LPN - Corrections](https://nursingjobs.now/jobs/health-advocates-network/lpn-corrections?utm_source=github&utm_medium=lpn-jobs-list) | Fond du Lac and Waukesha, WI |  | Jan 1 |
 | Health Advocates Network | [LPN - LTC](https://nursingjobs.now/jobs/health-advocates-network/lpn-ltc?utm_source=github&utm_medium=lpn-jobs-list) | Waupun, WI |  | Jan 1 |

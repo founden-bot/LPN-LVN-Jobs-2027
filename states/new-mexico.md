@@ -11,12 +11,6 @@ Jobs whose page takes you straight to the application come first, then the newes
 
 [New LPN and LVN jobs in New Mexico by email, three times a week](https://nursingjobs.now/job-alerts?alert=licensed-practical-nurse%2Frole&state=NM&utm_source=github&utm_medium=lpn-jobs-list) · [All LPN and LVN jobs](../README.md) · [Other states](../README.md#by-state)
 
-## Travel LPN and LVN starts in NM
-
-Choose a first day of work. Confirm the onboarding deadline with the agency.
-
-- [Jan 16 to Jan 31, 2027](https://nursingjobs.now/nursing-jobs-by-start-date?type=travel&license=lpn&state=NM&from=2027-01-16&to=2027-01-31&utm_campaign=license-starts&utm_source=github&utm_medium=lpn-jobs-list) · 1 contract
-
 By city: [Albuquerque](../cities/albuquerque-nm.md) (13), [Roswell](../cities/roswell-nm.md) (7)
 
 Every open job by city area, with pay and employers: [Albuquerque, NM](https://nursingjobs.now/occupations/licensed-practical-nurse/in/albuquerque-nm?utm_source=github&utm_medium=lpn-jobs-list) (116), [Las Cruces, NM](https://nursingjobs.now/occupations/licensed-practical-nurse/in/las-cruces-nm?utm_source=github&utm_medium=lpn-jobs-list) (9).

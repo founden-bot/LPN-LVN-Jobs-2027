@@ -22,6 +22,7 @@ Every open job by city area, with pay and employers: [Washington, DC](https://nu
 | Maxim Healthcare Services | [LPN Homecare](https://nursingjobs.now/jobs/maxim-healthcare-services/lpn-homecare?utm_source=github&utm_medium=lpn-jobs-list) | Harpers Ferry, Princeton and 2 more, WV |  | Dec 31 |
 | Maxim Healthcare Services | [LPN - Private Duty Skilled Nursing](https://nursingjobs.now/jobs/maxim-healthcare-services/lpn-private-duty-skilled-nursing?utm_source=github&utm_medium=lpn-jobs-list) | Birch River, WV | $24-$28/hr | Dec 29 |
 | Maxim Healthcare Services | [PRN LPN](https://nursingjobs.now/jobs/maxim-healthcare-services/prn-lpn?utm_source=github&utm_medium=lpn-jobs-list) | Morgantown and Beckley, WV | $23-$27/hr | Dec 29 |
+| Encompass Health | [LPN/LVN](https://nursingjobs.now/jobs/encompass-health/lpn-lvn?utm_source=github&utm_medium=lpn-jobs-list) | Morgantown, WV |  | Dec 28 |
 | Sevita | [LPN Licensed Practical Nurse](https://nursingjobs.now/jobs/sevita/lpn-licensed-practical-nurse?utm_source=github&utm_medium=lpn-jobs-list) | Martinsburg, Clarksburg and 2 more, WV |  | Dec 24 |
 | Sevita | [Licensed Practical Nurse](https://nursingjobs.now/jobs/sevita/licensed-practical-nurse?utm_source=github&utm_medium=lpn-jobs-list) | Huntington, Follansbee and 3 more, WV |  | Dec 23 |
 | Maxim Healthcare Services | [LPN Private Duty Nursing](https://nursingjobs.now/jobs/maxim-healthcare-services/lpn-private-duty-nursing?utm_source=github&utm_medium=lpn-jobs-list) | Clarksburg, West Hamlin and 3 more, WV | $24-$38/hr | Dec 19 |
@@ -61,7 +62,6 @@ Every open job by city area, with pay and employers: [Washington, DC](https://nu
 | WVU Medicine | [LPN-Endocrinology](https://nursingjobs.now/jobs/wvu-medicine/lpn-endocrinology?utm_source=github&utm_medium=lpn-jobs-list) | Glen Dale and Wheeling, WV |  | Dec 29 |
 | WVU Medicine | [LPN (Rapid Care)](https://nursingjobs.now/jobs/wvu-medicine/lpn-rapid-care?utm_source=github&utm_medium=lpn-jobs-list) | Bridgeport, WV |  | Dec 29 |
 | LifePoint Health | [Medical Surgical (LPN/LVN)](https://nursingjobs.now/jobs/lifepoint-health/medical-surgical-lpn-lvn?utm_source=github&utm_medium=lpn-jobs-list) | Beckley, WV |  | Dec 28 |
-| Encompass Health | [LPN/LVN](https://nursingjobs.now/jobs/encompass-health/lpn-lvn?utm_source=github&utm_medium=lpn-jobs-list) | Morgantown, WV |  | Dec 28 |
 | ScionHealth | [LPN/LVN-Medical/Surgical-PRN-Days-4th Floor](https://nursingjobs.now/jobs/scionhealth/lpn-lvn-medical-surgical-prn-days-4th-floor?utm_source=github&utm_medium=lpn-jobs-list) | Logan, WV |  | Dec 28 |
 | Complete Care at Dawnview | [Licensed Practical Nurse LPN](https://nursingjobs.now/jobs/complete-care-at-dawnview/licensed-practical-nurse-lpn?utm_source=github&utm_medium=lpn-jobs-list) | Fort Ashby, WV |  | Dec 25 |
 | Pioneer Healthcare Services | [LPN/LVN](https://nursingjobs.now/jobs/pioneer-healthcare-services/lpn-lvn?utm_source=github&utm_medium=lpn-jobs-list) | Elkins, WV | $795-$1,583/wk | Dec 24 |

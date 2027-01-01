@@ -13,10 +13,10 @@ description: "7 open LPN and LVN jobs in Tucson, Arizona, with the pay each post
 
 | Employer | Job | Pay in the posting | Posted on |
 |---|---|---|---|
-| CVS Health | [Licensed Practical Nurse (LPN)](https://nursingjobs.now/jobs/cvs-health/licensed-practical-nurse-lpn?utm_source=github&utm_medium=lpn-jobs-list) | $21.10-$58.40/hr | Dec 31 |
 | Maxim Healthcare Services | [LPN Homecare](https://nursingjobs.now/jobs/maxim-healthcare-services/lpn-homecare?utm_source=github&utm_medium=lpn-jobs-list) |  | Dec 31 |
-| Brookdale Senior Living | [LPN](https://nursingjobs.now/jobs/brookdale-senior-living/lpn?utm_source=github&utm_medium=lpn-jobs-list) |  | Dec 31 |
-| Nursa | [Per Diem Licensed Practical Nurse LPN - Skilled Nursing $35.01 per hour - Tucson, AZ](https://nursingjobs.now/jobs/nursa/per-diem-licensed-practical-nurse-lpn-skilled-nursing-35-01-per-hour-tucson-az?utm_source=github&utm_medium=lpn-jobs-list) | $35.01/hr | Dec 31 |
 | Encompass Health | [LPN/LVN](https://nursingjobs.now/jobs/encompass-health/lpn-lvn?utm_source=github&utm_medium=lpn-jobs-list) |  | Dec 28 |
+| Brookdale Senior Living | [LPN](https://nursingjobs.now/jobs/brookdale-senior-living/lpn?utm_source=github&utm_medium=lpn-jobs-list) |  | Dec 31 |
+| CVS Health | [Licensed Practical Nurse (LPN)](https://nursingjobs.now/jobs/cvs-health/licensed-practical-nurse-lpn?utm_source=github&utm_medium=lpn-jobs-list) | $21.10-$58.40/hr | Dec 31 |
+| Nursa | [Per Diem Licensed Practical Nurse LPN - Skilled Nursing $35.01 per hour - Tucson, AZ](https://nursingjobs.now/jobs/nursa/per-diem-licensed-practical-nurse-lpn-skilled-nursing-35-01-per-hour-tucson-az?utm_source=github&utm_medium=lpn-jobs-list) | $35.01/hr | Dec 31 |
 | BAYADA Home Health Care | [Licensed Practical Nurse, (LPN) - Home Health](https://nursingjobs.now/jobs/bayada/licensed-practical-nurse-lpn-home-health?utm_source=github&utm_medium=lpn-jobs-list) |  | Dec 24 |
 | Agape Hospice | [Licensed Practical Nurse](https://nursingjobs.now/jobs/agape-hospice/licensed-practical-nurse?utm_source=github&utm_medium=lpn-jobs-list) |  | Dec 21 |

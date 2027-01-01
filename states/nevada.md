@@ -19,11 +19,11 @@ Every open job by city area, with pay and employers: [Las Vegas, NV](https://nur
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| CVS Health | [Licensed Practical Nurse (LPN)](https://nursingjobs.now/jobs/cvs-health/licensed-practical-nurse-lpn?utm_source=github&utm_medium=lpn-jobs-list) | Henderson, NV | $21.10-$58.40/hr | Dec 31 |
 | Life Care Centers of America | [LPN Licensed Practical Nurse](https://nursingjobs.now/jobs/life-care-centers-of-america/lpn-licensed-practical-nurse?utm_source=github&utm_medium=lpn-jobs-list) | Reno, NV |  | Dec 30 |
 | Maxim Healthcare Services | [Home Health, Fallon LPN](https://nursingjobs.now/jobs/maxim-healthcare-services/home-health-fallon-lpn?utm_source=github&utm_medium=lpn-jobs-list) | Reno, NV | $30 - $35/hour | Dec 8 |
 | Care Options for Kids | [Pediatric Licensed Practical Nurse (LPN)](https://nursingjobs.now/jobs/care-options-for-kids/pediatric-licensed-practical-nurse-lpn?utm_source=github&utm_medium=lpn-jobs-list) | Cold Creek, NV |  | Dec 31 |
 | Carson Tahoe Health | [Licensed Practical Nurse Float Pool](https://nursingjobs.now/jobs/carson-tahoe-health/licensed-practical-nurse-float-pool?utm_source=github&utm_medium=lpn-jobs-list) | Carson City, NV |  | Dec 31 |
+| CVS Health | [Licensed Practical Nurse (LPN)](https://nursingjobs.now/jobs/cvs-health/licensed-practical-nurse-lpn?utm_source=github&utm_medium=lpn-jobs-list) | Henderson, NV | $21.10-$58.40/hr | Dec 31 |
 | PACS Group | [LPN](https://nursingjobs.now/jobs/pacs-group/lpn?utm_source=github&utm_medium=lpn-jobs-list) | Carson City, NV |  | Dec 31 |
 | PACS Group | [LPN Full Time](https://nursingjobs.now/jobs/pacs-group/lpn-full-time?utm_source=github&utm_medium=lpn-jobs-list) | Carson City, NV |  | Dec 31 |
 | Humana | [Home Health Licensed Practical Nurse](https://nursingjobs.now/jobs/humana/home-health-licensed-practical-nurse?utm_source=github&utm_medium=lpn-jobs-list) | Reno, NV | $47,700-$87,600/yr | Dec 30 |

@@ -20,7 +20,6 @@ Every open job by city area, with pay and employers: [Philadelphia, PA](https://
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
 | Maxim Healthcare Services | [LPN Homecare - Pediatric - 12 Hour Overnights](https://nursingjobs.now/jobs/maxim-healthcare-services/lpn-homecare-pediatric-12-hour-overnights?utm_source=github&utm_medium=lpn-jobs-list) | Dundalk, MD | $38 /hr | Dec 28 |
-| UnitedHealth Group | [LPN - Licensed Practical Nurse](https://nursingjobs.now/jobs/unitedhealth-group/lpn-licensed-practical-nurse?utm_source=github&utm_medium=lpn-jobs-list) | Waldorf, MD |  | Dec 24 |
 | Maxim Healthcare Services | [LPN - Homecare - 1.1](https://nursingjobs.now/jobs/maxim-healthcare-services/lpn-homecare-1-1?utm_source=github&utm_medium=lpn-jobs-list) | Prince Frederick, MD | $26-$42/hr | Dec 23 |
 | Maxim Healthcare Services | [LPN - Homecare - Waldorf - 1.1](https://nursingjobs.now/jobs/maxim-healthcare-services/lpn-homecare-waldorf-1-1?utm_source=github&utm_medium=lpn-jobs-list) | Waldorf, MD | $35-$42/hr | Dec 23 |
 | Maxim Healthcare Services | [LPN Homecare - Part Time - Peds](https://nursingjobs.now/jobs/maxim-healthcare-services/lpn-homecare-part-time-peds?utm_source=github&utm_medium=lpn-jobs-list) | Elkton, MD | $38 /hr | Dec 16 |
@@ -60,6 +59,7 @@ Every open job by city area, with pay and employers: [Philadelphia, PA](https://
 | Complete Care at Heritage | [Licensed Practical Nurse LPN](https://nursingjobs.now/jobs/complete-care-at-heritage/licensed-practical-nurse-lpn?utm_source=github&utm_medium=lpn-jobs-list) | Baltimore, MD | $31-$37/hr | Dec 25 |
 | Limitlessli | [LPN](https://nursingjobs.now/jobs/limitlessli/lpn?utm_source=github&utm_medium=lpn-jobs-list) | Westminster, MD | $32hr-$35hr | Dec 24 |
 | Autumn Lake Healthcare at Overlea | [Licensed Practical Nurse (LPN)](https://nursingjobs.now/jobs/autumn-lake-healthcare-at-overlea/licensed-practical-nurse-lpn?utm_source=github&utm_medium=lpn-jobs-list) | Baltimore, MD | $32-$37/hr | Dec 24 |
+| UnitedHealth Group | [LPN - Licensed Practical Nurse](https://nursingjobs.now/jobs/unitedhealth-group/lpn-licensed-practical-nurse?utm_source=github&utm_medium=lpn-jobs-list) | Waldorf, MD |  | Dec 24 |
 | PrimeCare Medical | [Licensed Practical Nurse](https://nursingjobs.now/jobs/primecare-medical/licensed-practical-nurse?utm_source=github&utm_medium=lpn-jobs-list) | Oakland, Hagerstown and 3 more, MD |  | Dec 23 |
 | TLC Nursing Associates | [Per Diem Long Term Care Licensed Practical Nurse - Cambridge, MD](https://nursingjobs.now/jobs/tlc-nursing-associates/per-diem-long-term-care-licensed-practical-nurse-cambridge-md?utm_source=github&utm_medium=lpn-jobs-list) | Cambridge, MD | $53-$80/hr | Dec 23 |
 | TLC Nursing Associates | [Per Diem Long Term Care Licensed Practical Nurse - Essex, MD](https://nursingjobs.now/jobs/tlc-nursing-associates/per-diem-long-term-care-licensed-practical-nurse-essex-md?utm_source=github&utm_medium=lpn-jobs-list) | Essex, MD | $51/hr | Dec 23 |

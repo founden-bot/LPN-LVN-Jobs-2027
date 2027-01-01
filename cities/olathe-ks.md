@@ -1,11 +1,11 @@
 ---
 title: "LPN and LVN Jobs in Olathe, KS (2027)"
-description: "11 open LPN and LVN jobs in Olathe, Kansas, with the pay each posting states. Updated every day."
+description: "10 open LPN and LVN jobs in Olathe, Kansas, with the pay each posting states. Updated every day."
 ---
 
 # LPN and LVN Jobs in Olathe, KS (2027)
 
-**11 open LPN and LVN jobs in Olathe, KS, are on this list. Updated Jan 1, 2027.** It holds some of each state's jobs: [all of them in Kansas, with filters](https://nursingjobs.now/occupations/licensed-practical-nurse/kansas?utm_source=github&utm_medium=lpn-jobs-list).
+**10 open LPN and LVN jobs in Olathe, KS, are on this list. Updated Jan 1, 2027.** It holds some of each state's jobs: [all of them in Kansas, with filters](https://nursingjobs.now/occupations/licensed-practical-nurse/kansas?utm_source=github&utm_medium=lpn-jobs-list).
 
 "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
@@ -13,7 +13,6 @@ description: "11 open LPN and LVN jobs in Olathe, Kansas, with the pay each post
 
 | Employer | Job | Pay in the posting | Posted on |
 |---|---|---|---|
-| The University of Kansas Health System | [Ambulatory Clinic LPN/MA - Family Medicine](https://nursingjobs.now/jobs/the-university-of-kansas-health-system/ambulatory-clinic-lpn-ma-family-medicine?utm_source=github&utm_medium=lpn-jobs-list) |  | Dec 20 |
 | Sanford Health | [LPN or RN - FT Nights (Weekends) - Hoeger House - Post Acute Care](https://nursingjobs.now/jobs/sanford-health/lpn-or-rn-ft-nights-weekends-hoeger-house-post-acute-care?utm_source=github&utm_medium=lpn-jobs-list) | $26.00 - $48.00/hour | Dec 15 |
 | Sanford Health | [LPN - FT Nights - Good Samaritan - Long Term Care](https://nursingjobs.now/jobs/sanford-health/lpn-ft-nights-good-samaritan-long-term-care?utm_source=github&utm_medium=lpn-jobs-list) | $26.00 - $48.00/hour | Dec 7 |
 | Sanford Health | [LPN - (LTC) Part-time - Dayshift](https://nursingjobs.now/jobs/sanford-health/lpn-ltc-part-time-dayshift?utm_source=github&utm_medium=lpn-jobs-list) | $26.00 - $36.00/hour | Dec 3 |

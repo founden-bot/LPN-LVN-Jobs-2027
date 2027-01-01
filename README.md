@@ -2,7 +2,7 @@
 
 Open jobs for licensed practical nurses (LPN), called licensed vocational nurses (LVN) in Texas and California: nursing homes, clinics, hospitals, home health and private duty, by state, with the pay each posting states.
 
-**12,896 open LPN and LVN jobs in 50 states. Updated Jan 1, 2027.** This list holds 1,795 of them, 1,103 with the pay in the posting: open your state for its jobs.
+**12,896 open LPN and LVN jobs in 50 states. Updated Jan 1, 2027.** This list holds 1,747 of them, 1,066 with the pay in the posting: open your state for its jobs.
 
 [NursingJobs.Now](https://nursingjobs.now/?utm_source=github&utm_medium=lpn-jobs-list) reads the employers' own job sites every night, and this list follows once a day. A job leaves it when the employer takes it down.
 
@@ -32,7 +32,7 @@ Jump to: [by state](#by-state), [by city](#by-city), [by employer](#by-employer)
 Choose a first day of work. Confirm the onboarding deadline with the agency.
 
 - [Jan 1 to Jan 15, 2027](https://nursingjobs.now/nursing-jobs-by-start-date?type=travel&license=lpn&from=2027-01-01&to=2027-01-15&utm_campaign=license-starts&utm_source=github&utm_medium=lpn-jobs-list) · 49 contracts
-- [Jan 16 to Jan 31, 2027](https://nursingjobs.now/nursing-jobs-by-start-date?type=travel&license=lpn&from=2027-01-16&to=2027-01-31&utm_campaign=license-starts&utm_source=github&utm_medium=lpn-jobs-list) · 50 contracts
+- [Jan 16 to Jan 31, 2027](https://nursingjobs.now/nursing-jobs-by-start-date?type=travel&license=lpn&from=2027-01-16&to=2027-01-31&utm_campaign=license-starts&utm_source=github&utm_medium=lpn-jobs-list) · 46 contracts
 - [Feb 1 to Feb 15, 2027](https://nursingjobs.now/nursing-jobs-by-start-date?type=travel&license=lpn&from=2027-02-01&to=2027-02-15&utm_campaign=license-starts&utm_source=github&utm_medium=lpn-jobs-list) · 3 contracts
 
 ## Remote clinical AI projects
@@ -102,17 +102,19 @@ Pay is the middle half of the hourly pay in the state's postings: a quarter pay 
 
 ## By city
 
-[Oklahoma City, OK](cities/oklahoma-city-ok.md) (21), [Las Vegas, NV](cities/las-vegas-nv.md) (20), [Havre, MT](cities/havre-mt.md) (19), [Hattiesburg, MS](cities/hattiesburg-ms.md) (18), [Sioux Falls, SD](cities/sioux-falls-sd.md) (18), [Claremont, NH](cities/claremont-nh.md) (17), [Louisville, KY](cities/louisville-ky.md) (17), [Springfield, MO](cities/springfield-mo.md) (17), [St. Louis, MO](cities/st-louis-mo.md) (17), [Alexandria, LA](cities/alexandria-la.md) (16), [Asheville, NC](cities/asheville-nc.md) (15), [Bethel, AK](cities/bethel-ak.md) (15), [Wilkes-Barre, PA](cities/wilkes-barre-pa.md) (14), [Albuquerque, NM](cities/albuquerque-nm.md) (13), [Omaha, NE](cities/omaha-ne.md) (13), [Billings, MT](cities/billings-mt.md) (12), [Lakota, ND](cities/lakota-nd.md) (12), [Larimore, ND](cities/larimore-nd.md) (12), [San Antonio, TX](cities/san-antonio-tx.md) (12), [Coleman, TX](cities/coleman-tx.md) (11), [Denver, CO](cities/denver-co.md) (11), [Lacey, WA](cities/lacey-wa.md) (11), [Olathe, KS](cities/olathe-ks.md) (11), [Pasadena, CA](cities/pasadena-ca.md) (11), [Phoenix, AZ](cities/phoenix-az.md) (11), [Rapid City, SD](cities/rapid-city-sd.md) (11), [Salem, OR](cities/salem-or.md) (11), [Atlanta, GA](cities/atlanta-ga.md) (10), [Danville, PA](cities/danville-pa.md) (10), [Enterprise, AL](cities/enterprise-al.md) (10), [Fort Smith, AR](cities/fort-smith-ar.md) (10), [Newark, DE](cities/newark-de.md) (10), [Providence, RI](cities/providence-ri.md) (10), [Scranton, PA](cities/scranton-pa.md) (10), [Bennington, VT](cities/bennington-vt.md) (9), [Camden, ME](cities/camden-me.md) (9), [Clive, IA](cities/clive-ia.md) (9), [Dover, DE](cities/dover-de.md) (9), [Indianapolis, IN](cities/indianapolis-in.md) (9), [Nashville, TN](cities/nashville-tn.md) (9), [Petoskey, MI](cities/petoskey-mi.md) (9), [Duluth, GA](cities/duluth-ga.md) (8), [Florence, AL](cities/florence-al.md) (8), [Greensboro, NC](cities/greensboro-nc.md) (8), [Jacksonville, FL](cities/jacksonville-fl.md) (8), [Lincoln, NE](cities/lincoln-ne.md) (8), [Minneapolis, MN](cities/minneapolis-mn.md) (8), [Overland Park, KS](cities/overland-park-ks.md) (8), [Portland, ME](cities/portland-me.md) (8), [Rochester, NY](cities/rochester-ny.md) (8), [Soldotna, AK](cities/soldotna-ak.md) (8), [Warwick, RI](cities/warwick-ri.md) (8), [Aberdeen, SD](cities/aberdeen-sd.md) (7), [Appleton, WI](cities/appleton-wi.md) (7), [Augusta, GA](cities/augusta-ga.md) (7), [Bloomfield, NE](cities/bloomfield-ne.md) (7), [Boise, ID](cities/boise-id.md) (7), [Columbia, SC](cities/columbia-sc.md) (7), [Elizabethtown, KY](cities/elizabethtown-ky.md) (7), [Fargo, ND](cities/fargo-nd.md) (7)
+[Oklahoma City, OK](cities/oklahoma-city-ok.md) (21), [Las Vegas, NV](cities/las-vegas-nv.md) (20), [Havre, MT](cities/havre-mt.md) (19), [Hattiesburg, MS](cities/hattiesburg-ms.md) (18), [Sioux Falls, SD](cities/sioux-falls-sd.md) (18), [Claremont, NH](cities/claremont-nh.md) (17), [Louisville, KY](cities/louisville-ky.md) (17), [Springfield, MO](cities/springfield-mo.md) (17), [St. Louis, MO](cities/st-louis-mo.md) (17), [Alexandria, LA](cities/alexandria-la.md) (16), [Asheville, NC](cities/asheville-nc.md) (15), [Bethel, AK](cities/bethel-ak.md) (15), [Albuquerque, NM](cities/albuquerque-nm.md) (13), [Omaha, NE](cities/omaha-ne.md) (13), [Wilkes-Barre, PA](cities/wilkes-barre-pa.md) (13), [Billings, MT](cities/billings-mt.md) (12), [Lakota, ND](cities/lakota-nd.md) (12), [Larimore, ND](cities/larimore-nd.md) (12), [San Antonio, TX](cities/san-antonio-tx.md) (12), [Coleman, TX](cities/coleman-tx.md) (11), [Denver, CO](cities/denver-co.md) (11), [Lacey, WA](cities/lacey-wa.md) (11), [Pasadena, CA](cities/pasadena-ca.md) (11), [Phoenix, AZ](cities/phoenix-az.md) (11), [Rapid City, SD](cities/rapid-city-sd.md) (11), [Salem, OR](cities/salem-or.md) (11), [Atlanta, GA](cities/atlanta-ga.md) (10), [Danville, PA](cities/danville-pa.md) (10), [Enterprise, AL](cities/enterprise-al.md) (10), [Fort Smith, AR](cities/fort-smith-ar.md) (10), [Olathe, KS](cities/olathe-ks.md) (10), [Providence, RI](cities/providence-ri.md) (10), [Scranton, PA](cities/scranton-pa.md) (10), [Bennington, VT](cities/bennington-vt.md) (9), [Camden, ME](cities/camden-me.md) (9), [Clive, IA](cities/clive-ia.md) (9), [Indianapolis, IN](cities/indianapolis-in.md) (9), [Nashville, TN](cities/nashville-tn.md) (9), [Newark, DE](cities/newark-de.md) (9), [Petoskey, MI](cities/petoskey-mi.md) (9), [Duluth, GA](cities/duluth-ga.md) (8), [Florence, AL](cities/florence-al.md) (8), [Greensboro, NC](cities/greensboro-nc.md) (8), [Jacksonville, FL](cities/jacksonville-fl.md) (8), [Lincoln, NE](cities/lincoln-ne.md) (8), [Minneapolis, MN](cities/minneapolis-mn.md) (8), [Overland Park, KS](cities/overland-park-ks.md) (8), [Portland, ME](cities/portland-me.md) (8), [Soldotna, AK](cities/soldotna-ak.md) (8), [Warwick, RI](cities/warwick-ri.md) (8), [Aberdeen, SD](cities/aberdeen-sd.md) (7), [Augusta, GA](cities/augusta-ga.md) (7), [Bloomfield, NE](cities/bloomfield-ne.md) (7), [Boise, ID](cities/boise-id.md) (7), [Columbia, SC](cities/columbia-sc.md) (7), [Dover, DE](cities/dover-de.md) (7), [Elizabethtown, KY](cities/elizabethtown-ky.md) (7), [Fargo, ND](cities/fargo-nd.md) (7), [Fort Wayne, IN](cities/fort-wayne-in.md) (7), [Gillette, WY](cities/gillette-wy.md) (7)
 
-59 more cities have a page: each state's page names its own.
+56 more cities have a page: each state's page names its own.
 
 ## By employer
 
-[Maxim Healthcare Services](employers/maxim-healthcare-services.md) (246), [BAYADA Home Health Care](employers/bayada.md) (57), [Sanford Health](employers/sanford-health.md) (54), [Care Options for Kids](employers/care-options-for-kids.md) (46), [Mercy](employers/mercy.md) (42), [UnitedHealth Group](employers/unitedhealth-group.md) (40), [Nursa](employers/nursa.md) (38), [Concentric Healthcare Solutions](employers/concentric-healthcare-solutions.md) (31), [Cell Staff](employers/cell-staff.md) (30), [Geisinger](employers/geisinger.md) (30), [OneStaff Medical](employers/onestaff-medical.md) (28), [Supplemental Health Care](employers/supplemental-healthcare.md) (28), [Triage Staffing](employers/triage-staffing.md) (27), [Prime Time Healthcare](employers/prime-time-healthcare.md) (25), [ARMStaffing](employers/armstaffing.md) (18), [iDEAL Hire](employers/ideal-hire.md) (17), [American Traveler](employers/american-traveler.md) (16), [LifePoint Health](employers/lifepoint-health.md) (15), [Ventura MedStaff](employers/ventura-medstaff.md) (15), [Baptist Memorial Health Care](employers/baptist-memorial-health-care.md) (14), [Cross Country Healthcare](employers/cross-country-healthcare.md) (14), [Favorite Healthcare Staffing](employers/favorite-staffing.md) (14), [Kaiser Permanente](employers/kaiser-permanente.md) (14), [PACS Group](employers/pacs-group.md) (14), [Life Care Centers of America](employers/life-care-centers-of-america.md) (13), [TRS Healthcare](employers/trs-healthcare.md) (13), [Benchmark Senior Living](employers/benchmark-senior-living.md) (12), [Providence](employers/providence.md) (12), [Trustaff](employers/trustaff.md) (12), [Wayward Medical](employers/wayward.md) (12), [Avera Health](employers/avera-health.md) (11), [TLC Nursing Associates](employers/tlc-nursing-associates.md) (11), [Angels of Care Pediatric Home Health](employers/angels-of-care-pediatric-home-health.md) (10), [Rochester Regional Health](employers/rochester-regional-health.md) (10), [Tact Medical Staffing](employers/tact-medical-staffing.md) (10), [Malone Healthcare](employers/malone-healthcare.md) (9), [ThedaCare](employers/thedacare.md) (9), [Brookdale Senior Living](employers/brookdale-senior-living.md) (8), [CHS (Community Health Systems)](employers/chs-community-health-systems.md) (8), [Pulse Healthcare Services](employers/pulse-healthcare-services.md) (8), [Sevita](employers/sevita.md) (8), [University Health System - San Antonio](employers/university-health-system-san-antonio.md) (8), [Wellspring One](employers/wellspring-one.md) (8), [Acadia Healthcare](employers/acadia-healthcare.md) (7), [AMN Healthcare](employers/amn-healthcare.md) (7), [Cone Health](employers/cone-health.md) (7), [Health Advocates Network](employers/health-advocates-network.md) (7), [Mayo Clinic](employers/mayo-clinic.md) (7), [Openwork Health](employers/openwork-health.md) (7), [Wallick Communities](employers/wallick-communities.md) (7), [Amare Medical Network](employers/amare-medical-network.md) (6), [Angels Care Home Health](employers/angels-care-home-health.md) (6), [Convergence Medical Staffing](employers/convergence-medical-staffing.md) (6), [Humana](employers/humana.md) (6), [TotalMed](employers/totalmed.md) (6), [Ascension](employers/ascension.md) (5), [Clear Choice Resources](employers/clear-choice-resources.md) (5), [FMOL Health](employers/fmol-health.md) (5), [Phoenix Home Care and Hospice](employers/phoenix-home-care-and-hospice.md) (5), [Sunrise Senior Living](employers/sunrise-senior-living.md) (5), [VitalCaring](employers/vitalcaring.md) (5)
+[Maxim Healthcare Services](employers/maxim-healthcare-services.md) (245), [Sanford Health](employers/sanford-health.md) (54), [Care Options for Kids](employers/care-options-for-kids.md) (46), [Mercy](employers/mercy.md) (42), [UnitedHealth Group](employers/unitedhealth-group.md) (40), [Nursa](employers/nursa.md) (38), [Concentric Healthcare Solutions](employers/concentric-healthcare-solutions.md) (31), [Cell Staff](employers/cell-staff.md) (30), [Geisinger](employers/geisinger.md) (30), [OneStaff Medical](employers/onestaff-medical.md) (28), [Supplemental Health Care](employers/supplemental-healthcare.md) (28), [Triage Staffing](employers/triage-staffing.md) (27), [Prime Time Healthcare](employers/prime-time-healthcare.md) (25), [BAYADA Home Health Care](employers/bayada.md) (19), [ARMStaffing](employers/armstaffing.md) (18), [iDEAL Hire](employers/ideal-hire.md) (17), [American Traveler](employers/american-traveler.md) (16), [LifePoint Health](employers/lifepoint-health.md) (15), [Ventura MedStaff](employers/ventura-medstaff.md) (15), [Baptist Memorial Health Care](employers/baptist-memorial-health-care.md) (14), [Cross Country Healthcare](employers/cross-country-healthcare.md) (14), [Favorite Healthcare Staffing](employers/favorite-staffing.md) (14), [Kaiser Permanente](employers/kaiser-permanente.md) (14), [PACS Group](employers/pacs-group.md) (14), [Life Care Centers of America](employers/life-care-centers-of-america.md) (13), [TRS Healthcare](employers/trs-healthcare.md) (13), [Benchmark Senior Living](employers/benchmark-senior-living.md) (12), [Providence](employers/providence.md) (12), [Trustaff](employers/trustaff.md) (12), [Wayward Medical](employers/wayward.md) (12), [TLC Nursing Associates](employers/tlc-nursing-associates.md) (11), [Angels of Care Pediatric Home Health](employers/angels-of-care-pediatric-home-health.md) (10), [Avera Health](employers/avera-health.md) (10), [Tact Medical Staffing](employers/tact-medical-staffing.md) (10), [Malone Healthcare](employers/malone-healthcare.md) (9), [Brookdale Senior Living](employers/brookdale-senior-living.md) (8), [CHS (Community Health Systems)](employers/chs-community-health-systems.md) (8), [Pulse Healthcare Services](employers/pulse-healthcare-services.md) (8), [Rochester Regional Health](employers/rochester-regional-health.md) (8), [Sevita](employers/sevita.md) (8), [University Health System - San Antonio](employers/university-health-system-san-antonio.md) (8), [Wellspring One](employers/wellspring-one.md) (8), [Acadia Healthcare](employers/acadia-healthcare.md) (7), [AMN Healthcare](employers/amn-healthcare.md) (7), [Cone Health](employers/cone-health.md) (7), [Health Advocates Network](employers/health-advocates-network.md) (7), [Mayo Clinic](employers/mayo-clinic.md) (7), [Openwork Health](employers/openwork-health.md) (7), [Wallick Communities](employers/wallick-communities.md) (7), [Amare Medical Network](employers/amare-medical-network.md) (6), [Angels Care Home Health](employers/angels-care-home-health.md) (6), [Convergence Medical Staffing](employers/convergence-medical-staffing.md) (6), [Humana](employers/humana.md) (6), [TotalMed](employers/totalmed.md) (6), [Ascension](employers/ascension.md) (5), [Clear Choice Resources](employers/clear-choice-resources.md) (5), [FMOL Health](employers/fmol-health.md) (5), [Phoenix Home Care and Hospice](employers/phoenix-home-care-and-hospice.md) (5), [Sunrise Senior Living](employers/sunrise-senior-living.md) (5), [VitalCaring](employers/vitalcaring.md) (5)
 
 ## Before you apply
 
 - [What LPNs and LVNs earn, state by state](https://nursingjobs.now/salaries/licensed-practical-nurse?utm_source=github&utm_medium=lpn-jobs-list)
+- [2027 LPN travel pay, hospital wages and bonuses](https://nursingjobs.now/2027/lpn-travel-and-staff-pay-2027?utm_source=github&utm_medium=lpn-jobs-list)
+- [Travel contract or staff job: what each pays](https://nursingjobs.now/travel-or-staff?utm_source=github&utm_medium=lpn-jobs-list)
 - [Hospitals that hire LPNs](https://nursingjobs.now/hospitals-hiring-lpns?utm_source=github&utm_medium=lpn-jobs-list)
 - [Agencies with travel contracts for LPNs](https://nursingjobs.now/lpn-travel-agencies?utm_source=github&utm_medium=lpn-jobs-list)
 - [Free NCLEX-PN practice test, every answer explained](https://nursingjobs.now/nclex-pn-practice-test?utm_source=github&utm_medium=lpn-jobs-list)
@@ -128,6 +130,7 @@ Pay is the middle half of the hourly pay in the state's postings: a quarter pay 
 - [Travel Nurse Jobs by State](https://github.com/founden-bot/Travel-Nurse-Jobs-2027)
 - [Per Diem and PRN Nurse Jobs by State](https://github.com/founden-bot/Per-Diem-PRN-Nurse-Jobs-2027)
 - [CNA and Patient Care Technician Jobs by State](https://github.com/founden-bot/CNA-and-Patient-Care-Tech-Jobs-2027)
+- [Travel vs. staff hospital wages across all 5 licenses (RN, LPN, NP, CRNA, CNA)](https://github.com/founden-bot/Travel-to-Staff-Nurse-Jobs-2027)
 - [Nurse sign-on bonuses, with the amount and how long you must stay](https://github.com/founden-bot/Nurse-Sign-On-Bonuses-by-State-2027)
 - [New grad nurse jobs and residencies](https://github.com/founden-bot/2027-New-Grad-Nurse-Jobs)
 - [Nurse externships and student nurse jobs](https://github.com/founden-bot/Summer-2027-Nurse-Externships)
@@ -168,10 +171,10 @@ A few from every state, first the ones whose page takes you straight to the appl
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| CVS Health | [Licensed Practical Nurse (LPN)](https://nursingjobs.now/jobs/cvs-health/licensed-practical-nurse-lpn?utm_source=github&utm_medium=lpn-jobs-list) | Tucson, AZ | $21.10-$58.40/hr | Dec 31 |
 | Maxim Healthcare Services | [LPN Homecare](https://nursingjobs.now/jobs/maxim-healthcare-services/lpn-homecare?utm_source=github&utm_medium=lpn-jobs-list) | Tucson, Glendale and 1 more, AZ |  | Dec 31 |
 | UnitedHealth Group | [Licensed Practical Nurse](https://nursingjobs.now/jobs/unitedhealth-group/licensed-practical-nurse?utm_source=github&utm_medium=lpn-jobs-list) | Phoenix, AZ |  | Dec 31 |
 | Life Care Centers of America | [LPN Licensed Practical Nurse](https://nursingjobs.now/jobs/life-care-centers-of-america/lpn-licensed-practical-nurse?utm_source=github&utm_medium=lpn-jobs-list) | Mesa, Globe and 5 more, AZ |  | Dec 30 |
+| Encompass Health | [LPN/LVN](https://nursingjobs.now/jobs/encompass-health/lpn-lvn?utm_source=github&utm_medium=lpn-jobs-list) | Mesa, Tucson and 1 more, AZ |  | Dec 28 |
 | The Goodman Group | [Licensed Practical Nurse (LPN) Night Shift](https://nursingjobs.now/jobs/the-goodman-group/licensed-practical-nurse-lpn-night-shift?utm_source=github&utm_medium=lpn-jobs-list) | Flagstaff, AZ |  | Jan 1 |
 | Brookdale Senior Living | [LPN](https://nursingjobs.now/jobs/brookdale-senior-living/lpn?utm_source=github&utm_medium=lpn-jobs-list) | Tucson, AZ |  | Dec 31 |
 
@@ -180,11 +183,11 @@ A few from every state, first the ones whose page takes you straight to the appl
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
 | Mercy | [LPN - Med 3 (Nights)](https://nursingjobs.now/jobs/mercy/lpn-med-3-nights?utm_source=github&utm_medium=lpn-jobs-list) | Fort Smith, AR |  | Dec 31 |
-| UnitedHealth Group | [LPN](https://nursingjobs.now/jobs/unitedhealth-group/lpn?utm_source=github&utm_medium=lpn-jobs-list) | Springdale, AR | $22.39-$38/hr | Dec 29 |
 | Baptist Memorial Health Care | [LPN](https://nursingjobs.now/jobs/baptist-memorial-health-care/lpn?utm_source=github&utm_medium=lpn-jobs-list) | Paragould, AR |  | Dec 22 |
 | LifePoint Health | [Licensed Practical Nurse (LPN - LVN) - Rehabilitation](https://nursingjobs.now/jobs/lifepoint-health/licensed-practical-nurse-lpn-lvn-rehabilitation?utm_source=github&utm_medium=lpn-jobs-list) | Rogers, AR |  | Dec 31 |
 | Brookdale Senior Living | [LPN or LVN](https://nursingjobs.now/jobs/brookdale-senior-living/lpn-or-lvn?utm_source=github&utm_medium=lpn-jobs-list) | Little Rock, AR |  | Dec 31 |
 | White River Health | [Licensed Practical Nurse-Clinic](https://nursingjobs.now/jobs/white-river-health/licensed-practical-nurse-clinic?utm_source=github&utm_medium=lpn-jobs-list) | Batesville, AR |  | Dec 31 |
+| Carpenter Health Network | [Licensed Practical Nurse (LPN)](https://nursingjobs.now/jobs/carpenter-health-network/licensed-practical-nurse-lpn?utm_source=github&utm_medium=lpn-jobs-list) | Little Rock, Fayetteville and 1 more, AR |  | Dec 31 |
 
 ### California
 
@@ -192,10 +195,10 @@ A few from every state, first the ones whose page takes you straight to the appl
 |---|---|---|---|---|
 | Maxim Healthcare Services | [LVN Novice Nurse](https://nursingjobs.now/jobs/maxim-healthcare-services/lvn-novice-nurse?utm_source=github&utm_medium=lpn-jobs-list) | Simi Valley, CA | $28 - $30 / per hour | Dec 31 |
 | Providence | [LPN LVN](https://nursingjobs.now/jobs/providence/lpn-lvn?utm_source=github&utm_medium=lpn-jobs-list) | Los Angeles and Valencia, CA | $23.84-$49.84/hr | Dec 28 |
-| CVS Health | [Licensed Vocational Nurse (LVN)](https://nursingjobs.now/jobs/cvs-health/licensed-vocational-nurse-lvn?utm_source=github&utm_medium=lpn-jobs-list) | Rancho Bernardo and El Cajon, CA | $22.40-$48.67/hr | Dec 8 |
 | Crestwood Behavioral Health | [LVN / LPT / RN](https://nursingjobs.now/jobs/crestwood-behavioral-health/lvn-lpt-rn?utm_source=github&utm_medium=lpn-jobs-list) | Chula Vista, CA | $35 - $40/hour | Dec 31 |
 | Loma Linda University Health | [LVN-Peds](https://nursingjobs.now/jobs/loma-linda-university-health/lvn-peds?utm_source=github&utm_medium=lpn-jobs-list) | Loma Linda, CA | $27.78-$37.37/hr | Dec 31 |
 | Sevita | [Licensed Vocational Nurse](https://nursingjobs.now/jobs/sevita/licensed-vocational-nurse?utm_source=github&utm_medium=lpn-jobs-list) | Oak Hills, San Jose and 5 more, CA |  | Dec 31 |
+| PIH Health | [Licensed Vocational Nurse (LVN), Nursing Administration, Float Pool, Part time, 8am-6:30pm](https://nursingjobs.now/jobs/pih-health/licensed-vocational-nurse-lvn-nursing-administration-float-pool-part-time-8am-6-30pm?utm_source=github&utm_medium=lpn-jobs-list) | Whittier, CA |  | Dec 31 |
 
 ### Colorado
 
@@ -224,11 +227,11 @@ A few from every state, first the ones whose page takes you straight to the appl
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
 | Care Options for Kids | [Licensed Practical Nurse (LPN)](https://nursingjobs.now/jobs/care-options-for-kids/licensed-practical-nurse-lpn?utm_source=github&utm_medium=lpn-jobs-list) | Smyrna, DE |  | Dec 31 |
-| BAYADA Home Health Care | [LPN - Pediatric Home Care](https://nursingjobs.now/jobs/bayada/lpn-pediatric-home-care?utm_source=github&utm_medium=lpn-jobs-list) | Dover, DE | $28-$40/hr | Dec 28 |
 | UnitedHealth Group | [Licensed Practical Nurse - PT Eastern Sussex County](https://nursingjobs.now/jobs/unitedhealth-group/licensed-practical-nurse-pt-eastern-sussex-county?utm_source=github&utm_medium=lpn-jobs-list) | Georgetown, DE | $24.87 - $37.31 hourly | Dec 9 |
 | Brookdale Senior Living | [LPN](https://nursingjobs.now/jobs/brookdale-senior-living/lpn?utm_source=github&utm_medium=lpn-jobs-list) | Dover, DE |  | Dec 31 |
 | Saber Health Group | [Licensed Practical Charge Nurse (LPN)](https://nursingjobs.now/jobs/saber-health-group/licensed-practical-charge-nurse-lpn?utm_source=github&utm_medium=lpn-jobs-list) | New Castle, DE |  | Dec 31 |
 | HarborChase | [Licensed Practical Nurse](https://nursingjobs.now/jobs/harborchase/licensed-practical-nurse?utm_source=github&utm_medium=lpn-jobs-list) | Wilmington, DE |  | Dec 30 |
+| VitalCore Health Strategies | [Licensed Practical Nurse (LPN)](https://nursingjobs.now/jobs/vitalcore-health-strategies/licensed-practical-nurse-lpn?utm_source=github&utm_medium=lpn-jobs-list) | Georgetown, DE |  | Dec 30 |
 
 ### Florida
 
@@ -237,9 +240,9 @@ A few from every state, first the ones whose page takes you straight to the appl
 | Care Options for Kids | [Licensed Practical Nurse (LPN)](https://nursingjobs.now/jobs/care-options-for-kids/licensed-practical-nurse-lpn?utm_source=github&utm_medium=lpn-jobs-list) | Venice, Fort Myers and 18 more, FL |  | Dec 31 |
 | Maxim Healthcare Services | [LPN 1.1 Homecare](https://nursingjobs.now/jobs/maxim-healthcare-services/lpn-1-1-homecare?utm_source=github&utm_medium=lpn-jobs-list) | Middleburg, FL |  | Dec 31 |
 | UnitedHealth Group | [Licensed Practical Nurse](https://nursingjobs.now/jobs/unitedhealth-group/licensed-practical-nurse?utm_source=github&utm_medium=lpn-jobs-list) | Kissimmee, Port Charlotte and 3 more, FL |  | Dec 31 |
-| CVS Health | [LVN / LPN](https://nursingjobs.now/jobs/cvs-health/lvn-lpn?utm_source=github&utm_medium=lpn-jobs-list) | Tampa and Lutz, FL | $22.40 - $48.67/hour | Dec 24 |
 | Sevita | [Licensed Practical Nurse](https://nursingjobs.now/jobs/sevita/licensed-practical-nurse?utm_source=github&utm_medium=lpn-jobs-list) | Lecanto, Jacksonville and 10 more, FL |  | Dec 23 |
 | VitalCaring | [Licensed Practical Nurse, LPN - Home Health](https://nursingjobs.now/jobs/vitalcaring/licensed-practical-nurse-lpn-home-health?utm_source=github&utm_medium=lpn-jobs-list) | Tampa and Orlando, FL |  | Oct 29 |
+| Brookdale Senior Living | [LPN](https://nursingjobs.now/jobs/brookdale-senior-living/lpn?utm_source=github&utm_medium=lpn-jobs-list) | Boynton Beach, FL |  | Dec 31 |
 
 ### Georgia
 
@@ -268,11 +271,11 @@ A few from every state, first the ones whose page takes you straight to the appl
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
 | Life Care Centers of America | [LPN Licensed Practical Nurse](https://nursingjobs.now/jobs/life-care-centers-of-america/lpn-licensed-practical-nurse?utm_source=github&utm_medium=lpn-jobs-list) | Twin Falls, Boise and 4 more, ID |  | Dec 30 |
+| Heritage Health | [Licensed Practical Nurse /$7,500 Bonus/ Pediatrics](https://nursingjobs.now/jobs/heritage-health/licensed-practical-nurse-7-500-bonus-pediatrics?utm_source=github&utm_medium=lpn-jobs-list) | Hayden, ID | $30.79-$43.82/hr | Dec 17 |
 | PACS Group | [LPN](https://nursingjobs.now/jobs/pacs-group/lpn?utm_source=github&utm_medium=lpn-jobs-list) | Nampa, ID |  | Dec 31 |
 | North Canyon Medical Center | [LPN/RN / Part-Time](https://nursingjobs.now/jobs/north-canyon-medical-center/lpn-rn-part-time?utm_source=github&utm_medium=lpn-jobs-list) | Gooding, ID |  | Dec 30 |
 | DaVita | [Licensed Practical Nurse](https://nursingjobs.now/jobs/davita/licensed-practical-nurse?utm_source=github&utm_medium=lpn-jobs-list) | Boise, ID |  | Dec 30 |
 | Kootenai Health | [Medical Assistant, Certified (CMA) or Licensed Practical Nurse (LPN)](https://nursingjobs.now/jobs/kootenai-health/medical-assistant-certified-cma-or-licensed-practical-nurse-lpn?utm_source=github&utm_medium=lpn-jobs-list) | Coeur d'Alene, ID |  | Dec 29 |
-| Symbii Home Health | [Licensed Practical Nurse (LPN) Weekends PRN/Part Time / Symbii Home Health & Hospice / Pocatello, ID](https://nursingjobs.now/jobs/symbii-home-health/licensed-practical-nurse-lpn-weekends-prn-part-time-symbii-home-health-hospice-pocatello?utm_source=github&utm_medium=lpn-jobs-list) | Chubbuck, ID |  | Dec 29 |
 
 ### Illinois
 
@@ -313,10 +316,10 @@ A few from every state, first the ones whose page takes you straight to the appl
 |---|---|---|---|---|
 | Maxim Healthcare Services | [LPN Homecare](https://nursingjobs.now/jobs/maxim-healthcare-services/lpn-homecare?utm_source=github&utm_medium=lpn-jobs-list) | Topeka, Junction City and 5 more, KS |  | Dec 31 |
 | Sevita | [Licensed Practical Nurse](https://nursingjobs.now/jobs/sevita/licensed-practical-nurse?utm_source=github&utm_medium=lpn-jobs-list) | Liberal, Garden City and 2 more, KS |  | Dec 23 |
-| The University of Kansas Health System | [Ambulatory Clinic LPN/MA - Family Medicine](https://nursingjobs.now/jobs/the-university-of-kansas-health-system/ambulatory-clinic-lpn-ma-family-medicine?utm_source=github&utm_medium=lpn-jobs-list) | Kansas City and Olathe, KS |  | Dec 20 |
 | Sanford Health | [LPN or RN - FT Nights (Weekends) - Hoeger House - Post Acute Care](https://nursingjobs.now/jobs/sanford-health/lpn-or-rn-ft-nights-weekends-hoeger-house-post-acute-care?utm_source=github&utm_medium=lpn-jobs-list) | Olathe, KS | $26.00 - $48.00/hour | Dec 15 |
 | UnitedHealth Group | [Licensed Practical Nurse $5,000 Sign on Bonus](https://nursingjobs.now/jobs/unitedhealth-group/licensed-practical-nurse-5-000-sign-on-bonus?utm_source=github&utm_medium=lpn-jobs-list) | Overland Park, KS | $23.63 - $35.45 hourly | Dec 14 |
 | Arista Recovery | [Licensed Practical Nurse (LPN) / $7,500 Sign-On Bonus](https://nursingjobs.now/jobs/arista-recovery/licensed-practical-nurse-lpn-7-500-sign-on-bonus?utm_source=github&utm_medium=lpn-jobs-list) | Paola, KS | $29-$34/hr | Nov 19 |
+| Presbyterian Manors of Mid-America | [Licensed Practical Nurse (LPN) PT DAYS](https://nursingjobs.now/jobs/presbyterian-manors-of-mid-america/licensed-practical-nurse-lpn-pt-days?utm_source=github&utm_medium=lpn-jobs-list) | Lawrence and Wichita, KS | $26-$28/hr | Dec 31 |
 
 ### Kentucky
 
@@ -356,11 +359,11 @@ A few from every state, first the ones whose page takes you straight to the appl
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
 | Maxim Healthcare Services | [LPN Homecare - Pediatric - 12 Hour Overnights](https://nursingjobs.now/jobs/maxim-healthcare-services/lpn-homecare-pediatric-12-hour-overnights?utm_source=github&utm_medium=lpn-jobs-list) | Dundalk, MD | $38 /hr | Dec 28 |
-| UnitedHealth Group | [LPN - Licensed Practical Nurse](https://nursingjobs.now/jobs/unitedhealth-group/lpn-licensed-practical-nurse?utm_source=github&utm_medium=lpn-jobs-list) | Waldorf, MD |  | Dec 24 |
 | Brookdale Senior Living | [LPN](https://nursingjobs.now/jobs/brookdale-senior-living/lpn?utm_source=github&utm_medium=lpn-jobs-list) | Hagerstown, MD |  | Dec 31 |
 | Recovery Centers of America | [Licensed Practical Nurse](https://nursingjobs.now/jobs/recovery-centers-of-america/licensed-practical-nurse?utm_source=github&utm_medium=lpn-jobs-list) | Waldorf, MD |  | Dec 31 |
 | Sunrise Senior Living | [Lpn Lvn](https://nursingjobs.now/jobs/sunrise-senior-living/lpn-lvn?utm_source=github&utm_medium=lpn-jobs-list) | Silver Spring, MD |  | Dec 31 |
 | PrimeCare Medical | [Licensed Practical Nurse (LPN)](https://nursingjobs.now/jobs/primecare-medical/licensed-practical-nurse-lpn?utm_source=github&utm_medium=lpn-jobs-list) | Chestertown, MD |  | Dec 30 |
+| Humana | [Home Health Licensed Practical Nurse](https://nursingjobs.now/jobs/humana/home-health-licensed-practical-nurse?utm_source=github&utm_medium=lpn-jobs-list) | Columbia and Silver Spring, MD | $47,700-$87,600/yr | Dec 30 |
 
 ### Massachusetts
 
@@ -388,21 +391,21 @@ A few from every state, first the ones whose page takes you straight to the appl
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| CVS Health | [Licensed Practical Nurse (LPN)](https://nursingjobs.now/jobs/cvs-health/licensed-practical-nurse-lpn?utm_source=github&utm_medium=lpn-jobs-list) | Richfield, Lakeville and 2 more, MN | $21.10-$58.40/hr | Dec 31 |
 | Maxim Healthcare Services | [In-Home Nurse (LPN)](https://nursingjobs.now/jobs/maxim-healthcare-services/in-home-nurse-lpn?utm_source=github&utm_medium=lpn-jobs-list) | Farmington, MN | $32-$45/hr | Dec 24 |
 | Sevita | [Licensed Practical Nurse](https://nursingjobs.now/jobs/sevita/licensed-practical-nurse?utm_source=github&utm_medium=lpn-jobs-list) | Rochester, North Branch and 2 more, MN |  | Dec 23 |
 | Mayo Clinic | [Licensed Practical Nurse - Ambulatory Float Staff - LPN](https://nursingjobs.now/jobs/mayo-clinic/licensed-practical-nurse-ambulatory-float-staff-lpn?utm_source=github&utm_medium=lpn-jobs-list) | Rochester, MN | $25.21-$36.82/hr | Dec 16 |
 | Sanford Health | [LPN - Licensed Practical Nurse - FT Days - Woodland](https://nursingjobs.now/jobs/sanford-health/lpn-licensed-practical-nurse-ft-days-woodland?utm_source=github&utm_medium=lpn-jobs-list) | Brainerd, MN | $29.00 - $36.00/hour | Dec 16 |
 | Avera Health | [Licensed Practical Nurse (LPN) / Clinic](https://nursingjobs.now/jobs/avera-health/licensed-practical-nurse-lpn-clinic?utm_source=github&utm_medium=lpn-jobs-list) | Marshall, MN | $23.09-$33.28 per hour | Nov 30 |
+| Cassia | [Licensed Practical Nurse LPN 5000 Bonus](https://nursingjobs.now/jobs/cassia/licensed-practical-nurse-lpn-5000-bonus?utm_source=github&utm_medium=lpn-jobs-list) | Dassel, Buffalo and 1 more, MN |  | Jan 1 |
 
 ### Mississippi
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| UnitedHealth Group | [Licensed Practical Nurse](https://nursingjobs.now/jobs/unitedhealth-group/licensed-practical-nurse?utm_source=github&utm_medium=lpn-jobs-list) | Wiggins, MS |  | Dec 31 |
 | Baptist Memorial Health Care | [LPN-Expanded II - Med/Surg 6T](https://nursingjobs.now/jobs/baptist-memorial-health-care/lpn-expanded-ii-med-surg-6t?utm_source=github&utm_medium=lpn-jobs-list) | Southaven, MS |  | Dec 14 |
 | Brookdale Senior Living | [LPN or LVN](https://nursingjobs.now/jobs/brookdale-senior-living/lpn-or-lvn?utm_source=github&utm_medium=lpn-jobs-list) | Hattiesburg, MS |  | Dec 31 |
 | Valor Healthcare | [Telehealth Tech/LPN](https://nursingjobs.now/jobs/valor-healthcare/telehealth-tech-lpn?utm_source=github&utm_medium=lpn-jobs-list) | McComb, MS |  | Dec 31 |
+| UnitedHealth Group | [Licensed Practical Nurse](https://nursingjobs.now/jobs/unitedhealth-group/licensed-practical-nurse?utm_source=github&utm_medium=lpn-jobs-list) | Wiggins, MS |  | Dec 31 |
 | VitalCore Health Strategies | [Licensed Practical Nurse (LPN)](https://nursingjobs.now/jobs/vitalcore-health-strategies/licensed-practical-nurse-lpn?utm_source=github&utm_medium=lpn-jobs-list) | North Leaksville, Parchman and 4 more, MS |  | Dec 30 |
 | FMOL Health | [Licensed Practical Nurse - Multispecialty Clinic](https://nursingjobs.now/jobs/fmol-health/licensed-practical-nurse-multispecialty-clinic?utm_source=github&utm_medium=lpn-jobs-list) | Jackson, MS |  | Dec 30 |
 
@@ -432,7 +435,7 @@ A few from every state, first the ones whose page takes you straight to the appl
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| Maxim Healthcare Services | [LPN Homecare](https://nursingjobs.now/jobs/maxim-healthcare-services/lpn-homecare?utm_source=github&utm_medium=lpn-jobs-list) | Omaha, NE |  | Dec 31 |
+| Maxim Healthcare Services | [LPN Homecare - $34/hr](https://nursingjobs.now/jobs/maxim-healthcare-services/lpn-homecare-34-hr?utm_source=github&utm_medium=lpn-jobs-list) | Lincoln, NE |  | Dec 29 |
 | Sanford Health | [LPN - Licensed Practical Nurse - FT - (Straight Nights)](https://nursingjobs.now/jobs/sanford-health/lpn-licensed-practical-nurse-ft-straight-nights?utm_source=github&utm_medium=lpn-jobs-list) | Beatrice and Bloomfield, NE | $24.00 - $36.00/hour | Dec 18 |
 | Sidney Regional Medical Center | [LPN or RN Specialty Clinic](https://nursingjobs.now/jobs/sidney-regional-medical-center/lpn-or-rn-specialty-clinic?utm_source=github&utm_medium=lpn-jobs-list) | Sidney, NE |  | Nov 5 |
 | Vetter Senior Living | [LPN/RN - Make Nursing Meaningful Again!](https://nursingjobs.now/jobs/vetter-senior-living/lpn-rn-make-nursing-meaningful-again?utm_source=github&utm_medium=lpn-jobs-list) | Wahoo and Seward, NE |  | Dec 31 |
@@ -443,34 +446,34 @@ A few from every state, first the ones whose page takes you straight to the appl
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| CVS Health | [Licensed Practical Nurse (LPN)](https://nursingjobs.now/jobs/cvs-health/licensed-practical-nurse-lpn?utm_source=github&utm_medium=lpn-jobs-list) | Henderson, NV | $21.10-$58.40/hr | Dec 31 |
 | Life Care Centers of America | [LPN Licensed Practical Nurse](https://nursingjobs.now/jobs/life-care-centers-of-america/lpn-licensed-practical-nurse?utm_source=github&utm_medium=lpn-jobs-list) | Reno, NV |  | Dec 30 |
 | Maxim Healthcare Services | [Home Health, Fallon LPN](https://nursingjobs.now/jobs/maxim-healthcare-services/home-health-fallon-lpn?utm_source=github&utm_medium=lpn-jobs-list) | Reno, NV | $30 - $35/hour | Dec 8 |
 | Care Options for Kids | [Pediatric Licensed Practical Nurse (LPN)](https://nursingjobs.now/jobs/care-options-for-kids/pediatric-licensed-practical-nurse-lpn?utm_source=github&utm_medium=lpn-jobs-list) | Cold Creek, NV |  | Dec 31 |
 | Carson Tahoe Health | [Licensed Practical Nurse Float Pool](https://nursingjobs.now/jobs/carson-tahoe-health/licensed-practical-nurse-float-pool?utm_source=github&utm_medium=lpn-jobs-list) | Carson City, NV |  | Dec 31 |
+| CVS Health | [Licensed Practical Nurse (LPN)](https://nursingjobs.now/jobs/cvs-health/licensed-practical-nurse-lpn?utm_source=github&utm_medium=lpn-jobs-list) | Henderson, NV | $21.10-$58.40/hr | Dec 31 |
 | PACS Group | [LPN](https://nursingjobs.now/jobs/pacs-group/lpn?utm_source=github&utm_medium=lpn-jobs-list) | Carson City, NV |  | Dec 31 |
 
 ### New Hampshire
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| BAYADA Home Health Care | [Licensed Practical Nurse- Home Health](https://nursingjobs.now/jobs/bayada/licensed-practical-nurse-home-health?utm_source=github&utm_medium=lpn-jobs-list) | Manchester, NH |  | Dec 23 |
-| Sevita | [Licensed Practical Nurse](https://nursingjobs.now/jobs/sevita/licensed-practical-nurse?utm_source=github&utm_medium=lpn-jobs-list) | Chichester, NH |  | Dec 23 |
 | PrimeCare Medical | [Licensed Practical Nurse (LPN)](https://nursingjobs.now/jobs/primecare-medical/licensed-practical-nurse-lpn?utm_source=github&utm_medium=lpn-jobs-list) | Boscawen, Manchester and 3 more, NH |  | Dec 30 |
 | Benchmark Senior Living | [LPN Licensed Practical Nurse Full Time](https://nursingjobs.now/jobs/benchmark-senior-living/lpn-licensed-practical-nurse-full-time?utm_source=github&utm_medium=lpn-jobs-list) | Salem and Bedford, NH |  | Dec 30 |
 | Beth Israel Lahey Health | [Core Cardiology - LPN](https://nursingjobs.now/jobs/beth-israel-lahey-health/core-cardiology-lpn?utm_source=github&utm_medium=lpn-jobs-list) | Portsmouth, NH | $26.13 - $39.09/hour | Dec 30 |
 | ConvenientMD | [Licensed Practical Nurse (LPN) - Urgent Care](https://nursingjobs.now/jobs/convenientmd/licensed-practical-nurse-lpn-urgent-care?utm_source=github&utm_medium=lpn-jobs-list) | Bedford, Manchester and 8 more, NH |  | Dec 29 |
+| SolutionHealth | [Licensed Practical Nurse LPN - Medicine Pediatrics of Nashua - Full Time](https://nursingjobs.now/jobs/solutionhealth/licensed-practical-nurse-lpn-medicine-pediatrics-of-nashua-full-time?utm_source=github&utm_medium=lpn-jobs-list) | Nashua, NH |  | Dec 28 |
+| TotalMed | [Travel LPN - Long-Term Care (LTC)](https://nursingjobs.now/jobs/totalmed/travel-lpn-long-term-care-ltc?utm_source=github&utm_medium=lpn-jobs-list) | Unity, NH | $718-$2,221/wk | Jan 1 |
 
 ### New Jersey
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| BAYADA Home Health Care | [Licensed Practical Nurse - 1:1 Home Care](https://nursingjobs.now/jobs/bayada/licensed-practical-nurse-1-1-home-care?utm_source=github&utm_medium=lpn-jobs-list) | Piscataway Township and Englishtown, NJ | $32-$35/hr | Dec 31 |
 | Care Options for Kids | [Licensed Practical Nurse (LPN)](https://nursingjobs.now/jobs/care-options-for-kids/licensed-practical-nurse-lpn?utm_source=github&utm_medium=lpn-jobs-list) | West New York, Manchester Township and 23 more, NJ |  | Dec 31 |
 | Sunrise Senior Living | [LPN Med Care Manager](https://nursingjobs.now/jobs/sunrise-senior-living/lpn-med-care-manager?utm_source=github&utm_medium=lpn-jobs-list) | Old Tappan, Marlboro Township and 2 more, NJ |  | Dec 31 |
 | Affirmed Home Care | [Pediatric LPN](https://nursingjobs.now/jobs/affirmed-home-care/pediatric-lpn?utm_source=github&utm_medium=lpn-jobs-list) | Vernon Township, Newark and 9 more, NJ | $40-$45/hr | Dec 19 |
 | UnitedHealth Group | [Licensed Practical Nurse LPN - Eastern Essex County](https://nursingjobs.now/jobs/unitedhealth-group/licensed-practical-nurse-lpn-eastern-essex-county?utm_source=github&utm_medium=lpn-jobs-list) | Nutley Township, NJ | $28.60 - $42.91 Hourly | Dec 10 |
-| RWJBarnabas Health | [LPN-Licensed Practical Nurse-ED Full Time Nights](https://nursingjobs.now/jobs/rwjbarnabas-health/lpn-licensed-practical-nurse-ed-full-time-nights?utm_source=github&utm_medium=lpn-jobs-list) | Lakewood Township, NJ | $30.04-$36.86/hr | Dec 1 |
+| Brookdale Senior Living | [LPN or LVN](https://nursingjobs.now/jobs/brookdale-senior-living/lpn-or-lvn?utm_source=github&utm_medium=lpn-jobs-list) | Emerson, Trenton and 4 more, NJ |  | Dec 31 |
+| BAYADA Home Health Care | [Licensed Practical Nurse - 1:1 Home Care](https://nursingjobs.now/jobs/bayada/licensed-practical-nurse-1-1-home-care?utm_source=github&utm_medium=lpn-jobs-list) | Piscataway Township and Englishtown, NJ | $32-$35/hr | Dec 31 |
 
 ### New Mexico
 
@@ -489,20 +492,20 @@ A few from every state, first the ones whose page takes you straight to the appl
 |---|---|---|---|---|
 | Maxim Healthcare Services | [LPN Homecare](https://nursingjobs.now/jobs/maxim-healthcare-services/lpn-homecare?utm_source=github&utm_medium=lpn-jobs-list) | Auburn and Batavia, NY |  | Dec 31 |
 | UnitedHealth Group | [Licensed Practical Nurse](https://nursingjobs.now/jobs/unitedhealth-group/licensed-practical-nurse?utm_source=github&utm_medium=lpn-jobs-list) | Niagara Falls, NY |  | Dec 31 |
-| Rochester Regional Health | [Licensed Practical Nurse - Cardiovascular Unit - Rochester, NY](https://nursingjobs.now/jobs/rochester-regional-health/licensed-practical-nurse-cardiovascular-unit-rochester-ny?utm_source=github&utm_medium=lpn-jobs-list) | Rochester, NY |  | Dec 28 |
 | Corning Center | [Licensed Practical Nurse (LPN)](https://nursingjobs.now/jobs/corning-center/licensed-practical-nurse-lpn?utm_source=github&utm_medium=lpn-jobs-list) | Corning and Elmira, NY | $28.56-$36.76/hr | Dec 17 |
+| Rochester Regional Health | [LPN -Henrietta Medical Campus - Henrietta, NY](https://nursingjobs.now/jobs/rochester-regional-health/lpn-henrietta-medical-campus-henrietta-ny?utm_source=github&utm_medium=lpn-jobs-list) | Henrietta, NY | $26.52 - $32.64/hour | Dec 7 |
 | Cooperstown Center | [Licensed Practical Nurse (LPN)](https://nursingjobs.now/jobs/cooperstown-center/licensed-practical-nurse-lpn?utm_source=github&utm_medium=lpn-jobs-list) | Oneonta and Cooperstown, NY | $30-$38/hr | Dec 1 |
-| Brookdale Senior Living | [LPN or LVN](https://nursingjobs.now/jobs/brookdale-senior-living/lpn-or-lvn?utm_source=github&utm_medium=lpn-jobs-list) | Niskayuna, Ithaca and 4 more, NY |  | Dec 31 |
+| Albany ENT & Allergy Services P C | [Licensed Practical Nurse - Allergy](https://nursingjobs.now/jobs/albany-ent-and-allergy-services-p-c/licensed-practical-nurse-allergy?utm_source=github&utm_medium=lpn-jobs-list) | Albany, NY | $25-$30/hr | Oct 1 |
 
 ### North Carolina
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| CVS Health | [Licensed Practical Nurse (LPN)](https://nursingjobs.now/jobs/cvs-health/licensed-practical-nurse-lpn?utm_source=github&utm_medium=lpn-jobs-list) | Charlotte, NC | $21.10-$58.40/hr | Dec 31 |
 | Maxim Healthcare Services | [LPN 1.1 Homecare](https://nursingjobs.now/jobs/maxim-healthcare-services/lpn-1-1-homecare?utm_source=github&utm_medium=lpn-jobs-list) | Lumberton, NC |  | Dec 31 |
 | UnitedHealth Group | [LPN Licensed Practical Nurse Home Health](https://nursingjobs.now/jobs/unitedhealth-group/lpn-licensed-practical-nurse-home-health?utm_source=github&utm_medium=lpn-jobs-list) | Winston-Salem, NC | $21.14-$37.31/hr | Dec 30 |
 | Sunrise Senior Living | [Wellness Nurse LPN LVN](https://nursingjobs.now/jobs/sunrise-senior-living/wellness-nurse-lpn-lvn?utm_source=github&utm_medium=lpn-jobs-list) | Raleigh, NC |  | Dec 29 |
 | LifePoint Health | [Licensed Practical Nurse (LPN) Med Surg](https://nursingjobs.now/jobs/lifepoint-health/licensed-practical-nurse-lpn-med-surg?utm_source=github&utm_medium=lpn-jobs-list) | Clyde, Bryson City and 1 more, NC |  | Dec 7 |
+| Pinehurst Surgical Clinic PA | [Licensed Practical Nurse](https://nursingjobs.now/jobs/pinehurst-surgical-clinic-pa/licensed-practical-nurse?utm_source=github&utm_medium=lpn-jobs-list) | Pinehurst, NC |  | Dec 3 |
 | Cone Health | [Licensed Practical Nurse (LPN) Hospital Staff Ortho FT 5k Signon](https://nursingjobs.now/jobs/cone-health/licensed-practical-nurse-lpn-hospital-staff-ortho-ft-5k-signon?utm_source=github&utm_medium=lpn-jobs-list) | Burlington, NC |  | Dec 2 |
 
 ### North Dakota
@@ -523,9 +526,9 @@ A few from every state, first the ones whose page takes you straight to the appl
 | Maxim Healthcare Services | [LPN Homecare](https://nursingjobs.now/jobs/maxim-healthcare-services/lpn-homecare?utm_source=github&utm_medium=lpn-jobs-list) | Cuyahoga Falls, Utica and 16 more, OH |  | Dec 31 |
 | Sunrise Senior Living | [LPN Med Care Manager](https://nursingjobs.now/jobs/sunrise-senior-living/lpn-med-care-manager?utm_source=github&utm_medium=lpn-jobs-list) | Parma, Cuyahoga Falls and 2 more, OH |  | Dec 31 |
 | Wallick Communities | [Licensed Practical Nurse Part time 11pm-7am - Toledo, OH](https://nursingjobs.now/jobs/wallick-communities/licensed-practical-nurse-part-time-11pm-7am-toledo-oh?utm_source=github&utm_medium=lpn-jobs-list) | Toledo, OH |  | Dec 23 |
-| CVS Health | [Licensed Practical Nurse- LPN FT](https://nursingjobs.now/jobs/cvs-health/licensed-practical-nurse-lpn-ft?utm_source=github&utm_medium=lpn-jobs-list) | Powell, OH | $22.40 - $48.67/hour | Dec 7 |
 | Brookdale Senior Living | [LPN or LVN](https://nursingjobs.now/jobs/brookdale-senior-living/lpn-or-lvn?utm_source=github&utm_medium=lpn-jobs-list) | Alliance, Salem and 7 more, OH |  | Dec 31 |
 | Care360 Hospice | [Licensed Practical Nurse (Nights)](https://nursingjobs.now/jobs/care360-hospice/licensed-practical-nurse-nights?utm_source=github&utm_medium=lpn-jobs-list) | Blue Ash, OH | $31.25-$34.13/hr | Dec 31 |
+| LifePoint Health | [Licensed Practical Nurse/Licensed Vocational Nurse, Behavioral Health](https://nursingjobs.now/jobs/lifepoint-health/licensed-practical-nurse-licensed-vocational-nurse-behavioral-health?utm_source=github&utm_medium=lpn-jobs-list) | Youngstown, OH |  | Dec 31 |
 
 ### Oklahoma
 
@@ -556,9 +559,9 @@ A few from every state, first the ones whose page takes you straight to the appl
 | Care Options for Kids | [Licensed Practical Nurse (LPN)](https://nursingjobs.now/jobs/care-options-for-kids/licensed-practical-nurse-lpn?utm_source=github&utm_medium=lpn-jobs-list) | Hanover, Connellsville and 23 more, PA |  | Dec 31 |
 | Geisinger | [LPN - Licensed Practical Nurse - Behavioral Health](https://nursingjobs.now/jobs/geisinger/lpn-licensed-practical-nurse-behavioral-health?utm_source=github&utm_medium=lpn-jobs-list) | Scranton, PA |  | Dec 31 |
 | Maxim Healthcare Services | [LPN Homecare](https://nursingjobs.now/jobs/maxim-healthcare-services/lpn-homecare?utm_source=github&utm_medium=lpn-jobs-list) | Newtown Square, Hanover and 6 more, PA |  | Dec 31 |
-| BAYADA Home Health Care | [Licensed Practical Nurse- Home Health Visits](https://nursingjobs.now/jobs/bayada/licensed-practical-nurse-home-health-visits?utm_source=github&utm_medium=lpn-jobs-list) | Reading and Wilkes-Barre, PA |  | Dec 10 |
 | Tel Hai Retirement Community | [LPN, Shift Supervisor](https://nursingjobs.now/jobs/tel-hai-retirement-community/lpn-shift-supervisor?utm_source=github&utm_medium=lpn-jobs-list) | Honey Brook, PA | $31.56-$35.6/hr | Dec 8 |
 | UnitedHealth Group | [Licensed Practical Nurse (York County/Dover Area)](https://nursingjobs.now/jobs/unitedhealth-group/licensed-practical-nurse-york-county-dover-area?utm_source=github&utm_medium=lpn-jobs-list) | Lancaster, PA | $24.87 - $37.31 hourly | Dec 2 |
+| The Verland Foundation | [Licensed Practical Nurse - LPN (FT/2nd)](https://nursingjobs.now/jobs/the-verland-foundation/licensed-practical-nurse-lpn-ft-2nd?utm_source=github&utm_medium=lpn-jobs-list) | Sewickley and Cheswick, PA |  | Jan 29, 2026 |
 
 ### Rhode Island
 
@@ -575,12 +578,12 @@ A few from every state, first the ones whose page takes you straight to the appl
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| CVS Health | [Licensed Practical Nurse (LPN)](https://nursingjobs.now/jobs/cvs-health/licensed-practical-nurse-lpn?utm_source=github&utm_medium=lpn-jobs-list) | Anderson, Simpsonville and 2 more, SC | $21.10-$58.40/hr | Dec 31 |
 | Maxim Healthcare Services | [LPN Homecare](https://nursingjobs.now/jobs/maxim-healthcare-services/lpn-homecare?utm_source=github&utm_medium=lpn-jobs-list) | Goose Creek, SC |  | Dec 31 |
 | UnitedHealth Group | [LPN Licensed Practical Nurse Home Health](https://nursingjobs.now/jobs/unitedhealth-group/lpn-licensed-practical-nurse-home-health?utm_source=github&utm_medium=lpn-jobs-list) | Hartsville and Lexington, SC | $21.14-$37.31/hr | Dec 30 |
 | Sevita | [LPN/LVN](https://nursingjobs.now/jobs/sevita/lpn-lvn?utm_source=github&utm_medium=lpn-jobs-list) | Greenville, SC | $25-$35/hr | Dec 16 |
 | Presbyterian Communities of South Carolina | [Licensed Practical Nurse - Part Time - Nights](https://nursingjobs.now/jobs/presbyterian-communities-of-south-carolina/licensed-practical-nurse-part-time-nights?utm_source=github&utm_medium=lpn-jobs-list) | Summerville, SC |  | Dec 31 |
 | BAYADA Home Health Care | [Licensed Practical Nurse, LPN - Homecare](https://nursingjobs.now/jobs/bayada/licensed-practical-nurse-lpn-homecare?utm_source=github&utm_medium=lpn-jobs-list) | West Columbia, SC |  | Dec 31 |
+| Angels of Care Pediatric Home Health | [Licensed Practical Nurse (LPN) – Private Duty Pediatric Nurse](https://nursingjobs.now/jobs/angels-of-care-pediatric-home-health/licensed-practical-nurse-lpn-private-duty-pediatric-nurse?utm_source=github&utm_medium=lpn-jobs-list) | Columbia, SC |  | Dec 31 |
 
 ### South Dakota
 
@@ -597,7 +600,7 @@ A few from every state, first the ones whose page takes you straight to the appl
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| Maxim Healthcare Services | [1.1 LPN Homecare](https://nursingjobs.now/jobs/maxim-healthcare-services/1-1-lpn-homecare?utm_source=github&utm_medium=lpn-jobs-list) | Jonesborough, TN | $26-$33/hr | Dec 31 |
+| Maxim Healthcare Services | [1.1 LPN Novice Nurse](https://nursingjobs.now/jobs/maxim-healthcare-services/1-1-lpn-novice-nurse?utm_source=github&utm_medium=lpn-jobs-list) | Jonesborough, TN | $24 - $28 / per hour | Jan 1 |
 | UnitedHealth Group | [Licensed Practical Nurse](https://nursingjobs.now/jobs/unitedhealth-group/licensed-practical-nurse?utm_source=github&utm_medium=lpn-jobs-list) | Nashville, TN |  | Dec 31 |
 | Sevita | [Licensed Practical Nurse](https://nursingjobs.now/jobs/sevita/licensed-practical-nurse?utm_source=github&utm_medium=lpn-jobs-list) | Nashville, Memphis and 4 more, TN |  | Dec 23 |
 | Brookdale Senior Living | [LPN](https://nursingjobs.now/jobs/brookdale-senior-living/lpn?utm_source=github&utm_medium=lpn-jobs-list) | Jackson, TN |  | Dec 31 |
@@ -608,12 +611,12 @@ A few from every state, first the ones whose page takes you straight to the appl
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| Maxim Healthcare Services | [LPN Homecare](https://nursingjobs.now/jobs/maxim-healthcare-services/lpn-homecare?utm_source=github&utm_medium=lpn-jobs-list) | Arlington and Fort Worth, TX |  | Dec 31 |
+| Maxim Healthcare Services | [LPN - Skilled Nursing - Pearland, TX](https://nursingjobs.now/jobs/maxim-healthcare-services/lpn-skilled-nursing-pearland-tx?utm_source=github&utm_medium=lpn-jobs-list) | Stafford, TX | $26-$30/hr | Jan 1 |
 | University Health System - San Antonio | [LVN Clinic Supervisor](https://nursingjobs.now/jobs/university-health-system-san-antonio/lvn-clinic-supervisor?utm_source=github&utm_medium=lpn-jobs-list) | San Antonio, TX | $21-$35.1/hr | Dec 31 |
-| CVS Health | [Licensed Vocational Nurse (LVN)](https://nursingjobs.now/jobs/cvs-health/licensed-vocational-nurse-lvn?utm_source=github&utm_medium=lpn-jobs-list) | Cedar Hill, Deer Park and 3 more, TX | $22.40-$48.67/hr | Dec 8 |
 | Care Options for Kids | [Pediatric Licensed Vocational Nurse (LVN)](https://nursingjobs.now/jobs/care-options-for-kids/pediatric-licensed-vocational-nurse-lvn?utm_source=github&utm_medium=lpn-jobs-list) | Kerrville, Lufkin and 23 more, TX | $21-$35/hr | Nov 16 |
 | VitalCaring | [Licensed Vocational Nurse (LVN) - Home Health - Webster](https://nursingjobs.now/jobs/vitalcaring/licensed-vocational-nurse-lvn-home-health-webster?utm_source=github&utm_medium=lpn-jobs-list) | Webster, TX |  | Nov 6 |
 | Lifespace Communities | [LVN Memory Care](https://nursingjobs.now/jobs/lifespace-communities/lvn-memory-care?utm_source=github&utm_medium=lpn-jobs-list) | Tyler, TX | $25.24-$34.73+ Hourly | Oct 30 |
+| Ro Health | [LVN - Giles W. Dalby Unit](https://nursingjobs.now/jobs/ro-health/lvn-giles-w-dalby-unit?utm_source=github&utm_medium=lpn-jobs-list) | Midland, TX |  | Jun 2 |
 
 ### Utah
 
@@ -644,7 +647,7 @@ A few from every state, first the ones whose page takes you straight to the appl
 | Maxim Healthcare Services | [LPN Homecare](https://nursingjobs.now/jobs/maxim-healthcare-services/lpn-homecare?utm_source=github&utm_medium=lpn-jobs-list) | Newport News, Leesburg and 1 more, VA |  | Dec 31 |
 | UnitedHealth Group | [Licensed Practical Nurse](https://nursingjobs.now/jobs/unitedhealth-group/licensed-practical-nurse?utm_source=github&utm_medium=lpn-jobs-list) | Staunton, Roanoke and 1 more, VA |  | Dec 31 |
 | Sevita | [Licensed Practical Nurse](https://nursingjobs.now/jobs/sevita/licensed-practical-nurse?utm_source=github&utm_medium=lpn-jobs-list) | Richmond, VA |  | Dec 23 |
-| VCU Health | [Licensed Practical Nurse (LPN) - Gastroenterology Clinic - Days](https://nursingjobs.now/jobs/vcu-health/licensed-practical-nurse-lpn-gastroenterology-clinic-days?utm_source=github&utm_medium=lpn-jobs-list) | South Hill, VA | $24.00 - $37.50/hour | Nov 16 |
+| Westminster-Canterbury of Lynchburg | [Licensed Practical Nurse (LPN) – Healthcare – Nights](https://nursingjobs.now/jobs/westminster-canterbury-of-lynchburg/licensed-practical-nurse-lpn-healthcare-nights?utm_source=github&utm_medium=lpn-jobs-list) | Lynchburg, VA | $28-$38/hr | Dec 17 |
 | Brookdale Senior Living | [LPN or LVN](https://nursingjobs.now/jobs/brookdale-senior-living/lpn-or-lvn?utm_source=github&utm_medium=lpn-jobs-list) | Staunton, Danville and 2 more, VA |  | Dec 31 |
 | Allegro Senior Living | [Licensed Practical Nurse ( LPN )](https://nursingjobs.now/jobs/allegro-senior-living/licensed-practical-nurse-lpn?utm_source=github&utm_medium=lpn-jobs-list) | Warrenton, Gainesville and 3 more, VA |  | Dec 31 |
 
@@ -652,11 +655,11 @@ A few from every state, first the ones whose page takes you straight to the appl
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| CVS Health | [Licensed Practical Nurse (LPN)](https://nursingjobs.now/jobs/cvs-health/licensed-practical-nurse-lpn?utm_source=github&utm_medium=lpn-jobs-list) | Renton, WA | $21.10-$58.40/hr | Dec 31 |
 | Life Care Centers of America | [LPN Licensed Practical Nurse](https://nursingjobs.now/jobs/life-care-centers-of-america/lpn-licensed-practical-nurse?utm_source=github&utm_medium=lpn-jobs-list) | Spokane, Federal Way and 7 more, WA |  | Dec 30 |
 | UnitedHealth Group | [LPN, Home Health](https://nursingjobs.now/jobs/unitedhealth-group/lpn-home-health?utm_source=github&utm_medium=lpn-jobs-list) | Kennewick, WA | $21.11-$46.68/hr | Dec 30 |
 | Maxim Healthcare Services | [LPN Home Healthcare](https://nursingjobs.now/jobs/maxim-healthcare-services/lpn-home-healthcare?utm_source=github&utm_medium=lpn-jobs-list) | Tacoma, WA | $35 - $42 / Hour | Dec 22 |
 | Providence | [Senior LPN LVN (Full/Part Time) - Long Term Care - Transitional Care - Float Pool](https://nursingjobs.now/jobs/providence/senior-lpn-lvn-full-part-time-long-term-care-transitional-care-float-pool?utm_source=github&utm_medium=lpn-jobs-list) | Seattle, WA | $35.1-$46.35/hr | Nov 19 |
+| CVS Health | [Licensed Practical Nurse (LPN)](https://nursingjobs.now/jobs/cvs-health/licensed-practical-nurse-lpn?utm_source=github&utm_medium=lpn-jobs-list) | Renton, WA | $21.10-$58.40/hr | Dec 31 |
 | PACS Group | [LPN](https://nursingjobs.now/jobs/pacs-group/lpn?utm_source=github&utm_medium=lpn-jobs-list) | Camas, Centralia and 7 more, WA |  | Dec 31 |
 
 ### West Virginia
@@ -664,22 +667,22 @@ A few from every state, first the ones whose page takes you straight to the appl
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
 | Maxim Healthcare Services | [LPN Homecare](https://nursingjobs.now/jobs/maxim-healthcare-services/lpn-homecare?utm_source=github&utm_medium=lpn-jobs-list) | Harpers Ferry, Princeton and 2 more, WV |  | Dec 31 |
+| Encompass Health | [LPN/LVN](https://nursingjobs.now/jobs/encompass-health/lpn-lvn?utm_source=github&utm_medium=lpn-jobs-list) | Morgantown, WV |  | Dec 28 |
 | Sevita | [LPN Licensed Practical Nurse](https://nursingjobs.now/jobs/sevita/lpn-licensed-practical-nurse?utm_source=github&utm_medium=lpn-jobs-list) | Martinsburg, Clarksburg and 2 more, WV |  | Dec 24 |
 | Brookdale Senior Living | [LPN or LVN](https://nursingjobs.now/jobs/brookdale-senior-living/lpn-or-lvn?utm_source=github&utm_medium=lpn-jobs-list) | Charleston, WV |  | Dec 31 |
 | Angels of Care Pediatric Home Health | [Licensed Practical Nurse (LPN) – Pediatric Home Health](https://nursingjobs.now/jobs/angels-of-care-pediatric-home-health/licensed-practical-nurse-lpn-pediatric-home-health?utm_source=github&utm_medium=lpn-jobs-list) | Morgantown, WV |  | Dec 31 |
 | Harmony Senior Services | [LPN / 11pm - 7am / Full Time](https://nursingjobs.now/jobs/harmony-senior-services/lpn-11pm-7am-full-time?utm_source=github&utm_medium=lpn-jobs-list) | Martinsburg, WV |  | Dec 31 |
-| UnitedHealth Group | [Licensed Practical Nurse](https://nursingjobs.now/jobs/unitedhealth-group/licensed-practical-nurse?utm_source=github&utm_medium=lpn-jobs-list) | Buckhannon and Charleston, WV |  | Dec 31 |
 
 ### Wisconsin
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
 | Mayo Clinic | [Licensed Practical Nurse -Dialysis - LPN](https://nursingjobs.now/jobs/mayo-clinic/licensed-practical-nurse-dialysis-lpn?utm_source=github&utm_medium=lpn-jobs-list) | Menomonie and Eau Claire, WI | $24.55-$35.65/hr | Dec 30 |
-| ThedaCare | [Licensed Practical Nurse](https://nursingjobs.now/jobs/thedacare/licensed-practical-nurse?utm_source=github&utm_medium=lpn-jobs-list) | Appleton, WI |  | Dec 29 |
 | Maxim Healthcare Services | [1.1 In-Home Nurse (LPN)](https://nursingjobs.now/jobs/maxim-healthcare-services/1-1-in-home-nurse-lpn?utm_source=github&utm_medium=lpn-jobs-list) | Janesville and Galesville, WI | $32-$37/hr | Dec 24 |
-| Ro Health | [School Nurse - LPN](https://nursingjobs.now/jobs/ro-health/school-nurse-lpn?utm_source=github&utm_medium=lpn-jobs-list) | Racine, WI |  | Dec 23 |
+| Burnett Medical Center | [Licensed Practical Nurse](https://nursingjobs.now/jobs/burnett-medical-center/licensed-practical-nurse?utm_source=github&utm_medium=lpn-jobs-list) | Grantsburg, WI |  | Oct 1 |
 | Ascension | [Licensed Practical Nurse Long Term Care](https://nursingjobs.now/jobs/ascension/licensed-practical-nurse-long-term-care?utm_source=github&utm_medium=lpn-jobs-list) | Milwaukee and Brookfield, WI | $26.23-$39.60/hr | Dec 31 |
 | HealthPartners | [LPN/Medical Assistant](https://nursingjobs.now/jobs/healthpartners/lpn-medical-assistant?utm_source=github&utm_medium=lpn-jobs-list) | Amery, Clear Lake and 3 more, WI | $20.74-$36.96/hr | Dec 31 |
+| Wood Violet Recovery | [Weekend Overnight Shift LPN - Increased Pay Rates!](https://nursingjobs.now/jobs/wood-violet-recovery/weekend-overnight-shift-lpn-increased-pay-rates?utm_source=github&utm_medium=lpn-jobs-list) | Dodgeville, WI | $34-$38/hr | Dec 31 |
 
 ### Wyoming
 

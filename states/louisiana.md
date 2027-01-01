@@ -30,7 +30,6 @@ Every open job by city area, with pay and employers: [New Orleans, LA](https://n
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
 | UnitedHealth Group | [Licensed Practical Nurse](https://nursingjobs.now/jobs/unitedhealth-group/licensed-practical-nurse?utm_source=github&utm_medium=lpn-jobs-list) | Covington, Houma and 1 more, LA |  | Dec 31 |
-| UnitedHealth Group | [LPN - Licensed Practical Nurse](https://nursingjobs.now/jobs/unitedhealth-group/lpn-licensed-practical-nurse?utm_source=github&utm_medium=lpn-jobs-list) | New Orleans, LA |  | Dec 24 |
 | UnitedHealth Group | [LPN Per Diem - Marthaville](https://nursingjobs.now/jobs/unitedhealth-group/lpn-per-diem-marthaville?utm_source=github&utm_medium=lpn-jobs-list) | Marthaville, LA | $22.90 to $34.35 per hour | Dec 18 |
 | Sevita | [LPN Thibodaux](https://nursingjobs.now/jobs/sevita/lpn-thibodaux?utm_source=github&utm_medium=lpn-jobs-list) | Thibodaux, LA |  | Dec 9 |
 | Health Advocates Network | [LPN - Acute](https://nursingjobs.now/jobs/health-advocates-network/lpn-acute?utm_source=github&utm_medium=lpn-jobs-list) | Alexandria, LA |  | Jan 1 |
@@ -68,6 +67,7 @@ Every open job by city area, with pay and employers: [New Orleans, LA](https://n
 | OneStaff Medical | [Travel Licensed Practical Nurse LPN Medical Surgical - Alexandria, LA](https://nursingjobs.now/jobs/onestaff-medical/travel-licensed-practical-nurse-lpn-medical-surgical-alexandria-la?utm_source=github&utm_medium=lpn-jobs-list) | Alexandria, LA | $1,165-$1,760/wk | Dec 24 |
 | Supplemental Health Care | [Travel LPN - Skilled Nursing Facility - New Orleans, LA](https://nursingjobs.now/jobs/supplemental-healthcare/travel-lpn-skilled-nursing-facility-new-orleans-la?utm_source=github&utm_medium=lpn-jobs-list) | New Orleans, LA | $817-$874/wk | Dec 24 |
 | Tact Medical Staffing | [Travel LVN/LPN – Telemetry - Alexandria, LA](https://nursingjobs.now/jobs/tact-medical-staffing/travel-lvn-lpn-telemetry-alexandria-la?utm_source=github&utm_medium=lpn-jobs-list) | Alexandria, LA | $1,224-$1,346/wk | Dec 24 |
+| UnitedHealth Group | [LPN - Licensed Practical Nurse](https://nursingjobs.now/jobs/unitedhealth-group/lpn-licensed-practical-nurse?utm_source=github&utm_medium=lpn-jobs-list) | New Orleans, LA |  | Dec 24 |
 | BioLife Plasma Services | [Biolife Licensed Practical Nurse (LPN)](https://nursingjobs.now/jobs/biolife-plasma-services/biolife-licensed-practical-nurse-lpn?utm_source=github&utm_medium=lpn-jobs-list) | Lafayette, Bossier City and 1 more, LA | $23-$33.44/hr | Dec 23 |
 | FMOL Health | [Licensed Practical Nurse, Adult Primary Care Youngsville Medicine Clinic](https://nursingjobs.now/jobs/fmol-health/licensed-practical-nurse-adult-primary-care-youngsville-medicine-clinic?utm_source=github&utm_medium=lpn-jobs-list) | Youngsville, LA |  | Dec 22 |
 | Carpenter Health Network | [Licensed Practical Nurse (LPN) - $5K Sign On Bonus](https://nursingjobs.now/jobs/carpenter-health-network/licensed-practical-nurse-lpn-5k-sign-on-bonus?utm_source=github&utm_medium=lpn-jobs-list) | Houma, LA |  | Dec 22 |

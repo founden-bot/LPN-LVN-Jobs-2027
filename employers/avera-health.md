@@ -5,7 +5,7 @@ description: "Open LPN and LVN jobs at Avera Health, with the pay each posting s
 
 # Avera Health: LPN and LVN jobs (2027)
 
-**11 open LPN and LVN jobs at Avera Health, from its own job site. Updated Jan 1, 2027.** [Avera Health on NursingJobs.Now](https://nursingjobs.now/employers/avera-health?utm_source=github&utm_medium=lpn-jobs-list) has all of its jobs.
+**10 open LPN and LVN jobs at Avera Health, from its own job site. Updated Jan 1, 2027.** [Avera Health on NursingJobs.Now](https://nursingjobs.now/employers/avera-health?utm_source=github&utm_medium=lpn-jobs-list) has all of its jobs.
 
 "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
@@ -23,4 +23,3 @@ description: "Open LPN and LVN jobs at Avera Health, with the pay each posting s
 | [Licensed Practical Nurse (LPN) / Behavioral Health Adult C Unit](https://nursingjobs.now/jobs/avera-health/licensed-practical-nurse-lpn-behavioral-health-adult-c-unit?utm_source=github&utm_medium=lpn-jobs-list) | Sioux Falls, SD | $25.00 - $35.00/hour | Nov 23 |
 | [Licensed Practical Nurse (LPN) / Behavioral Health Float Pool](https://nursingjobs.now/jobs/avera-health/licensed-practical-nurse-lpn-behavioral-health-float-pool?utm_source=github&utm_medium=lpn-jobs-list) | Sioux Falls, SD | $25.00 - $35.00/hour | Nov 23 |
 | [Licensed Practical Nurse (LPN) / Behavioral Health Senior Unit](https://nursingjobs.now/jobs/avera-health/licensed-practical-nurse-lpn-behavioral-health-senior-unit?utm_source=github&utm_medium=lpn-jobs-list) | Sioux Falls, SD | $25.00 - $35.00/hour | Nov 23 |
-| [Licensed Practical Nurse (LPN) / Medication Rec and Med Surg](https://nursingjobs.now/jobs/avera-health/licensed-practical-nurse-lpn-medication-rec-and-med-surg?utm_source=github&utm_medium=lpn-jobs-list) | Yankton, SD | $25.00 - $35.00/hour | Nov 23 |

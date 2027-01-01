@@ -27,7 +27,7 @@ By city: [Sioux Falls](../cities/sioux-falls-sd.md) (18), [Rapid City](../cities
 
 Every open job by city area, with pay and employers: [Sioux Falls, SD](https://nursingjobs.now/occupations/licensed-practical-nurse/in/sioux-falls-sd?utm_source=github&utm_medium=lpn-jobs-list) (98), [Rapid City, SD](https://nursingjobs.now/occupations/licensed-practical-nurse/in/rapid-city-sd?utm_source=github&utm_medium=lpn-jobs-list) (60), [Sioux City, IA](https://nursingjobs.now/occupations/licensed-practical-nurse/in/sioux-city-ia?utm_source=github&utm_medium=lpn-jobs-list) (7).
 
-**212 open in South Dakota. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $25.75 and $30.00, with $27.81 in the middle. The 58 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/licensed-practical-nurse/south-dakota?utm_source=github&utm_medium=lpn-jobs-list).
+**212 open in South Dakota. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $25.75 and $30.00, with $27.81 in the middle. The 57 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/licensed-practical-nurse/south-dakota?utm_source=github&utm_medium=lpn-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -45,7 +45,6 @@ Every open job by city area, with pay and employers: [Sioux Falls, SD](https://n
 | Avera Health | [Licensed Practical Nurse (LPN) / Behavioral Health Adult C Unit](https://nursingjobs.now/jobs/avera-health/licensed-practical-nurse-lpn-behavioral-health-adult-c-unit?utm_source=github&utm_medium=lpn-jobs-list) | Sioux Falls, SD | $25.00 - $35.00/hour | Nov 23 |
 | Avera Health | [Licensed Practical Nurse (LPN) / Behavioral Health Float Pool](https://nursingjobs.now/jobs/avera-health/licensed-practical-nurse-lpn-behavioral-health-float-pool?utm_source=github&utm_medium=lpn-jobs-list) | Sioux Falls, SD | $25.00 - $35.00/hour | Nov 23 |
 | Avera Health | [Licensed Practical Nurse (LPN) / Behavioral Health Senior Unit](https://nursingjobs.now/jobs/avera-health/licensed-practical-nurse-lpn-behavioral-health-senior-unit?utm_source=github&utm_medium=lpn-jobs-list) | Sioux Falls, SD | $25.00 - $35.00/hour | Nov 23 |
-| Avera Health | [Licensed Practical Nurse (LPN) / Medication Rec and Med Surg](https://nursingjobs.now/jobs/avera-health/licensed-practical-nurse-lpn-medication-rec-and-med-surg?utm_source=github&utm_medium=lpn-jobs-list) | Yankton, SD | $25.00 - $35.00/hour | Nov 23 |
 | Sanford Health | [LPN - Licensed Practical Nurse - 32nd & Ellis Family Medicine Clinic - FT Days](https://nursingjobs.now/jobs/sanford-health/lpn-licensed-practical-nurse-32nd-ellis-family-medicine-clinic-ft-days?utm_source=github&utm_medium=lpn-jobs-list) | Sioux Falls, SD | $21.75 - $29.50/hour | Nov 17 |
 | Sanford Health | [LPN - Full Time Evening](https://nursingjobs.now/jobs/sanford-health/lpn-full-time-evening?utm_source=github&utm_medium=lpn-jobs-list) | Canton, SD | $26.00 - $36.00/hour | Oct 23 |
 | Sanford Health | [Licensed Practical Nurse - LPN - Gastroenterology Clinic](https://nursingjobs.now/jobs/sanford-health/licensed-practical-nurse-lpn-gastroenterology-clinic?utm_source=github&utm_medium=lpn-jobs-list) | Sioux Falls, SD | $21.75 - $29.50/hour | Jul 28 |

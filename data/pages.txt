@@ -3,7 +3,6 @@ https://founden-bot.github.io/LPN-LVN-Jobs-2027/cities/aberdeen-sd.html
 https://founden-bot.github.io/LPN-LVN-Jobs-2027/cities/albuquerque-nm.html
 https://founden-bot.github.io/LPN-LVN-Jobs-2027/cities/alexandria-la.html
 https://founden-bot.github.io/LPN-LVN-Jobs-2027/cities/anchorage-ak.html
-https://founden-bot.github.io/LPN-LVN-Jobs-2027/cities/appleton-wi.html
 https://founden-bot.github.io/LPN-LVN-Jobs-2027/cities/asheville-nc.html
 https://founden-bot.github.io/LPN-LVN-Jobs-2027/cities/atlanta-ga.html
 https://founden-bot.github.io/LPN-LVN-Jobs-2027/cities/augusta-ga.html
@@ -72,11 +71,9 @@ https://founden-bot.github.io/LPN-LVN-Jobs-2027/cities/minneapolis-mn.html
 https://founden-bot.github.io/LPN-LVN-Jobs-2027/cities/montour-falls-ny.html
 https://founden-bot.github.io/LPN-LVN-Jobs-2027/cities/morgantown-wv.html
 https://founden-bot.github.io/LPN-LVN-Jobs-2027/cities/nashville-tn.html
-https://founden-bot.github.io/LPN-LVN-Jobs-2027/cities/new-castle-de.html
 https://founden-bot.github.io/LPN-LVN-Jobs-2027/cities/new-orleans-la.html
 https://founden-bot.github.io/LPN-LVN-Jobs-2027/cities/newark-de.html
 https://founden-bot.github.io/LPN-LVN-Jobs-2027/cities/newport-news-va.html
-https://founden-bot.github.io/LPN-LVN-Jobs-2027/cities/newton-nj.html
 https://founden-bot.github.io/LPN-LVN-Jobs-2027/cities/oakland-md.html
 https://founden-bot.github.io/LPN-LVN-Jobs-2027/cities/oklahoma-city-ok.html
 https://founden-bot.github.io/LPN-LVN-Jobs-2027/cities/olathe-ks.html
@@ -166,7 +163,6 @@ https://founden-bot.github.io/LPN-LVN-Jobs-2027/employers/sevita.html
 https://founden-bot.github.io/LPN-LVN-Jobs-2027/employers/sunrise-senior-living.html
 https://founden-bot.github.io/LPN-LVN-Jobs-2027/employers/supplemental-healthcare.html
 https://founden-bot.github.io/LPN-LVN-Jobs-2027/employers/tact-medical-staffing.html
-https://founden-bot.github.io/LPN-LVN-Jobs-2027/employers/thedacare.html
 https://founden-bot.github.io/LPN-LVN-Jobs-2027/employers/tlc-nursing-associates.html
 https://founden-bot.github.io/LPN-LVN-Jobs-2027/employers/totalmed.html
 https://founden-bot.github.io/LPN-LVN-Jobs-2027/employers/triage-staffing.html

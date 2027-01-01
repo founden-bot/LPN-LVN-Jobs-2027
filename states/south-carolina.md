@@ -19,7 +19,6 @@ Every open job by city area, with pay and employers: [Charlotte, NC](https://nur
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| CVS Health | [Licensed Practical Nurse (LPN)](https://nursingjobs.now/jobs/cvs-health/licensed-practical-nurse-lpn?utm_source=github&utm_medium=lpn-jobs-list) | Anderson, Simpsonville and 2 more, SC | $21.10-$58.40/hr | Dec 31 |
 | Maxim Healthcare Services | [LPN Homecare](https://nursingjobs.now/jobs/maxim-healthcare-services/lpn-homecare?utm_source=github&utm_medium=lpn-jobs-list) | Goose Creek, SC |  | Dec 31 |
 | UnitedHealth Group | [LPN Licensed Practical Nurse Home Health](https://nursingjobs.now/jobs/unitedhealth-group/lpn-licensed-practical-nurse-home-health?utm_source=github&utm_medium=lpn-jobs-list) | Hartsville and Lexington, SC | $21.14-$37.31/hr | Dec 30 |
 | Maxim Healthcare Services | [LPN - Private Duty](https://nursingjobs.now/jobs/maxim-healthcare-services/lpn-private-duty?utm_source=github&utm_medium=lpn-jobs-list) | Columbia, SC |  | Dec 29 |
@@ -37,6 +36,7 @@ Every open job by city area, with pay and employers: [Charlotte, NC](https://nur
 | Angels of Care Pediatric Home Health | [Licensed Practical Nurse (LPN) / Registered Nurse (RN) – Private Duty Pediatric Nurse](https://nursingjobs.now/jobs/angels-of-care-pediatric-home-health/licensed-practical-nurse-lpn-registered-nurse-rn-private-duty-pediatric-nurse?utm_source=github&utm_medium=lpn-jobs-list) | Lexington, Clinton and 6 more, SC |  | Dec 31 |
 | Cell Staff | [Licensed Practical / Vocational Nurse - Corrections - Columbia, SC - $1,362.00 - Job ID: 75990](https://nursingjobs.now/jobs/cell-staff/licensed-practical-vocational-nurse-corrections-columbia-sc-1-362-00-job-id-75990?utm_source=github&utm_medium=lpn-jobs-list) | Columbia, SC |  | Dec 31 |
 | Cell Staff | [Licensed Practical / Vocational Nurse - Corrections - Enoree, SC - $1,362.00 - Job ID: 75992](https://nursingjobs.now/jobs/cell-staff/licensed-practical-vocational-nurse-corrections-enoree-sc-1-362-00-job-id-75992?utm_source=github&utm_medium=lpn-jobs-list) | Enoree, SC |  | Dec 31 |
+| CVS Health | [Licensed Practical Nurse (LPN)](https://nursingjobs.now/jobs/cvs-health/licensed-practical-nurse-lpn?utm_source=github&utm_medium=lpn-jobs-list) | Anderson, Simpsonville and 2 more, SC | $21.10-$58.40/hr | Dec 31 |
 | Maxim Healthcare Services | [1.1 LPN Homecare](https://nursingjobs.now/jobs/maxim-healthcare-services/1-1-lpn-homecare?utm_source=github&utm_medium=lpn-jobs-list) | Fort Mill, SC | $26-$33/hr | Dec 31 |
 | MUSC Health | [Certified Medical Assistant/Licensed Practical Nurse - Children's Health James Island- MUSCP](https://nursingjobs.now/jobs/musc-health/certified-medical-assistant-licensed-practical-nurse-children-s-health-james-island-muscp?utm_source=github&utm_medium=lpn-jobs-list) | James Island, SC |  | Dec 31 |
 | MUSC Health | [CMA or LPN - Children's After Hours Clinic (Nexton)](https://nursingjobs.now/jobs/musc-health/cma-or-lpn-children-s-after-hours-clinic-nexton?utm_source=github&utm_medium=lpn-jobs-list) | Summerville, SC |  | Dec 31 |

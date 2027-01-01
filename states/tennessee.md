@@ -29,6 +29,7 @@ Every open job by city area, with pay and employers: [Nashville, TN](https://nur
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| Maxim Healthcare Services | [1.1 LPN Novice Nurse](https://nursingjobs.now/jobs/maxim-healthcare-services/1-1-lpn-novice-nurse?utm_source=github&utm_medium=lpn-jobs-list) | Jonesborough, TN | $24 - $28 / per hour | Jan 1 |
 | Maxim Healthcare Services | [1.1 LPN Homecare](https://nursingjobs.now/jobs/maxim-healthcare-services/1-1-lpn-homecare?utm_source=github&utm_medium=lpn-jobs-list) | Jonesborough, TN | $26-$33/hr | Dec 31 |
 | Maxim Healthcare Services | [Homecare - LPN / 1.1](https://nursingjobs.now/jobs/maxim-healthcare-services/homecare-lpn-1-1?utm_source=github&utm_medium=lpn-jobs-list) | Erwin, TN | $26 - $32 / per hour | Dec 31 |
 | Maxim Healthcare Services | [Homecare - LPN / Novice Nurse](https://nursingjobs.now/jobs/maxim-healthcare-services/homecare-lpn-novice-nurse?utm_source=github&utm_medium=lpn-jobs-list) | Erwin, TN | $24 - $28 / per hour | Dec 31 |
@@ -53,7 +54,6 @@ Every open job by city area, with pay and employers: [Nashville, TN](https://nur
 | Maxim Healthcare Services | [LPN (Novice Nurse) / 1.1 PDN](https://nursingjobs.now/jobs/maxim-healthcare-services/lpn-novice-nurse-1-1-pdn?utm_source=github&utm_medium=lpn-jobs-list) | Kingsport, TN | $24 - $28 / per hour | Dec 10 |
 | Maxim Healthcare Services | [Trach Homecare LPN/RN](https://nursingjobs.now/jobs/maxim-healthcare-services/trach-homecare-lpn-rn?utm_source=github&utm_medium=lpn-jobs-list) | Maryville, TN | $28 - $32 / per hour | Dec 9 |
 | Health Advocates Network | [LPN - LTC](https://nursingjobs.now/jobs/health-advocates-network/lpn-ltc?utm_source=github&utm_medium=lpn-jobs-list) | Rockwood, Spring City and 7 more, TN |  | Jan 1 |
-| Maxim Healthcare Services | [1.1 LPN Novice Nurse](https://nursingjobs.now/jobs/maxim-healthcare-services/1-1-lpn-novice-nurse?utm_source=github&utm_medium=lpn-jobs-list) | Jonesborough, TN | $24 - $28 / per hour | Jan 1 |
 | Brookdale Senior Living | [LPN](https://nursingjobs.now/jobs/brookdale-senior-living/lpn?utm_source=github&utm_medium=lpn-jobs-list) | Jackson, TN |  | Dec 31 |
 | Easter Seals TN | [FT LPN - Night Shift](https://nursingjobs.now/jobs/easter-seals-tn/ft-lpn-night-shift?utm_source=github&utm_medium=lpn-jobs-list) | Humbolt, TN | $23-$25/hr | Dec 31 |
 | Easter Seals TN | [Part Time LPN Franklin](https://nursingjobs.now/jobs/easter-seals-tn/part-time-lpn-franklin?utm_source=github&utm_medium=lpn-jobs-list) | Franklin, TN | $23-$25/hr | Dec 31 |

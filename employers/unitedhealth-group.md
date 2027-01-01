@@ -16,9 +16,7 @@ description: "Open LPN and LVN jobs at UnitedHealth Group, with the pay each pos
 | [Licensed Practical Nurse](https://nursingjobs.now/jobs/unitedhealth-group/licensed-practical-nurse?utm_source=github&utm_medium=lpn-jobs-list) | Demopolis and Tuscaloosa, AL |  | Dec 31 |
 | [LPN Home Health Dublin GA FT](https://nursingjobs.now/jobs/unitedhealth-group/lpn-home-health-dublin-ga-ft?utm_source=github&utm_medium=lpn-jobs-list) | Dublin, GA | $22.39 - $33.58 hourly | Dec 30 |
 | [LPN Licensed Practical Nurse Home Health](https://nursingjobs.now/jobs/unitedhealth-group/lpn-licensed-practical-nurse-home-health?utm_source=github&utm_medium=lpn-jobs-list) | Crestview, FL | $21.14-$37.31/hr | Dec 30 |
-| [LPN, Home Health](https://nursingjobs.now/jobs/unitedhealth-group/lpn-home-health?utm_source=github&utm_medium=lpn-jobs-list) | Opp and Arab, AL | $21.11-$46.68/hr | Dec 30 |
 | [Licensed Practical Nurse Hinesville GA FT](https://nursingjobs.now/jobs/unitedhealth-group/licensed-practical-nurse-hinesville-ga-ft?utm_source=github&utm_medium=lpn-jobs-list) | Hinesville, GA | $22.39 - $33.58 hourly | Dec 30 |
-| [LPN](https://nursingjobs.now/jobs/unitedhealth-group/lpn?utm_source=github&utm_medium=lpn-jobs-list) | Springdale, AR | $22.39-$38/hr | Dec 29 |
 | [Licensed Practical Nurse FT](https://nursingjobs.now/jobs/unitedhealth-group/licensed-practical-nurse-ft?utm_source=github&utm_medium=lpn-jobs-list) | Monroe, GA | $23.63-$37.31/hr | Dec 29 |
 | [LPN Licensed Practical Nurse Home Health Nash County](https://nursingjobs.now/jobs/unitedhealth-group/lpn-licensed-practical-nurse-home-health-nash-county?utm_source=github&utm_medium=lpn-jobs-list) | Franklinton, NC | $24.87 - $37.31 hourly | Dec 28 |
 | [Licensed Practical Nurse - LPN (Home Health)](https://nursingjobs.now/jobs/unitedhealth-group/licensed-practical-nurse-lpn-home-health?utm_source=github&utm_medium=lpn-jobs-list) | Crestview Hills, KY | $22.39-$35.45/hr | Dec 28 |
@@ -47,7 +45,9 @@ description: "Open LPN and LVN jobs at UnitedHealth Group, with the pay each pos
 | [LPN - Burlington - Atrius Health](https://nursingjobs.now/jobs/unitedhealth-group/lpn-burlington-atrius-health?utm_source=github&utm_medium=lpn-jobs-list) | Burlington, MA | $20.00 to $36.00 per hour | Dec 31 |
 | [LPN/LVN - WellMed at Crockett Park](https://nursingjobs.now/jobs/unitedhealth-group/lpn-lvn-wellmed-at-crockett-park?utm_source=github&utm_medium=lpn-jobs-list) | San Antonio, TX | $20 - $36 per hour | Dec 31 |
 | [Licensed Practical Nurse LPN](https://nursingjobs.now/jobs/unitedhealth-group/licensed-practical-nurse-lpn?utm_source=github&utm_medium=lpn-jobs-list) | Lake Havasu City, AZ | $22.39-$37.31/hr | Dec 31 |
+| [LPN, Home Health](https://nursingjobs.now/jobs/unitedhealth-group/lpn-home-health?utm_source=github&utm_medium=lpn-jobs-list) | Opp and Arab, AL | $21.11-$46.68/hr | Dec 30 |
 | [Licensed Practical Nurse Augusta GA PRN](https://nursingjobs.now/jobs/unitedhealth-group/licensed-practical-nurse-augusta-ga-prn?utm_source=github&utm_medium=lpn-jobs-list) | Augusta, GA | $23.63 - $35.45 hourly | Dec 30 |
+| [LPN](https://nursingjobs.now/jobs/unitedhealth-group/lpn?utm_source=github&utm_medium=lpn-jobs-list) | Springdale, AR | $22.39-$38/hr | Dec 29 |
 | [PPV LPN](https://nursingjobs.now/jobs/unitedhealth-group/ppv-lpn?utm_source=github&utm_medium=lpn-jobs-list) | Frankfort, KY | $22.39 - $33.58 hourly | Dec 29 |
 | [LPN Adult Medicine](https://nursingjobs.now/jobs/unitedhealth-group/lpn-adult-medicine?utm_source=github&utm_medium=lpn-jobs-list) | Las Vegas, NV | $20-$36/hr | Dec 23 |
 | [LPN - Urgent Care - Corvallis, OR](https://nursingjobs.now/jobs/unitedhealth-group/lpn-urgent-care-corvallis-or?utm_source=github&utm_medium=lpn-jobs-list) | Corvallis, OR | $20 - $36 per hour | Dec 22 |

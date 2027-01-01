@@ -14,8 +14,8 @@ description: "6 open LPN and LVN jobs in Mesa, Arizona, with the pay each postin
 | Employer | Job | Pay in the posting | Posted on |
 |---|---|---|---|
 | Life Care Centers of America | [LPN Licensed Practical Nurse](https://nursingjobs.now/jobs/life-care-centers-of-america/lpn-licensed-practical-nurse?utm_source=github&utm_medium=lpn-jobs-list) |  | Dec 30 |
+| Encompass Health | [LPN/LVN](https://nursingjobs.now/jobs/encompass-health/lpn-lvn?utm_source=github&utm_medium=lpn-jobs-list) |  | Dec 28 |
 | UnitedHealth Group | [Palliative LPN Clinical Care Coordinator In Office- Mesa, AZ](https://nursingjobs.now/jobs/unitedhealth-group/palliative-lpn-clinical-care-coordinator-in-office-mesa-az?utm_source=github&utm_medium=lpn-jobs-list) | $28.70 to $43.05 per hour | Dec 14 |
 | Angels of Care Pediatric Home Health | [LPN / RN Home Health Nurse](https://nursingjobs.now/jobs/angels-of-care-pediatric-home-health/lpn-rn-home-health-nurse?utm_source=github&utm_medium=lpn-jobs-list) |  | Dec 31 |
 | PACS Group | [LPN-PRN](https://nursingjobs.now/jobs/pacs-group/lpn-prn?utm_source=github&utm_medium=lpn-jobs-list) |  | Dec 29 |
-| Encompass Health | [LPN/LVN](https://nursingjobs.now/jobs/encompass-health/lpn-lvn?utm_source=github&utm_medium=lpn-jobs-list) |  | Dec 28 |
 | Ironwood Cancer & Research Centers | [LPN Triage-Dobson](https://nursingjobs.now/jobs/ironwood-cancer-and-research-centers/lpn-triage-dobson?utm_source=github&utm_medium=lpn-jobs-list) |  | Dec 22 |

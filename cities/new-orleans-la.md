@@ -13,8 +13,8 @@ description: "5 open LPN and LVN jobs in New Orleans, Louisiana, with the pay ea
 
 | Employer | Job | Pay in the posting | Posted on |
 |---|---|---|---|
-| UnitedHealth Group | [LPN - Licensed Practical Nurse](https://nursingjobs.now/jobs/unitedhealth-group/lpn-licensed-practical-nurse?utm_source=github&utm_medium=lpn-jobs-list) |  | Dec 24 |
 | Ochsner Health | [LPN - Pediatric Primary Care - PRN](https://nursingjobs.now/jobs/ochsner-health/lpn-pediatric-primary-care-prn?utm_source=github&utm_medium=lpn-jobs-list) |  | Dec 29 |
 | LCMC Health | [LPN Clinic](https://nursingjobs.now/jobs/lcmc-health/lpn-clinic?utm_source=github&utm_medium=lpn-jobs-list) |  | Dec 28 |
 | LCMC Health | [Licensed Practical Nurse (LPN) - Multispecialty Clinic](https://nursingjobs.now/jobs/lcmc-health/licensed-practical-nurse-lpn-multispecialty-clinic?utm_source=github&utm_medium=lpn-jobs-list) |  | Dec 28 |
 | Supplemental Health Care | [Travel LPN - Skilled Nursing Facility - New Orleans, LA](https://nursingjobs.now/jobs/supplemental-healthcare/travel-lpn-skilled-nursing-facility-new-orleans-la?utm_source=github&utm_medium=lpn-jobs-list) | $817-$874/wk | Dec 24 |
+| UnitedHealth Group | [LPN - Licensed Practical Nurse](https://nursingjobs.now/jobs/unitedhealth-group/lpn-licensed-practical-nurse?utm_source=github&utm_medium=lpn-jobs-list) |  | Dec 24 |

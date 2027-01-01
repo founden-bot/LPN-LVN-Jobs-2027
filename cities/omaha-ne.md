@@ -13,8 +13,8 @@ description: "13 open LPN and LVN jobs in Omaha, Nebraska, with the pay each pos
 
 | Employer | Job | Pay in the posting | Posted on |
 |---|---|---|---|
-| Maxim Healthcare Services | [LPN Homecare](https://nursingjobs.now/jobs/maxim-healthcare-services/lpn-homecare?utm_source=github&utm_medium=lpn-jobs-list) |  | Dec 31 |
 | TotalMed | [Travel LPN - Long-Term Care (LTC)](https://nursingjobs.now/jobs/totalmed/travel-lpn-long-term-care-ltc?utm_source=github&utm_medium=lpn-jobs-list) | $718-$2,221/wk | Jan 1 |
+| Maxim Healthcare Services | [LPN Homecare](https://nursingjobs.now/jobs/maxim-healthcare-services/lpn-homecare?utm_source=github&utm_medium=lpn-jobs-list) |  | Dec 31 |
 | Clear Choice Resources | [Travel LVN/LPN - LTC](https://nursingjobs.now/jobs/clear-choice-resources/travel-lvn-lpn-ltc?utm_source=github&utm_medium=lpn-jobs-list) | $818-$1,943/wk | Dec 30 |
 | Life Care Centers of America | [LPN Licensed Practical Nurse](https://nursingjobs.now/jobs/life-care-centers-of-america/lpn-licensed-practical-nurse?utm_source=github&utm_medium=lpn-jobs-list) |  | Dec 30 |
 | Malone Healthcare | [Home Health - LVN / LPN](https://nursingjobs.now/jobs/malone-healthcare/home-health-lvn-lpn?utm_source=github&utm_medium=lpn-jobs-list) | $1,287-$1,638/wk | Dec 30 |

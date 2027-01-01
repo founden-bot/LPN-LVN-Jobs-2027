@@ -21,18 +21,17 @@ One schedule from these dates
 
 - [1 LPN contract starting Jan 11, 2027 at 36 hours a week](https://nursingjobs.now/nursing-jobs-by-start-date?type=travel&license=lpn&from=2027-01-11&hours=36&state=KS&utm_campaign=travel-hours&utm_source=github&utm_medium=lpn-jobs-list#results)
 
-By city: [Olathe](../cities/olathe-ks.md) (11), [Overland Park](../cities/overland-park-ks.md) (8), [Topeka](../cities/topeka-ks.md) (7), [Wichita](../cities/wichita-ks.md) (5)
+By city: [Olathe](../cities/olathe-ks.md) (10), [Overland Park](../cities/overland-park-ks.md) (8), [Topeka](../cities/topeka-ks.md) (7), [Wichita](../cities/wichita-ks.md) (5)
 
 Every open job by city area, with pay and employers: [Kansas City, MO](https://nursingjobs.now/occupations/licensed-practical-nurse/in/kansas-city-mo?utm_source=github&utm_medium=lpn-jobs-list) (130), [Wichita, KS](https://nursingjobs.now/occupations/licensed-practical-nurse/in/wichita-ks?utm_source=github&utm_medium=lpn-jobs-list) (35), [Topeka, KS](https://nursingjobs.now/occupations/licensed-practical-nurse/in/topeka-ks?utm_source=github&utm_medium=lpn-jobs-list) (33), [St. Joseph, MO](https://nursingjobs.now/occupations/licensed-practical-nurse/in/st-joseph-mo?utm_source=github&utm_medium=lpn-jobs-list) (26), [Joplin, MO](https://nursingjobs.now/occupations/licensed-practical-nurse/in/joplin-mo?utm_source=github&utm_medium=lpn-jobs-list) (25), [Manhattan, KS](https://nursingjobs.now/occupations/licensed-practical-nurse/in/manhattan-ks?utm_source=github&utm_medium=lpn-jobs-list) (9), [Lawrence, KS](https://nursingjobs.now/occupations/licensed-practical-nurse/in/lawrence-ks?utm_source=github&utm_medium=lpn-jobs-list) (7).
 
-**211 open in Kansas. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $27.63 and $31.19, with $30.00 in the middle. The 56 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/licensed-practical-nurse/kansas?utm_source=github&utm_medium=lpn-jobs-list).
+**211 open in Kansas. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $27.63 and $31.19, with $30.00 in the middle. The 55 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/licensed-practical-nurse/kansas?utm_source=github&utm_medium=lpn-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
 | Maxim Healthcare Services | [LPN Homecare](https://nursingjobs.now/jobs/maxim-healthcare-services/lpn-homecare?utm_source=github&utm_medium=lpn-jobs-list) | Topeka, Junction City and 5 more, KS |  | Dec 31 |
 | Maxim Healthcare Services | [LPN Homecare Evening Shift](https://nursingjobs.now/jobs/maxim-healthcare-services/lpn-homecare-evening-shift?utm_source=github&utm_medium=lpn-jobs-list) | Basehor, KS | $30-$38/hr | Dec 31 |
 | Sevita | [Licensed Practical Nurse](https://nursingjobs.now/jobs/sevita/licensed-practical-nurse?utm_source=github&utm_medium=lpn-jobs-list) | Liberal, Garden City and 2 more, KS |  | Dec 23 |
-| The University of Kansas Health System | [Ambulatory Clinic LPN/MA - Family Medicine](https://nursingjobs.now/jobs/the-university-of-kansas-health-system/ambulatory-clinic-lpn-ma-family-medicine?utm_source=github&utm_medium=lpn-jobs-list) | Kansas City and Olathe, KS |  | Dec 20 |
 | Sanford Health | [LPN or RN - FT Nights (Weekends) - Hoeger House - Post Acute Care](https://nursingjobs.now/jobs/sanford-health/lpn-or-rn-ft-nights-weekends-hoeger-house-post-acute-care?utm_source=github&utm_medium=lpn-jobs-list) | Olathe, KS | $26.00 - $48.00/hour | Dec 15 |
 | UnitedHealth Group | [Licensed Practical Nurse $5,000 Sign on Bonus](https://nursingjobs.now/jobs/unitedhealth-group/licensed-practical-nurse-5-000-sign-on-bonus?utm_source=github&utm_medium=lpn-jobs-list) | Overland Park, KS | $23.63 - $35.45 hourly | Dec 14 |
 | Maxim Healthcare Services | [LPN Homecare - Day Shift](https://nursingjobs.now/jobs/maxim-healthcare-services/lpn-homecare-day-shift?utm_source=github&utm_medium=lpn-jobs-list) | Leavenworth, KS | $34 - $38/hour | Dec 12 |

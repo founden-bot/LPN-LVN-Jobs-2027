@@ -5,7 +5,7 @@ description: "Open LPN and LVN jobs at Rochester Regional Health, with the pay e
 
 # Rochester Regional Health: LPN and LVN jobs (2027)
 
-**10 open LPN and LVN jobs at Rochester Regional Health, from its own job site. Updated Jan 1, 2027.** [Rochester Regional Health on NursingJobs.Now](https://nursingjobs.now/employers/rochester-regional-health?utm_source=github&utm_medium=lpn-jobs-list) has all of its jobs.
+**8 open LPN and LVN jobs at Rochester Regional Health, from its own job site. Updated Jan 1, 2027.** [Rochester Regional Health on NursingJobs.Now](https://nursingjobs.now/employers/rochester-regional-health?utm_source=github&utm_medium=lpn-jobs-list) has all of its jobs.
 
 "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
@@ -13,8 +13,6 @@ description: "Open LPN and LVN jobs at Rochester Regional Health, with the pay e
 
 | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|
-| [Licensed Practical Nurse - Cardiovascular Unit - Rochester, NY](https://nursingjobs.now/jobs/rochester-regional-health/licensed-practical-nurse-cardiovascular-unit-rochester-ny?utm_source=github&utm_medium=lpn-jobs-list) | Rochester, NY |  | Dec 28 |
-| [LPN - GI - Rochester, NY](https://nursingjobs.now/jobs/rochester-regional-health/lpn-gi-rochester-ny?utm_source=github&utm_medium=lpn-jobs-list) | Rochester, NY | $27.54 - $33.66/hour | Dec 15 |
 | [LPN -Henrietta Medical Campus - Henrietta, NY](https://nursingjobs.now/jobs/rochester-regional-health/lpn-henrietta-medical-campus-henrietta-ny?utm_source=github&utm_medium=lpn-jobs-list) | Henrietta, NY | $26.52 - $32.64/hour | Dec 7 |
 | [LPN - Central Team - Rochester, NY](https://nursingjobs.now/jobs/rochester-regional-health/lpn-central-team-rochester-ny?utm_source=github&utm_medium=lpn-jobs-list) | Rochester, NY | $26.52 - $32.64/hour | Dec 3 |
 | [LPN - Finger Lakes Medical Associates - Geneva - Geneva, NY](https://nursingjobs.now/jobs/rochester-regional-health/lpn-finger-lakes-medical-associates-geneva-geneva-ny?utm_source=github&utm_medium=lpn-jobs-list) | Geneva, NY | $26.00 - $32.00/hour | Dec 1 |

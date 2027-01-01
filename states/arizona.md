@@ -19,11 +19,11 @@ Every open job by city area, with pay and employers: [Phoenix, AZ](https://nursi
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| CVS Health | [Licensed Practical Nurse (LPN)](https://nursingjobs.now/jobs/cvs-health/licensed-practical-nurse-lpn?utm_source=github&utm_medium=lpn-jobs-list) | Tucson, AZ | $21.10-$58.40/hr | Dec 31 |
 | Maxim Healthcare Services | [LPN Homecare](https://nursingjobs.now/jobs/maxim-healthcare-services/lpn-homecare?utm_source=github&utm_medium=lpn-jobs-list) | Tucson, Glendale and 1 more, AZ |  | Dec 31 |
 | UnitedHealth Group | [Licensed Practical Nurse](https://nursingjobs.now/jobs/unitedhealth-group/licensed-practical-nurse?utm_source=github&utm_medium=lpn-jobs-list) | Phoenix, AZ |  | Dec 31 |
 | Life Care Centers of America | [LPN Licensed Practical Nurse](https://nursingjobs.now/jobs/life-care-centers-of-america/lpn-licensed-practical-nurse?utm_source=github&utm_medium=lpn-jobs-list) | Mesa, Globe and 5 more, AZ |  | Dec 30 |
 | Life Care Centers of America | [Treatment Nurse (Licensed Practical Nurse/LPN)](https://nursingjobs.now/jobs/life-care-centers-of-america/treatment-nurse-licensed-practical-nurse-lpn?utm_source=github&utm_medium=lpn-jobs-list) | Phoenix and Chandler, AZ |  | Dec 30 |
+| Encompass Health | [LPN/LVN](https://nursingjobs.now/jobs/encompass-health/lpn-lvn?utm_source=github&utm_medium=lpn-jobs-list) | Mesa, Tucson and 1 more, AZ |  | Dec 28 |
 | Life Care Centers of America | [MDS Nurse (Licensed Practical Nurse/LPN)](https://nursingjobs.now/jobs/life-care-centers-of-america/mds-nurse-licensed-practical-nurse-lpn?utm_source=github&utm_medium=lpn-jobs-list) | Chandler, Scottsdale and 1 more, AZ |  | Dec 28 |
 | Maxim Healthcare Services | [Pediatric Nights LPN](https://nursingjobs.now/jobs/maxim-healthcare-services/pediatric-nights-lpn?utm_source=github&utm_medium=lpn-jobs-list) | Gilbert, AZ | $28 - $32 per hour | Dec 23 |
 | Life Care Centers of America | [Licensed Practical Nurse (LPN) Infection Preventionist](https://nursingjobs.now/jobs/life-care-centers-of-america/licensed-practical-nurse-lpn-infection-preventionist?utm_source=github&utm_medium=lpn-jobs-list) | Phoenix, AZ |  | Dec 22 |
@@ -42,6 +42,7 @@ Every open job by city area, with pay and employers: [Phoenix, AZ](https://nursi
 | Agape Hospice | [LPN PRN (NE)](https://nursingjobs.now/jobs/agape-hospice/lpn-prn-ne?utm_source=github&utm_medium=lpn-jobs-list) | Green Valley, AZ |  | Dec 31 |
 | Angels of Care Pediatric Home Health | [LPN / RN Home Health Nurse](https://nursingjobs.now/jobs/angels-of-care-pediatric-home-health/lpn-rn-home-health-nurse?utm_source=github&utm_medium=lpn-jobs-list) | Mesa, Surprise and 12 more, AZ |  | Dec 31 |
 | Angels of Care Pediatric Home Health | [LPN / RN Pediatric Home Health Nurse](https://nursingjobs.now/jobs/angels-of-care-pediatric-home-health/lpn-rn-pediatric-home-health-nurse?utm_source=github&utm_medium=lpn-jobs-list) | Eloy, AZ |  | Dec 31 |
+| CVS Health | [Licensed Practical Nurse (LPN)](https://nursingjobs.now/jobs/cvs-health/licensed-practical-nurse-lpn?utm_source=github&utm_medium=lpn-jobs-list) | Tucson, AZ | $21.10-$58.40/hr | Dec 31 |
 | Nursa | [Per Diem Licensed Practical Nurse LPN - Skilled Nursing $35.01 per hour - Tucson, AZ](https://nursingjobs.now/jobs/nursa/per-diem-licensed-practical-nurse-lpn-skilled-nursing-35-01-per-hour-tucson-az?utm_source=github&utm_medium=lpn-jobs-list) | Tucson, AZ | $35.01/hr | Dec 31 |
 | PACS Group | [LPN Full Time](https://nursingjobs.now/jobs/pacs-group/lpn-full-time?utm_source=github&utm_medium=lpn-jobs-list) | Phoenix, AZ |  | Dec 31 |
 | UnitedHealth Group | [Licensed Practical Nurse LPN](https://nursingjobs.now/jobs/unitedhealth-group/licensed-practical-nurse-lpn?utm_source=github&utm_medium=lpn-jobs-list) | Lake Havasu City, AZ | $22.39-$37.31/hr | Dec 31 |
@@ -58,7 +59,6 @@ Every open job by city area, with pay and employers: [Phoenix, AZ](https://nursi
 | Kingman Regional Medical Center | [LPN or Medical Assistant - Mohave Surgical](https://nursingjobs.now/jobs/kingman-regional-medical-center/lpn-or-medical-assistant-mohave-surgical?utm_source=github&utm_medium=lpn-jobs-list) | Kingman, AZ |  | Dec 29 |
 | PACS Group | [LPN-PRN](https://nursingjobs.now/jobs/pacs-group/lpn-prn?utm_source=github&utm_medium=lpn-jobs-list) | Mesa, AZ |  | Dec 29 |
 | Sono Bello | [Licensed Practical Nurse](https://nursingjobs.now/jobs/sono-bello/licensed-practical-nurse?utm_source=github&utm_medium=lpn-jobs-list) | Scottsdale, AZ |  | Dec 28 |
-| Encompass Health | [LPN/LVN](https://nursingjobs.now/jobs/encompass-health/lpn-lvn?utm_source=github&utm_medium=lpn-jobs-list) | Mesa, Tucson and 1 more, AZ |  | Dec 28 |
 | BAYADA Home Health Care | [Licensed Practical Nurse, (LPN) - Home Health](https://nursingjobs.now/jobs/bayada/licensed-practical-nurse-lpn-home-health?utm_source=github&utm_medium=lpn-jobs-list) | Green Valley and Tucson, AZ |  | Dec 24 |
 | Ironwood Cancer & Research Centers | [LPN - Triage Float Position (IV Certified Required)-Scottsdale](https://nursingjobs.now/jobs/ironwood-cancer-and-research-centers/lpn-triage-float-position-iv-certified-required-scottsdale?utm_source=github&utm_medium=lpn-jobs-list) | Scottsdale, AZ |  | Dec 24 |
 | Angels of Care Pediatric Home Health | [Overnights - LPN / RN Home Health Nurse](https://nursingjobs.now/jobs/angels-of-care-pediatric-home-health/overnights-lpn-rn-home-health-nurse?utm_source=github&utm_medium=lpn-jobs-list) | Scottsdale and Phoenix, AZ |  | Dec 24 |

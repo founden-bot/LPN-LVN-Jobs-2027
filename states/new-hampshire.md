@@ -15,22 +15,16 @@ Jobs whose page takes you straight to the application come first, then the newes
 
 Choose a first day of work. Confirm the onboarding deadline with the agency.
 
-- [Jan 16 to Jan 31, 2027](https://nursingjobs.now/nursing-jobs-by-start-date?type=travel&license=lpn&state=NH&from=2027-01-16&to=2027-01-31&utm_campaign=license-starts&utm_source=github&utm_medium=lpn-jobs-list) · 2 contracts
-
-One schedule from these dates
-
-- [1 LPN contract starting Jan 26, 2027 at 40 hours a week](https://nursingjobs.now/nursing-jobs-by-start-date?type=travel&license=lpn&from=2027-01-26&hours=40&state=NH&utm_campaign=travel-hours&utm_source=github&utm_medium=lpn-jobs-list#results)
+- [Jan 16 to Jan 31, 2027](https://nursingjobs.now/nursing-jobs-by-start-date?type=travel&license=lpn&state=NH&from=2027-01-16&to=2027-01-31&utm_campaign=license-starts&utm_source=github&utm_medium=lpn-jobs-list) · 1 contract
 
 By city: [Claremont](../cities/claremont-nh.md) (17)
 
 Every open job by city area, with pay and employers: [Boston, MA](https://nursingjobs.now/occupations/licensed-practical-nurse/in/boston-ma?utm_source=github&utm_medium=lpn-jobs-list) (186), [Manchester, NH](https://nursingjobs.now/occupations/licensed-practical-nurse/in/manchester-nh?utm_source=github&utm_medium=lpn-jobs-list) (40).
 
-**136 open in New Hampshire. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $32.13 and $37.88, with $36.42 in the middle. The 42 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/licensed-practical-nurse/new-hampshire?utm_source=github&utm_medium=lpn-jobs-list).
+**136 open in New Hampshire. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $32.13 and $37.88, with $36.42 in the middle. The 40 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/licensed-practical-nurse/new-hampshire?utm_source=github&utm_medium=lpn-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| BAYADA Home Health Care | [Licensed Practical Nurse- Home Health](https://nursingjobs.now/jobs/bayada/licensed-practical-nurse-home-health?utm_source=github&utm_medium=lpn-jobs-list) | Manchester, NH |  | Dec 23 |
-| Sevita | [Licensed Practical Nurse](https://nursingjobs.now/jobs/sevita/licensed-practical-nurse?utm_source=github&utm_medium=lpn-jobs-list) | Chichester, NH |  | Dec 23 |
 | TotalMed | [Travel LPN - Long-Term Care (LTC)](https://nursingjobs.now/jobs/totalmed/travel-lpn-long-term-care-ltc?utm_source=github&utm_medium=lpn-jobs-list) | Unity, NH | $718-$2,221/wk | Jan 1 |
 | Concentric Healthcare Solutions | [LPN/ LVN](https://nursingjobs.now/jobs/concentric-healthcare-solutions/lpn-lvn?utm_source=github&utm_medium=lpn-jobs-list) | Lebanon and Rochester, NH |  | Jan 1 |
 | Converdia Health Staffing | [Travel LPN - LTC](https://nursingjobs.now/jobs/converdia-health-staffing/travel-lpn-ltc?utm_source=github&utm_medium=lpn-jobs-list) | Claremont, NH | $1,030-$2,229/wk | Jan 1 |

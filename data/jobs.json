@@ -184,20 +184,6 @@
    "url": "https://nursingjobs.now/jobs/unitedhealth-group/licensed-practical-nurse?utm_source=github&utm_medium=lpn-jobs-list"
   },
   {
-   "title": "LPN, Home Health",
-   "employer": "UnitedHealth Group",
-   "where": "Opp and Arab, AL",
-   "states": [
-    "AL",
-    "AZ",
-    "RI",
-    "WA"
-   ],
-   "pay": "$21.11–$46.68/hr",
-   "posted_on": "2026-12-30",
-   "url": "https://nursingjobs.now/jobs/unitedhealth-group/lpn-home-health?utm_source=github&utm_medium=lpn-jobs-list"
-  },
-  {
    "title": "LPN Homecare - Weekends",
    "employer": "Maxim Healthcare Services",
    "where": "Prattville, AL",
@@ -611,6 +597,20 @@
    ],
    "posted_on": "2026-12-30",
    "url": "https://nursingjobs.now/jobs/uab-medicine/lpn-licensed-practical-clinic-nurse-obgyn-clinic?utm_source=github&utm_medium=lpn-jobs-list"
+  },
+  {
+   "title": "LPN, Home Health",
+   "employer": "UnitedHealth Group",
+   "where": "Opp and Arab, AL",
+   "states": [
+    "AL",
+    "AZ",
+    "RI",
+    "WA"
+   ],
+   "pay": "$21.11–$46.68/hr",
+   "posted_on": "2026-12-30",
+   "url": "https://nursingjobs.now/jobs/unitedhealth-group/lpn-home-health?utm_source=github&utm_medium=lpn-jobs-list"
   },
   {
    "title": "Licensed Practical Nurse (LPN) Clinic",
@@ -1248,25 +1248,6 @@
    "url": "https://nursingjobs.now/jobs/onestaff-medical/travel-licensed-practical-nurse-lpn-ambulatory-care-unit-acu-bethel-ak?utm_source=github&utm_medium=lpn-jobs-list"
   },
   {
-   "title": "Licensed Practical Nurse (LPN)",
-   "employer": "CVS Health",
-   "where": "Tucson, AZ",
-   "states": [
-    "AZ",
-    "KS",
-    "MN",
-    "MO",
-    "NV",
-    "NC",
-    "OH",
-    "SC",
-    "WA"
-   ],
-   "pay": "$21.10–$58.40/hr",
-   "posted_on": "2026-12-31",
-   "url": "https://nursingjobs.now/jobs/cvs-health/licensed-practical-nurse-lpn?utm_source=github&utm_medium=lpn-jobs-list"
-  },
-  {
    "title": "LPN Licensed Practical Nurse",
    "employer": "Life Care Centers of America",
    "where": "Mesa, Globe and 5 more, AZ",
@@ -1310,6 +1291,26 @@
    ],
    "posted_on": "2026-12-30",
    "url": "https://nursingjobs.now/jobs/life-care-centers-of-america/treatment-nurse-licensed-practical-nurse-lpn?utm_source=github&utm_medium=lpn-jobs-list"
+  },
+  {
+   "title": "LPN/LVN",
+   "employer": "Encompass Health",
+   "where": "Mesa, Tucson and 1 more, AZ",
+   "states": [
+    "AZ",
+    "AR",
+    "CO",
+    "ID",
+    "KY",
+    "ME",
+    "MD",
+    "NV",
+    "SC",
+    "UT",
+    "WV"
+   ],
+   "posted_on": "2026-12-28",
+   "url": "https://nursingjobs.now/jobs/encompass-health/lpn-lvn?utm_source=github&utm_medium=lpn-jobs-list"
   },
   {
    "title": "MDS Nurse (Licensed Practical Nurse/LPN)",
@@ -1520,6 +1521,25 @@
    "url": "https://nursingjobs.now/jobs/angels-of-care-pediatric-home-health/lpn-rn-pediatric-home-health-nurse?utm_source=github&utm_medium=lpn-jobs-list"
   },
   {
+   "title": "Licensed Practical Nurse (LPN)",
+   "employer": "CVS Health",
+   "where": "Tucson, AZ",
+   "states": [
+    "AZ",
+    "KS",
+    "MN",
+    "MO",
+    "NV",
+    "NC",
+    "OH",
+    "SC",
+    "WA"
+   ],
+   "pay": "$21.10–$58.40/hr",
+   "posted_on": "2026-12-31",
+   "url": "https://nursingjobs.now/jobs/cvs-health/licensed-practical-nurse-lpn?utm_source=github&utm_medium=lpn-jobs-list"
+  },
+  {
    "title": "Per Diem Licensed Practical Nurse LPN - Skilled Nursing $35.01 per hour - Tucson, AZ",
    "employer": "Nursa",
    "where": "Tucson, AZ",
@@ -1686,26 +1706,6 @@
    "url": "https://nursingjobs.now/jobs/pacs-group/lpn-prn?utm_source=github&utm_medium=lpn-jobs-list"
   },
   {
-   "title": "LPN/LVN",
-   "employer": "Encompass Health",
-   "where": "Mesa, Tucson and 1 more, AZ",
-   "states": [
-    "AZ",
-    "AR",
-    "CO",
-    "ID",
-    "KY",
-    "ME",
-    "MD",
-    "NV",
-    "SC",
-    "UT",
-    "WV"
-   ],
-   "posted_on": "2026-12-28",
-   "url": "https://nursingjobs.now/jobs/encompass-health/lpn-lvn?utm_source=github&utm_medium=lpn-jobs-list"
-  },
-  {
    "title": "Licensed Practical Nurse, (LPN) - Home Health",
    "employer": "BAYADA Home Health Care",
    "where": "Green Valley and Tucson, AZ",
@@ -1763,7 +1763,6 @@
     "MA",
     "MN",
     "MS",
-    "NH",
     "RI",
     "TN",
     "VA",
@@ -1844,19 +1843,6 @@
    ],
    "posted_on": "2026-12-31",
    "url": "https://nursingjobs.now/jobs/mercy/primary-care-assistant-lpn-chaffee-crossing-clinic?utm_source=github&utm_medium=lpn-jobs-list"
-  },
-  {
-   "title": "LPN",
-   "employer": "UnitedHealth Group",
-   "where": "Springdale, AR",
-   "states": [
-    "AR",
-    "FL",
-    "WV"
-   ],
-   "pay": "$22.39–$38/hr",
-   "posted_on": "2026-12-29",
-   "url": "https://nursingjobs.now/jobs/unitedhealth-group/lpn?utm_source=github&utm_medium=lpn-jobs-list"
   },
   {
    "title": "LPN",
@@ -2169,6 +2155,19 @@
    ],
    "posted_on": "2026-12-29",
    "url": "https://nursingjobs.now/jobs/baptist-health-arkansas/clinic-nurse-lpn?utm_source=github&utm_medium=lpn-jobs-list"
+  },
+  {
+   "title": "LPN",
+   "employer": "UnitedHealth Group",
+   "where": "Springdale, AR",
+   "states": [
+    "AR",
+    "FL",
+    "WV"
+   ],
+   "pay": "$22.39–$38/hr",
+   "posted_on": "2026-12-29",
+   "url": "https://nursingjobs.now/jobs/unitedhealth-group/lpn?utm_source=github&utm_medium=lpn-jobs-list"
   },
   {
    "title": "LPN-PRN",
@@ -2703,18 +2702,6 @@
    ],
    "posted_on": "2026-12-14",
    "url": "https://nursingjobs.now/jobs/maxim-healthcare-services/lvn-1-on-1-pdn-weekly-pay-flexible?utm_source=github&utm_medium=lpn-jobs-list"
-  },
-  {
-   "title": "Licensed Vocational Nurse (LVN)",
-   "employer": "CVS Health",
-   "where": "Rancho Bernardo and El Cajon, CA",
-   "states": [
-    "CA",
-    "TX"
-   ],
-   "pay": "$22.40–$48.67/hr",
-   "posted_on": "2026-12-08",
-   "url": "https://nursingjobs.now/jobs/cvs-health/licensed-vocational-nurse-lvn?utm_source=github&utm_medium=lpn-jobs-list"
   },
   {
    "title": "LPN LVN - Urgent Care",
@@ -3916,60 +3903,6 @@
    "url": "https://nursingjobs.now/jobs/care-options-for-kids/licensed-practical-nurse-lpn?utm_source=github&utm_medium=lpn-jobs-list"
   },
   {
-   "title": "LPN - Pediatric Home Care",
-   "employer": "BAYADA Home Health Care",
-   "where": "Dover, DE",
-   "states": [
-    "DE"
-   ],
-   "pay": "$28–$40/hr",
-   "posted_on": "2026-12-28",
-   "url": "https://nursingjobs.now/jobs/bayada/lpn-pediatric-home-care?utm_source=github&utm_medium=lpn-jobs-list"
-  },
-  {
-   "title": "LPN – Adult / Pediatric Home Care",
-   "employer": "BAYADA Home Health Care",
-   "where": "Middletown, DE",
-   "states": [
-    "DE"
-   ],
-   "posted_on": "2026-12-11",
-   "url": "https://nursingjobs.now/jobs/bayada/lpn-adult-pediatric-home-care?utm_source=github&utm_medium=lpn-jobs-list"
-  },
-  {
-   "title": "Pediatric Licensed Practical Nurse",
-   "employer": "BAYADA Home Health Care",
-   "where": "Newark, DE",
-   "states": [
-    "DE"
-   ],
-   "pay": "up to $40/hour",
-   "posted_on": "2026-12-11",
-   "url": "https://nursingjobs.now/jobs/bayada/pediatric-licensed-practical-nurse?utm_source=github&utm_medium=lpn-jobs-list"
-  },
-  {
-   "title": "Licensed Practical Nurse (LPN) - Adult Trach & Vent",
-   "employer": "BAYADA Home Health Care",
-   "where": "New Castle, DE",
-   "states": [
-    "DE"
-   ],
-   "pay": "up to $40/hour",
-   "posted_on": "2026-12-11",
-   "url": "https://nursingjobs.now/jobs/bayada/licensed-practical-nurse-lpn-adult-trach-vent?utm_source=github&utm_medium=lpn-jobs-list"
-  },
-  {
-   "title": "Licensed Practical Nurse - Pediatrics",
-   "employer": "BAYADA Home Health Care",
-   "where": "Bear, DE",
-   "states": [
-    "DE"
-   ],
-   "pay": "up to $40/hour",
-   "posted_on": "2026-12-11",
-   "url": "https://nursingjobs.now/jobs/bayada/licensed-practical-nurse-pediatrics?utm_source=github&utm_medium=lpn-jobs-list"
-  },
-  {
    "title": "Licensed Practical Nurse - PT Eastern Sussex County",
    "employer": "UnitedHealth Group",
    "where": "Georgetown, DE",
@@ -3979,72 +3912,6 @@
    "pay": "$24.87 - $37.31 hourly",
    "posted_on": "2026-12-09",
    "url": "https://nursingjobs.now/jobs/unitedhealth-group/licensed-practical-nurse-pt-eastern-sussex-county?utm_source=github&utm_medium=lpn-jobs-list"
-  },
-  {
-   "title": "STAT LPN - Overnights",
-   "employer": "BAYADA Home Health Care",
-   "where": "Millsboro, DE",
-   "states": [
-    "DE"
-   ],
-   "pay": "$50/Hour",
-   "posted_on": "2026-11-25",
-   "url": "https://nursingjobs.now/jobs/bayada/stat-lpn-overnights?utm_source=github&utm_medium=lpn-jobs-list"
-  },
-  {
-   "title": "LPN - Weekend Shifts",
-   "employer": "BAYADA Home Health Care",
-   "where": "Milford, DE",
-   "states": [
-    "DE"
-   ],
-   "pay": "up to $40 HOURLY",
-   "posted_on": "2026-11-25",
-   "url": "https://nursingjobs.now/jobs/bayada/lpn-weekend-shifts?utm_source=github&utm_medium=lpn-jobs-list"
-  },
-  {
-   "title": "LPN - Overnight Nursing",
-   "employer": "BAYADA Home Health Care",
-   "where": "Dover, DE",
-   "states": [
-    "DE"
-   ],
-   "pay": "up to $40 HOURLY",
-   "posted_on": "2026-11-25",
-   "url": "https://nursingjobs.now/jobs/bayada/lpn-overnight-nursing?utm_source=github&utm_medium=lpn-jobs-list"
-  },
-  {
-   "title": "LPN - Pediatric Home Care Nurse",
-   "employer": "BAYADA Home Health Care",
-   "where": "Lewes, DE",
-   "states": [
-    "DE"
-   ],
-   "pay": "$30-40 HOURLY",
-   "posted_on": "2026-11-25",
-   "url": "https://nursingjobs.now/jobs/bayada/lpn-pediatric-home-care-nurse?utm_source=github&utm_medium=lpn-jobs-list"
-  },
-  {
-   "title": "LPN – Adult Private Duty Nursing",
-   "employer": "BAYADA Home Health Care",
-   "where": "Dover, DE",
-   "states": [
-    "DE"
-   ],
-   "pay": "$30-40 HOURLY",
-   "posted_on": "2026-11-25",
-   "url": "https://nursingjobs.now/jobs/bayada/lpn-adult-private-duty-nursing?utm_source=github&utm_medium=lpn-jobs-list"
-  },
-  {
-   "title": "LPN - Adult Home Care",
-   "employer": "BAYADA Home Health Care",
-   "where": "Seaford, DE",
-   "states": [
-    "DE"
-   ],
-   "pay": "up to $40/hr",
-   "posted_on": "2026-11-25",
-   "url": "https://nursingjobs.now/jobs/bayada/lpn-adult-home-care?utm_source=github&utm_medium=lpn-jobs-list"
   },
   {
    "title": "Licensed Practical Nurse (LPN) – SIGN ON BONUS",
@@ -4057,16 +3924,6 @@
    ],
    "posted_on": "2026-11-05",
    "url": "https://nursingjobs.now/jobs/care-options-for-kids/licensed-practical-nurse-lpn-sign-on-bonus?utm_source=github&utm_medium=lpn-jobs-list"
-  },
-  {
-   "title": "LPN - Overnight Transition Team",
-   "employer": "BAYADA Home Health Care",
-   "where": "New Castle, DE",
-   "states": [
-    "DE"
-   ],
-   "posted_on": "2026-10-07",
-   "url": "https://nursingjobs.now/jobs/bayada/lpn-overnight-transition-team?utm_source=github&utm_medium=lpn-jobs-list"
   },
   {
    "title": "Licensed Practical Charge Nurse (LPN)",
@@ -4106,6 +3963,17 @@
    "pay": "$1,287–$1,638/wk",
    "posted_on": "2026-12-30",
    "url": "https://nursingjobs.now/jobs/malone-healthcare/home-health-lvn-lpn?utm_source=github&utm_medium=lpn-jobs-list"
+  },
+  {
+   "title": "LPN - Pediatric Home Care",
+   "employer": "BAYADA Home Health Care",
+   "where": "Dover, DE",
+   "states": [
+    "DE"
+   ],
+   "pay": "$28–$40/hr",
+   "posted_on": "2026-12-28",
+   "url": "https://nursingjobs.now/jobs/bayada/lpn-pediatric-home-care?utm_source=github&utm_medium=lpn-jobs-list"
   },
   {
    "title": "Licensed Practical Nurse LPN",
@@ -4155,8 +4023,7 @@
    "employer": "BAYADA Home Health Care",
    "where": "Harrington and Magnolia, DE",
    "states": [
-    "DE",
-    "NH"
+    "DE"
    ],
    "posted_on": "2026-12-23",
    "url": "https://nursingjobs.now/jobs/bayada/licensed-practical-nurse-home-health?utm_source=github&utm_medium=lpn-jobs-list"
@@ -4449,17 +4316,6 @@
    "pay": "$25-$28/hr",
    "posted_on": "2026-12-28",
    "url": "https://nursingjobs.now/jobs/maxim-healthcare-services/lpn-1-1-pediatric-home-care?utm_source=github&utm_medium=lpn-jobs-list"
-  },
-  {
-   "title": "LVN / LPN",
-   "employer": "CVS Health",
-   "where": "Tampa and Lutz, FL",
-   "states": [
-    "FL"
-   ],
-   "pay": "$22.40 - $48.67/hour",
-   "posted_on": "2026-12-24",
-   "url": "https://nursingjobs.now/jobs/cvs-health/lvn-lpn?utm_source=github&utm_medium=lpn-jobs-list"
   },
   {
    "title": "Licensed Practical Nurse (Pediatric) - $1000 SIGN-ON BONUS - Trach/Vent",
@@ -5674,6 +5530,17 @@
    "url": "https://nursingjobs.now/jobs/hawaii-health-systems/licensed-practical-nurse-fp?utm_source=github&utm_medium=lpn-jobs-list"
   },
   {
+   "title": "Licensed Practical Nurse |$7,500 Bonus| Pediatrics",
+   "employer": "Heritage Health",
+   "where": "Hayden, ID",
+   "states": [
+    "ID"
+   ],
+   "pay": "$30.79-$43.82/hr",
+   "posted_on": "2026-12-17",
+   "url": "https://nursingjobs.now/jobs/heritage-health/licensed-practical-nurse-7-500-bonus-pediatrics?utm_source=github&utm_medium=lpn-jobs-list"
+  },
+  {
    "title": "LPN/RN | Part-Time",
    "employer": "North Canyon Medical Center",
    "where": "Gooding, ID",
@@ -5821,17 +5688,6 @@
    ],
    "posted_on": "2026-12-18",
    "url": "https://nursingjobs.now/jobs/kootenai-health/medical-assistant-certified-cma-or-licensed-practical-nurse-lpn-khc?utm_source=github&utm_medium=lpn-jobs-list"
-  },
-  {
-   "title": "Licensed Practical Nurse |$7,500 Bonus| Pediatrics",
-   "employer": "Heritage Health",
-   "where": "Hayden, ID",
-   "states": [
-    "ID"
-   ],
-   "pay": "$30.79-$43.82/hr",
-   "posted_on": "2026-12-17",
-   "url": "https://nursingjobs.now/jobs/heritage-health/licensed-practical-nurse-7-500-bonus-pediatrics?utm_source=github&utm_medium=lpn-jobs-list"
   },
   {
    "title": "Licensed Practical Nurse (LPN) - Home Health - PRN",
@@ -7289,16 +7145,6 @@
    "pay": "$30–$38/hr",
    "posted_on": "2026-12-31",
    "url": "https://nursingjobs.now/jobs/maxim-healthcare-services/lpn-homecare-evening-shift?utm_source=github&utm_medium=lpn-jobs-list"
-  },
-  {
-   "title": "Ambulatory Clinic LPN/MA - Family Medicine",
-   "employer": "The University of Kansas Health System",
-   "where": "Kansas City and Olathe, KS",
-   "states": [
-    "KS"
-   ],
-   "posted_on": "2026-12-20",
-   "url": "https://nursingjobs.now/jobs/the-university-of-kansas-health-system/ambulatory-clinic-lpn-ma-family-medicine?utm_source=github&utm_medium=lpn-jobs-list"
   },
   {
    "title": "LPN or RN - FT Nights (Weekends) - Hoeger House - Post Acute Care",
@@ -10124,8 +9970,7 @@
    "employer": "BAYADA Home Health Care",
    "where": "St. James, Blue Earth and 7 more, MN",
    "states": [
-    "MN",
-    "NJ"
+    "MN"
    ],
    "pay": "$27–$32/hr",
    "posted_on": "2026-12-30",
@@ -12300,114 +12145,6 @@
    "url": "https://nursingjobs.now/jobs/armstaffing/travel-lpn-ltc-claremont-nh-1630-est-wkly-claremont-nh?utm_source=github&utm_medium=lpn-jobs-list"
   },
   {
-   "title": "Licensed Practical Nurse - 1:1 Home Care",
-   "employer": "BAYADA Home Health Care",
-   "where": "Piscataway Township and Englishtown, NJ",
-   "states": [
-    "NJ"
-   ],
-   "pay": "$32–$35/hr",
-   "posted_on": "2026-12-31",
-   "url": "https://nursingjobs.now/jobs/bayada/licensed-practical-nurse-1-1-home-care?utm_source=github&utm_medium=lpn-jobs-list"
-  },
-  {
-   "title": "Adult/Pediatric Home Care - Licensed Practical Nurse",
-   "employer": "BAYADA Home Health Care",
-   "where": "Somerset, Bridgewater Township and 1 more, NJ",
-   "states": [
-    "NJ"
-   ],
-   "pay": "up to $35/hr",
-   "posted_on": "2026-12-31",
-   "url": "https://nursingjobs.now/jobs/bayada/adult-pediatric-home-care-licensed-practical-nurse?utm_source=github&utm_medium=lpn-jobs-list"
-  },
-  {
-   "title": "LPN - Private Duty 1:1 Homecare",
-   "employer": "BAYADA Home Health Care",
-   "where": "Millville and Toms River Township, NJ",
-   "states": [
-    "NJ"
-   ],
-   "pay": "$28–$39/hr",
-   "posted_on": "2026-12-30",
-   "url": "https://nursingjobs.now/jobs/bayada/lpn-private-duty-1-1-homecare?utm_source=github&utm_medium=lpn-jobs-list"
-  },
-  {
-   "title": "Private Duty 1:1 Homecare LPN",
-   "employer": "BAYADA Home Health Care",
-   "where": "National Park, NJ",
-   "states": [
-    "NJ"
-   ],
-   "pay": "$28-$38 hourly",
-   "posted_on": "2026-12-30",
-   "url": "https://nursingjobs.now/jobs/bayada/private-duty-1-1-homecare-lpn?utm_source=github&utm_medium=lpn-jobs-list"
-  },
-  {
-   "title": "LPN - Home Care",
-   "employer": "BAYADA Home Health Care",
-   "where": "Phillipsburg, NJ",
-   "states": [
-    "NJ"
-   ],
-   "posted_on": "2026-12-29",
-   "url": "https://nursingjobs.now/jobs/bayada/lpn-home-care?utm_source=github&utm_medium=lpn-jobs-list"
-  },
-  {
-   "title": "1:1 Pediatric Private Duty Licensed Practical Nurse",
-   "employer": "BAYADA Home Health Care",
-   "where": "Woodbine, NJ",
-   "states": [
-    "NJ"
-   ],
-   "pay": "up to $33/hr",
-   "posted_on": "2026-12-24",
-   "url": "https://nursingjobs.now/jobs/bayada/1-1-pediatric-private-duty-licensed-practical-nurse?utm_source=github&utm_medium=lpn-jobs-list"
-  },
-  {
-   "title": "1:1 Private Duty Homecare - Licensed Practical Nurse",
-   "employer": "BAYADA Home Health Care",
-   "where": "Absecon, NJ",
-   "states": [
-    "NJ"
-   ],
-   "pay": "up to $33/hr",
-   "posted_on": "2026-12-24",
-   "url": "https://nursingjobs.now/jobs/bayada/1-1-private-duty-homecare-licensed-practical-nurse?utm_source=github&utm_medium=lpn-jobs-list"
-  },
-  {
-   "title": "Licensed Practical Nurse - Adult/Pediatric Homecare",
-   "employer": "BAYADA Home Health Care",
-   "where": "Mays Landing, NJ",
-   "states": [
-    "NJ"
-   ],
-   "pay": "up to $35/hr",
-   "posted_on": "2026-12-24",
-   "url": "https://nursingjobs.now/jobs/bayada/licensed-practical-nurse-adult-pediatric-homecare?utm_source=github&utm_medium=lpn-jobs-list"
-  },
-  {
-   "title": "Licensed Practical Nurse - 1:1 Homecare",
-   "employer": "BAYADA Home Health Care",
-   "where": "Ventnor City, NJ",
-   "states": [
-    "NJ"
-   ],
-   "pay": "up to $33/hr",
-   "posted_on": "2026-12-24",
-   "url": "https://nursingjobs.now/jobs/bayada/licensed-practical-nurse-1-1-homecare?utm_source=github&utm_medium=lpn-jobs-list"
-  },
-  {
-   "title": "LPN- Licensed Practical Nurse",
-   "employer": "BAYADA Home Health Care",
-   "where": "Passaic, Hackensack and 1 more, NJ",
-   "states": [
-    "NJ"
-   ],
-   "posted_on": "2026-12-22",
-   "url": "https://nursingjobs.now/jobs/bayada/lpn-licensed-practical-nurse?utm_source=github&utm_medium=lpn-jobs-list"
-  },
-  {
    "title": "Pediatric LPN",
    "employer": "Affirmed Home Care",
    "where": "Vernon Township, Newark and 9 more, NJ",
@@ -12419,84 +12156,6 @@
    "url": "https://nursingjobs.now/jobs/affirmed-home-care/pediatric-lpn?utm_source=github&utm_medium=lpn-jobs-list"
   },
   {
-   "title": "LPN- 1:1",
-   "employer": "BAYADA Home Health Care",
-   "where": "Newark and Newton, NJ",
-   "states": [
-    "NJ"
-   ],
-   "pay": "$30–$35/hr",
-   "posted_on": "2026-12-17",
-   "url": "https://nursingjobs.now/jobs/bayada/lpn-1-1?utm_source=github&utm_medium=lpn-jobs-list"
-  },
-  {
-   "title": "Licensed Practical Nurse (LPN) | 1:1 - Home Care",
-   "employer": "BAYADA Home Health Care",
-   "where": "Lambertville, NJ",
-   "states": [
-    "NJ"
-   ],
-   "pay": "$28–$35/hr",
-   "posted_on": "2026-12-16",
-   "url": "https://nursingjobs.now/jobs/bayada/licensed-practical-nurse-lpn-1-1-home-care?utm_source=github&utm_medium=lpn-jobs-list"
-  },
-  {
-   "title": "Licensed Practical Nurse - Home Care",
-   "employer": "BAYADA Home Health Care",
-   "where": "Perth Amboy, NJ",
-   "states": [
-    "NJ",
-    "RI"
-   ],
-   "pay": "$26–$35/hr",
-   "posted_on": "2026-12-11",
-   "url": "https://nursingjobs.now/jobs/bayada/licensed-practical-nurse-home-care?utm_source=github&utm_medium=lpn-jobs-list"
-  },
-  {
-   "title": "Stability in Nursing - Private Duty LPN",
-   "employer": "BAYADA Home Health Care",
-   "where": "Collingswood, NJ",
-   "states": [
-    "NJ"
-   ],
-   "pay": "$29/hr - $35/hr",
-   "posted_on": "2026-12-10",
-   "url": "https://nursingjobs.now/jobs/bayada/stability-in-nursing-private-duty-lpn?utm_source=github&utm_medium=lpn-jobs-list"
-  },
-  {
-   "title": "Licensed Practical Nurse - (LPN) Adult Trach and Vent Home Care",
-   "employer": "BAYADA Home Health Care",
-   "where": "Willingboro Township, NJ",
-   "states": [
-    "NJ"
-   ],
-   "pay": "$40 per hour",
-   "posted_on": "2026-12-10",
-   "url": "https://nursingjobs.now/jobs/bayada/licensed-practical-nurse-lpn-adult-trach-and-vent-home-care?utm_source=github&utm_medium=lpn-jobs-list"
-  },
-  {
-   "title": "Baylor Weekends - Licensed Practical Nurse (LPN)",
-   "employer": "BAYADA Home Health Care",
-   "where": "Willingboro Township, NJ",
-   "states": [
-    "NJ"
-   ],
-   "pay": "$29 per hour",
-   "posted_on": "2026-12-10",
-   "url": "https://nursingjobs.now/jobs/bayada/baylor-weekends-licensed-practical-nurse-lpn?utm_source=github&utm_medium=lpn-jobs-list"
-  },
-  {
-   "title": "Adult and Pediatric Home Care - Licensed Practical Nurse (LPN)",
-   "employer": "BAYADA Home Health Care",
-   "where": "Willingboro Township, NJ",
-   "states": [
-    "NJ"
-   ],
-   "pay": "$29 to $32 per hour",
-   "posted_on": "2026-12-10",
-   "url": "https://nursingjobs.now/jobs/bayada/adult-and-pediatric-home-care-licensed-practical-nurse-lpn?utm_source=github&utm_medium=lpn-jobs-list"
-  },
-  {
    "title": "Licensed Practical Nurse LPN - Eastern Essex County",
    "employer": "UnitedHealth Group",
    "where": "Nutley Township, NJ",
@@ -12506,147 +12165,6 @@
    "pay": "$28.60 - $42.91 Hourly",
    "posted_on": "2026-12-10",
    "url": "https://nursingjobs.now/jobs/unitedhealth-group/licensed-practical-nurse-lpn-eastern-essex-county?utm_source=github&utm_medium=lpn-jobs-list"
-  },
-  {
-   "title": "Licensed Practical Nurse",
-   "employer": "BAYADA Home Health Care",
-   "where": "Perth Amboy and North Bergen Township, NJ",
-   "states": [
-    "NJ"
-   ],
-   "posted_on": "2026-12-09",
-   "url": "https://nursingjobs.now/jobs/bayada/licensed-practical-nurse?utm_source=github&utm_medium=lpn-jobs-list"
-  },
-  {
-   "title": "Private Duty LPN (Licensed Practical Nurse)",
-   "employer": "BAYADA Home Health Care",
-   "where": "Wayne Township and Mahwah Township, NJ",
-   "states": [
-    "NJ"
-   ],
-   "pay": "$30–$36/hr",
-   "posted_on": "2026-12-04",
-   "url": "https://nursingjobs.now/jobs/bayada/private-duty-lpn-licensed-practical-nurse?utm_source=github&utm_medium=lpn-jobs-list"
-  },
-  {
-   "title": "1:1 LPN (Licensed Practical Nurse)",
-   "employer": "BAYADA Home Health Care",
-   "where": "Clifton, Paramus and 1 more, NJ",
-   "states": [
-    "NJ"
-   ],
-   "pay": "$30–$36/hr",
-   "posted_on": "2026-12-04",
-   "url": "https://nursingjobs.now/jobs/bayada/1-1-lpn-licensed-practical-nurse?utm_source=github&utm_medium=lpn-jobs-list"
-  },
-  {
-   "title": "Day Shift LPN (Licensed Practical Nurse)",
-   "employer": "BAYADA Home Health Care",
-   "where": "West New York, NJ",
-   "states": [
-    "NJ"
-   ],
-   "pay": "$30.00-$35.00/Hour",
-   "posted_on": "2026-12-04",
-   "url": "https://nursingjobs.now/jobs/bayada/day-shift-lpn-licensed-practical-nurse?utm_source=github&utm_medium=lpn-jobs-list"
-  },
-  {
-   "title": "INFANT 1:1 Home Care- (LPN)",
-   "employer": "BAYADA Home Health Care",
-   "where": "Howell Township, NJ",
-   "states": [
-    "NJ"
-   ],
-   "pay": "$32 - $35/hour",
-   "posted_on": "2026-12-04",
-   "url": "https://nursingjobs.now/jobs/bayada/infant-1-1-home-care-lpn?utm_source=github&utm_medium=lpn-jobs-list"
-  },
-  {
-   "title": "Licensed Practical Nurse (LPN) - Overnights",
-   "employer": "BAYADA Home Health Care",
-   "where": "Asbury Park and Willingboro Township, NJ",
-   "states": [
-    "NJ"
-   ],
-   "pay": "$29–$35/hr",
-   "posted_on": "2026-12-04",
-   "url": "https://nursingjobs.now/jobs/bayada/licensed-practical-nurse-lpn-overnights?utm_source=github&utm_medium=lpn-jobs-list"
-  },
-  {
-   "title": "Licensed Practical Nurse (LPN)-Flexible 1:1 Home Care",
-   "employer": "BAYADA Home Health Care",
-   "where": "Neptune Township and Long Branch, NJ",
-   "states": [
-    "NJ"
-   ],
-   "pay": "$32-$35/hour",
-   "posted_on": "2026-12-04",
-   "url": "https://nursingjobs.now/jobs/bayada/licensed-practical-nurse-lpn-flexible-1-1-home-care?utm_source=github&utm_medium=lpn-jobs-list"
-  },
-  {
-   "title": "Licensed Practical Nurse - Flexible 1:1 Home Care",
-   "employer": "BAYADA Home Health Care",
-   "where": "Middletown Township, NJ",
-   "states": [
-    "NJ"
-   ],
-   "pay": "$32-$35/hour",
-   "posted_on": "2026-12-04",
-   "url": "https://nursingjobs.now/jobs/bayada/licensed-practical-nurse-flexible-1-1-home-care?utm_source=github&utm_medium=lpn-jobs-list"
-  },
-  {
-   "title": "Licensed Practical Nurse (LPN) - ADULT 1:1 Home Care",
-   "employer": "BAYADA Home Health Care",
-   "where": "Colts Neck Township, NJ",
-   "states": [
-    "NJ"
-   ],
-   "pay": "$32-$35/hour",
-   "posted_on": "2026-12-03",
-   "url": "https://nursingjobs.now/jobs/bayada/licensed-practical-nurse-lpn-adult-1-1-home-care?utm_source=github&utm_medium=lpn-jobs-list"
-  },
-  {
-   "title": "LPN-Licensed Practical Nurse-ED Full Time Nights",
-   "employer": "RWJBarnabas Health",
-   "where": "Lakewood Township, NJ",
-   "states": [
-    "NJ"
-   ],
-   "pay": "$30.04-$36.86/hr",
-   "posted_on": "2026-12-01",
-   "url": "https://nursingjobs.now/jobs/rwjbarnabas-health/lpn-licensed-practical-nurse-ed-full-time-nights?utm_source=github&utm_medium=lpn-jobs-list"
-  },
-  {
-   "title": "LPN - PDN",
-   "employer": "BAYADA Home Health Care",
-   "where": "Morristown, NJ",
-   "states": [
-    "NJ"
-   ],
-   "posted_on": "2026-11-26",
-   "url": "https://nursingjobs.now/jobs/bayada/lpn-pdn?utm_source=github&utm_medium=lpn-jobs-list"
-  },
-  {
-   "title": "Pediatric Trach and Vent Home Care - Licensed Practical Nurse",
-   "employer": "BAYADA Home Health Care",
-   "where": "Edison Township, NJ",
-   "states": [
-    "NJ"
-   ],
-   "pay": "up to $35/hr",
-   "posted_on": "2026-11-19",
-   "url": "https://nursingjobs.now/jobs/bayada/pediatric-trach-and-vent-home-care-licensed-practical-nurse?utm_source=github&utm_medium=lpn-jobs-list"
-  },
-  {
-   "title": "Pediatric Licensed Practical Nurse (LPN) - Home Care",
-   "employer": "BAYADA Home Health Care",
-   "where": "Perth Amboy, NJ",
-   "states": [
-    "NJ"
-   ],
-   "pay": "up to $35/hr",
-   "posted_on": "2026-11-19",
-   "url": "https://nursingjobs.now/jobs/bayada/pediatric-licensed-practical-nurse-lpn-home-care?utm_source=github&utm_medium=lpn-jobs-list"
   },
   {
    "title": "Home Care Licensed Practical Nurse (LPN)",
@@ -12789,6 +12307,28 @@
    "pay": "$70720.00 - $70720.00 / year",
    "posted_on": "2026-11-05",
    "url": "https://nursingjobs.now/jobs/care-options-for-kids/pediatric-licensed-practical-nurse?utm_source=github&utm_medium=lpn-jobs-list"
+  },
+  {
+   "title": "Licensed Practical Nurse - 1:1 Home Care",
+   "employer": "BAYADA Home Health Care",
+   "where": "Piscataway Township and Englishtown, NJ",
+   "states": [
+    "NJ"
+   ],
+   "pay": "$32–$35/hr",
+   "posted_on": "2026-12-31",
+   "url": "https://nursingjobs.now/jobs/bayada/licensed-practical-nurse-1-1-home-care?utm_source=github&utm_medium=lpn-jobs-list"
+  },
+  {
+   "title": "Adult/Pediatric Home Care - Licensed Practical Nurse",
+   "employer": "BAYADA Home Health Care",
+   "where": "Somerset, Bridgewater Township and 1 more, NJ",
+   "states": [
+    "NJ"
+   ],
+   "pay": "up to $35/hr",
+   "posted_on": "2026-12-31",
+   "url": "https://nursingjobs.now/jobs/bayada/adult-pediatric-home-care-licensed-practical-nurse?utm_source=github&utm_medium=lpn-jobs-list"
   },
   {
    "title": "Licensed Practical Nurse ( LPN )",
@@ -13234,16 +12774,6 @@
    "url": "https://nursingjobs.now/jobs/tact-medical-staffing/travel-lvn-lpn-ltc-snf-rio-rancho-nm?utm_source=github&utm_medium=lpn-jobs-list"
   },
   {
-   "title": "Licensed Practical Nurse - Cardiovascular Unit - Rochester, NY",
-   "employer": "Rochester Regional Health",
-   "where": "Rochester, NY",
-   "states": [
-    "NY"
-   ],
-   "posted_on": "2026-12-28",
-   "url": "https://nursingjobs.now/jobs/rochester-regional-health/licensed-practical-nurse-cardiovascular-unit-rochester-ny?utm_source=github&utm_medium=lpn-jobs-list"
-  },
-  {
    "title": "Home Health LPN- Northern Westchester County",
    "employer": "UnitedHealth Group",
    "where": "Hawthorne, NY",
@@ -13264,17 +12794,6 @@
    "pay": "$28.56-$36.76/hr",
    "posted_on": "2026-12-17",
    "url": "https://nursingjobs.now/jobs/corning-center/licensed-practical-nurse-lpn?utm_source=github&utm_medium=lpn-jobs-list"
-  },
-  {
-   "title": "LPN - GI - Rochester, NY",
-   "employer": "Rochester Regional Health",
-   "where": "Rochester, NY",
-   "states": [
-    "NY"
-   ],
-   "pay": "$27.54 - $33.66/hour",
-   "posted_on": "2026-12-15",
-   "url": "https://nursingjobs.now/jobs/rochester-regional-health/lpn-gi-rochester-ny?utm_source=github&utm_medium=lpn-jobs-list"
   },
   {
    "title": "LPN 1 on 1 Homecare",
@@ -13398,17 +12917,6 @@
    "url": "https://nursingjobs.now/jobs/rochester-regional-health/lpn-central-team-rochester-ny?utm_source=github&utm_medium=lpn-jobs-list"
   },
   {
-   "title": "1 on 1 LPN Homecare",
-   "employer": "Maxim Healthcare Services",
-   "where": "Uniondale, NY",
-   "states": [
-    "NY"
-   ],
-   "pay": "$35 / hour",
-   "posted_on": "2026-12-02",
-   "url": "https://nursingjobs.now/jobs/maxim-healthcare-services/1-on-1-lpn-homecare?utm_source=github&utm_medium=lpn-jobs-list"
-  },
-  {
    "title": "Licensed Practical Nurse (LPN)",
    "employer": "Cooperstown Center",
    "where": "Oneonta and Cooperstown, NY",
@@ -13484,6 +12992,17 @@
    "pay": "$26.52 - $32.64/hour",
    "posted_on": "2026-10-22",
    "url": "https://nursingjobs.now/jobs/rochester-regional-health/lpn-float-rochester-ny?utm_source=github&utm_medium=lpn-jobs-list"
+  },
+  {
+   "title": "Licensed Practical Nurse - Allergy",
+   "employer": "Albany ENT & Allergy Services P C",
+   "where": "Albany, NY",
+   "states": [
+    "NY"
+   ],
+   "pay": "$25-$30/hr",
+   "posted_on": "2026-10-01",
+   "url": "https://nursingjobs.now/jobs/albany-ent-and-allergy-services-p-c/licensed-practical-nurse-allergy?utm_source=github&utm_medium=lpn-jobs-list"
   },
   {
    "title": "Travel LPN / LVN - Acute",
@@ -13771,6 +13290,26 @@
    ],
    "posted_on": "2026-12-07",
    "url": "https://nursingjobs.now/jobs/lifepoint-health/licensed-practical-nurse-lpn-med-surg?utm_source=github&utm_medium=lpn-jobs-list"
+  },
+  {
+   "title": "Licensed Practical Nurse",
+   "employer": "Pinehurst Surgical Clinic PA",
+   "where": "Pinehurst, NC",
+   "states": [
+    "NC"
+   ],
+   "posted_on": "2026-12-03",
+   "url": "https://nursingjobs.now/jobs/pinehurst-surgical-clinic-pa/licensed-practical-nurse?utm_source=github&utm_medium=lpn-jobs-list"
+  },
+  {
+   "title": "CMA/RMA/LPN (Podiatry / Wound Care)",
+   "employer": "Pinehurst Surgical Clinic PA",
+   "where": "Pinehurst, NC",
+   "states": [
+    "NC"
+   ],
+   "posted_on": "2026-12-03",
+   "url": "https://nursingjobs.now/jobs/pinehurst-surgical-clinic-pa/cma-rma-lpn-podiatry-wound-care?utm_source=github&utm_medium=lpn-jobs-list"
   },
   {
    "title": "Licensed Practical Nurse (LPN) Hospital Staff Ortho FT 5k Signon",
@@ -14820,17 +14359,6 @@
    "url": "https://nursingjobs.now/jobs/maxim-healthcare-services/lpn-1st-and-2nd-shift?utm_source=github&utm_medium=lpn-jobs-list"
   },
   {
-   "title": "Licensed Practical Nurse- LPN FT",
-   "employer": "CVS Health",
-   "where": "Powell, OH",
-   "states": [
-    "OH"
-   ],
-   "pay": "$22.40 - $48.67/hour",
-   "posted_on": "2026-12-07",
-   "url": "https://nursingjobs.now/jobs/cvs-health/licensed-practical-nurse-lpn-ft?utm_source=github&utm_medium=lpn-jobs-list"
-  },
-  {
    "title": "Licensed Practical Nurse (Nights)",
    "employer": "Care360 Hospice",
    "where": "Blue Ash, OH",
@@ -15757,16 +15285,6 @@
    "url": "https://nursingjobs.now/jobs/geisinger/lpn-licensed-practical-nurse-advanced-acute-care-trauma-unit?utm_source=github&utm_medium=lpn-jobs-list"
   },
   {
-   "title": "Licensed Practical Nurse- Home Health Visits",
-   "employer": "BAYADA Home Health Care",
-   "where": "Reading and Wilkes-Barre, PA",
-   "states": [
-    "PA"
-   ],
-   "posted_on": "2026-12-10",
-   "url": "https://nursingjobs.now/jobs/bayada/licensed-practical-nurse-home-health-visits?utm_source=github&utm_medium=lpn-jobs-list"
-  },
-  {
    "title": "LPN - Licensed Practical Nurse - Gastroenterology",
    "employer": "Geisinger",
    "where": "Danville, PA",
@@ -16121,6 +15639,16 @@
    "url": "https://nursingjobs.now/jobs/care-options-for-kids/pediatric-licensed-practical-nurse-lpn-sign-on-bonus?utm_source=github&utm_medium=lpn-jobs-list"
   },
   {
+   "title": "Licensed Practical Nurse - LPN (FT/2nd)",
+   "employer": "The Verland Foundation",
+   "where": "Sewickley and Cheswick, PA",
+   "states": [
+    "PA"
+   ],
+   "posted_on": "2026-01-29",
+   "url": "https://nursingjobs.now/jobs/the-verland-foundation/licensed-practical-nurse-lpn-ft-2nd?utm_source=github&utm_medium=lpn-jobs-list"
+  },
+  {
    "title": "Mercy LIFE Pennsylvania - Assisi House LPN",
    "employer": "Concentric Healthcare Solutions",
    "where": "Pennsylvania, PA",
@@ -16287,6 +15815,17 @@
    ],
    "posted_on": "2026-12-17",
    "url": "https://nursingjobs.now/jobs/enhabit-home-health-and-hospice/licensed-practical-nurse-lpn-home-health?utm_source=github&utm_medium=lpn-jobs-list"
+  },
+  {
+   "title": "Licensed Practical Nurse - Home Care",
+   "employer": "BAYADA Home Health Care",
+   "where": "Pawtucket, Warwick and 3 more, RI",
+   "states": [
+    "RI"
+   ],
+   "pay": "$26–$35/hr",
+   "posted_on": "2026-12-11",
+   "url": "https://nursingjobs.now/jobs/bayada/licensed-practical-nurse-home-care?utm_source=github&utm_medium=lpn-jobs-list"
   },
   {
    "title": "Child Development Nurse LPN or RN",
@@ -16861,17 +16400,6 @@
    "url": "https://nursingjobs.now/jobs/avera-health/licensed-practical-nurse-lpn-behavioral-health-senior-unit?utm_source=github&utm_medium=lpn-jobs-list"
   },
   {
-   "title": "Licensed Practical Nurse (LPN) | Medication Rec and Med Surg",
-   "employer": "Avera Health",
-   "where": "Yankton, SD",
-   "states": [
-    "SD"
-   ],
-   "pay": "$25.00 - $35.00/hour",
-   "posted_on": "2026-11-23",
-   "url": "https://nursingjobs.now/jobs/avera-health/licensed-practical-nurse-lpn-medication-rec-and-med-surg?utm_source=github&utm_medium=lpn-jobs-list"
-  },
-  {
    "title": "LPN - Licensed Practical Nurse - 32nd & Ellis Family Medicine Clinic - FT Days",
    "employer": "Sanford Health",
    "where": "Sioux Falls, SD",
@@ -17188,6 +16716,17 @@
    "url": "https://nursingjobs.now/jobs/tlc-nursing-associates/travel-long-term-care-licensed-practical-nurse-canistota-sd?utm_source=github&utm_medium=lpn-jobs-list"
   },
   {
+   "title": "1.1 LPN Novice Nurse",
+   "employer": "Maxim Healthcare Services",
+   "where": "Jonesborough, TN",
+   "states": [
+    "TN"
+   ],
+   "pay": "$24 - $28 / per hour",
+   "posted_on": "2027-01-01",
+   "url": "https://nursingjobs.now/jobs/maxim-healthcare-services/1-1-lpn-novice-nurse?utm_source=github&utm_medium=lpn-jobs-list"
+  },
+  {
    "title": "Homecare - LPN | 1.1",
    "employer": "Maxim Healthcare Services",
    "where": "Erwin, TN",
@@ -17364,17 +16903,6 @@
    "url": "https://nursingjobs.now/jobs/maxim-healthcare-services/trach-homecare-lpn-rn?utm_source=github&utm_medium=lpn-jobs-list"
   },
   {
-   "title": "1.1 LPN Novice Nurse",
-   "employer": "Maxim Healthcare Services",
-   "where": "Jonesborough, TN",
-   "states": [
-    "TN"
-   ],
-   "pay": "$24 - $28 / per hour",
-   "posted_on": "2027-01-01",
-   "url": "https://nursingjobs.now/jobs/maxim-healthcare-services/1-1-lpn-novice-nurse?utm_source=github&utm_medium=lpn-jobs-list"
-  },
-  {
    "title": "FT LPN - Night Shift",
    "employer": "Easter Seals TN",
    "where": "Humbolt, TN",
@@ -17549,6 +17077,28 @@
    ],
    "posted_on": "2026-12-29",
    "url": "https://nursingjobs.now/jobs/methodist-le-bonheur-healthcare/licensed-practical-nurse-lebonheur-pediatrics-downtown-ft-day?utm_source=github&utm_medium=lpn-jobs-list"
+  },
+  {
+   "title": "LPN - Skilled Nursing - Pearland, TX",
+   "employer": "Maxim Healthcare Services",
+   "where": "Stafford, TX",
+   "states": [
+    "TX"
+   ],
+   "pay": "$26-$30/hr",
+   "posted_on": "2027-01-01",
+   "url": "https://nursingjobs.now/jobs/maxim-healthcare-services/lpn-skilled-nursing-pearland-tx?utm_source=github&utm_medium=lpn-jobs-list"
+  },
+  {
+   "title": "LVN - Skilled Nursing - Baytown, TX",
+   "employer": "Maxim Healthcare Services",
+   "where": "Baytown, TX",
+   "states": [
+    "TX"
+   ],
+   "pay": "$26 - $30 / hour",
+   "posted_on": "2027-01-01",
+   "url": "https://nursingjobs.now/jobs/maxim-healthcare-services/lvn-skilled-nursing-baytown-tx?utm_source=github&utm_medium=lpn-jobs-list"
   },
   {
    "title": "LVN Clinic Supervisor",
@@ -18014,28 +17564,6 @@
    ],
    "posted_on": "2027-01-01",
    "url": "https://nursingjobs.now/jobs/vitalcaring/hospice-licensed-nurse-lpn-lvn-prn?utm_source=github&utm_medium=lpn-jobs-list"
-  },
-  {
-   "title": "LPN - Skilled Nursing - Pearland, TX",
-   "employer": "Maxim Healthcare Services",
-   "where": "Stafford, TX",
-   "states": [
-    "TX"
-   ],
-   "pay": "$26-$30/hr",
-   "posted_on": "2027-01-01",
-   "url": "https://nursingjobs.now/jobs/maxim-healthcare-services/lpn-skilled-nursing-pearland-tx?utm_source=github&utm_medium=lpn-jobs-list"
-  },
-  {
-   "title": "LVN - Skilled Nursing - Baytown, TX",
-   "employer": "Maxim Healthcare Services",
-   "where": "Baytown, TX",
-   "states": [
-    "TX"
-   ],
-   "pay": "$26 - $30 / hour",
-   "posted_on": "2027-01-01",
-   "url": "https://nursingjobs.now/jobs/maxim-healthcare-services/lvn-skilled-nursing-baytown-tx?utm_source=github&utm_medium=lpn-jobs-list"
   },
   {
    "title": "Treatment Nurse - LVN or RN",
@@ -18679,6 +18207,17 @@
    "url": "https://nursingjobs.now/jobs/maxim-healthcare-services/lpn-adult-1-on-1-care?utm_source=github&utm_medium=lpn-jobs-list"
   },
   {
+   "title": "Licensed Practical Nurse (LPN) – Healthcare – Nights",
+   "employer": "Westminster-Canterbury of Lynchburg",
+   "where": "Lynchburg, VA",
+   "states": [
+    "VA"
+   ],
+   "pay": "$28-$38/hr",
+   "posted_on": "2026-12-17",
+   "url": "https://nursingjobs.now/jobs/westminster-canterbury-of-lynchburg/licensed-practical-nurse-lpn-healthcare-nights?utm_source=github&utm_medium=lpn-jobs-list"
+  },
+  {
    "title": "LPN - Adult Ventilator Management",
    "employer": "Maxim Healthcare Services",
    "where": "Gloucester Point, VA",
@@ -18787,17 +18326,6 @@
    "pay": "$34 - $36 / per hour",
    "posted_on": "2026-12-03",
    "url": "https://nursingjobs.now/jobs/maxim-healthcare-services/pediatric-lpn-homecare-1-1-trach-vent?utm_source=github&utm_medium=lpn-jobs-list"
-  },
-  {
-   "title": "Licensed Practical Nurse (LPN) - Gastroenterology Clinic - Days",
-   "employer": "VCU Health",
-   "where": "South Hill, VA",
-   "states": [
-    "VA"
-   ],
-   "pay": "$24.00 - $37.50/hour",
-   "posted_on": "2026-11-16",
-   "url": "https://nursingjobs.now/jobs/vcu-health/licensed-practical-nurse-lpn-gastroenterology-clinic-days?utm_source=github&utm_medium=lpn-jobs-list"
   },
   {
    "title": "Travel LPN Med Surg - Richmond, VA",
@@ -19420,16 +18948,6 @@
    "url": "https://nursingjobs.now/jobs/mayo-clinic/licensed-practical-nurse-dialysis-lpn?utm_source=github&utm_medium=lpn-jobs-list"
   },
   {
-   "title": "Licensed Practical Nurse",
-   "employer": "ThedaCare",
-   "where": "Appleton, WI",
-   "states": [
-    "WI"
-   ],
-   "posted_on": "2026-12-29",
-   "url": "https://nursingjobs.now/jobs/thedacare/licensed-practical-nurse?utm_source=github&utm_medium=lpn-jobs-list"
-  },
-  {
    "title": "1.1 In-Home Nurse (LPN)",
    "employer": "Maxim Healthcare Services",
    "where": "Janesville and Galesville, WI",
@@ -19452,16 +18970,6 @@
    "url": "https://nursingjobs.now/jobs/maxim-healthcare-services/1-1-in-home-nursing-lpn?utm_source=github&utm_medium=lpn-jobs-list"
   },
   {
-   "title": "School Nurse - LPN",
-   "employer": "Ro Health",
-   "where": "Racine, WI",
-   "states": [
-    "WI"
-   ],
-   "posted_on": "2026-12-23",
-   "url": "https://nursingjobs.now/jobs/ro-health/school-nurse-lpn?utm_source=github&utm_medium=lpn-jobs-list"
-  },
-  {
    "title": "LPN Homecare - Veteran Patient",
    "employer": "Maxim Healthcare Services",
    "where": "Waupun, WI",
@@ -19471,16 +18979,6 @@
    "pay": "$35 - $40 / hour",
    "posted_on": "2026-12-18",
    "url": "https://nursingjobs.now/jobs/maxim-healthcare-services/lpn-homecare-veteran-patient?utm_source=github&utm_medium=lpn-jobs-list"
-  },
-  {
-   "title": "LPN - CMA - Family Practice",
-   "employer": "ThedaCare",
-   "where": "Shawano, WI",
-   "states": [
-    "WI"
-   ],
-   "posted_on": "2026-12-18",
-   "url": "https://nursingjobs.now/jobs/thedacare/lpn-cma-family-practice?utm_source=github&utm_medium=lpn-jobs-list"
   },
   {
    "title": "Homecare Nurse (LPN)",
@@ -19494,44 +18992,24 @@
    "url": "https://nursingjobs.now/jobs/maxim-healthcare-services/homecare-nurse-lpn?utm_source=github&utm_medium=lpn-jobs-list"
   },
   {
-   "title": "LPN, Emergency Room",
-   "employer": "ThedaCare",
-   "where": "Neenah, WI",
+   "title": "Licensed Practical Nurse",
+   "employer": "Burnett Medical Center",
+   "where": "Grantsburg, WI",
    "states": [
     "WI"
    ],
-   "posted_on": "2026-11-11",
-   "url": "https://nursingjobs.now/jobs/thedacare/lpn-emergency-room?utm_source=github&utm_medium=lpn-jobs-list"
+   "posted_on": "2026-10-01",
+   "url": "https://nursingjobs.now/jobs/burnett-medical-center/licensed-practical-nurse?utm_source=github&utm_medium=lpn-jobs-list"
   },
   {
-   "title": "Licensed Practical Nurse- Oncology",
-   "employer": "ThedaCare",
-   "where": "Appleton, WI",
+   "title": "Licensed Practical Nurse (LPN)",
+   "employer": "Burnett Medical Center",
+   "where": "Grantsburg, WI",
    "states": [
     "WI"
    ],
-   "posted_on": "2026-11-09",
-   "url": "https://nursingjobs.now/jobs/thedacare/licensed-practical-nurse-oncology?utm_source=github&utm_medium=lpn-jobs-list"
-  },
-  {
-   "title": "LPN - Inpatient Cardiac - Very Part Time",
-   "employer": "ThedaCare",
-   "where": "Appleton, WI",
-   "states": [
-    "WI"
-   ],
-   "posted_on": "2026-11-03",
-   "url": "https://nursingjobs.now/jobs/thedacare/lpn-inpatient-cardiac-very-part-time?utm_source=github&utm_medium=lpn-jobs-list"
-  },
-  {
-   "title": "Trauma ER - LPN",
-   "employer": "ThedaCare",
-   "where": "Neenah, WI",
-   "states": [
-    "WI"
-   ],
-   "posted_on": "2026-10-14",
-   "url": "https://nursingjobs.now/jobs/thedacare/trauma-er-lpn?utm_source=github&utm_medium=lpn-jobs-list"
+   "posted_on": "2025-08-12",
+   "url": "https://nursingjobs.now/jobs/burnett-medical-center/licensed-practical-nurse-lpn?utm_source=github&utm_medium=lpn-jobs-list"
   },
   {
    "title": "Weekend Overnight Shift LPN - Increased Pay Rates!",

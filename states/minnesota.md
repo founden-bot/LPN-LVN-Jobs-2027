@@ -30,7 +30,6 @@ Every open job by city area, with pay and employers: [Minneapolis-St. Paul, MN](
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| CVS Health | [Licensed Practical Nurse (LPN)](https://nursingjobs.now/jobs/cvs-health/licensed-practical-nurse-lpn?utm_source=github&utm_medium=lpn-jobs-list) | Richfield, Lakeville and 2 more, MN | $21.10-$58.40/hr | Dec 31 |
 | Maxim Healthcare Services | [In-Home Nurse (LPN)](https://nursingjobs.now/jobs/maxim-healthcare-services/in-home-nurse-lpn?utm_source=github&utm_medium=lpn-jobs-list) | Farmington, MN | $32-$45/hr | Dec 24 |
 | Sevita | [Licensed Practical Nurse](https://nursingjobs.now/jobs/sevita/licensed-practical-nurse?utm_source=github&utm_medium=lpn-jobs-list) | Rochester, North Branch and 2 more, MN |  | Dec 23 |
 | Mayo Clinic | [Licensed Practical Nurse - Ambulatory Float Staff - LPN](https://nursingjobs.now/jobs/mayo-clinic/licensed-practical-nurse-ambulatory-float-staff-lpn?utm_source=github&utm_medium=lpn-jobs-list) | Rochester, MN | $25.21-$36.82/hr | Dec 16 |
@@ -60,6 +59,7 @@ Every open job by city area, with pay and employers: [Minneapolis-St. Paul, MN](
 | StoryPoint | [Licensed Practical Nurse (LPN)](https://nursingjobs.now/jobs/storypoint/licensed-practical-nurse-lpn?utm_source=github&utm_medium=lpn-jobs-list) | Columbia Heights, MN |  | Dec 31 |
 | Advantis Medical | [LPN Travel](https://nursingjobs.now/jobs/advantis-medical/lpn-travel?utm_source=github&utm_medium=lpn-jobs-list) | Monticello and Barnesville, MN | $1,088-$2,016/wk | Dec 31 |
 | Allina Health | [Licensed Practical Nurse - Hospital](https://nursingjobs.now/jobs/allina-health/licensed-practical-nurse-hospital?utm_source=github&utm_medium=lpn-jobs-list) | Minneapolis, MN | $26.42 to $35.29 per hour | Dec 31 |
+| CVS Health | [Licensed Practical Nurse (LPN)](https://nursingjobs.now/jobs/cvs-health/licensed-practical-nurse-lpn?utm_source=github&utm_medium=lpn-jobs-list) | Richfield, Lakeville and 2 more, MN | $21.10-$58.40/hr | Dec 31 |
 | Wellspring One | [Travel LPN: LTC - Harmony, MN](https://nursingjobs.now/jobs/wellspring-one/travel-lpn-ltc-harmony-mn?utm_source=github&utm_medium=lpn-jobs-list) | Harmony, MN | $1,699-$2,229/wk | Dec 31 |
 | Wellspring One | [Travel LPN: LTC - Spring Grove, MN](https://nursingjobs.now/jobs/wellspring-one/travel-lpn-ltc-spring-grove-mn?utm_source=github&utm_medium=lpn-jobs-list) | Spring Grove, MN | $1887/wk | Dec 31 |
 | CentraCare | [LPN or Medical Assistant / Dermatology](https://nursingjobs.now/jobs/centracare/lpn-or-medical-assistant-dermatology?utm_source=github&utm_medium=lpn-jobs-list) | Willmar, MN | $24.69-$37.08/hr | Dec 30 |

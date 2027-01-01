@@ -16,7 +16,7 @@ Jobs whose page takes you straight to the application come first, then the newes
 Choose a first day of work. Confirm the onboarding deadline with the agency.
 
 - [Jan 1 to Jan 15, 2027](https://nursingjobs.now/nursing-jobs-by-start-date?type=travel&license=lpn&state=WA&from=2027-01-01&to=2027-01-15&utm_campaign=license-starts&utm_source=github&utm_medium=lpn-jobs-list) · 3 contracts
-- [Jan 16 to Jan 31, 2027](https://nursingjobs.now/nursing-jobs-by-start-date?type=travel&license=lpn&state=WA&from=2027-01-16&to=2027-01-31&utm_campaign=license-starts&utm_source=github&utm_medium=lpn-jobs-list) · 5 contracts
+- [Jan 16 to Jan 31, 2027](https://nursingjobs.now/nursing-jobs-by-start-date?type=travel&license=lpn&state=WA&from=2027-01-16&to=2027-01-31&utm_campaign=license-starts&utm_source=github&utm_medium=lpn-jobs-list) · 4 contracts
 - [Feb 1 to Feb 15, 2027](https://nursingjobs.now/nursing-jobs-by-start-date?type=travel&license=lpn&state=WA&from=2027-02-01&to=2027-02-15&utm_campaign=license-starts&utm_source=github&utm_medium=lpn-jobs-list) · 1 contract
 
 One schedule from these dates
@@ -31,7 +31,6 @@ Every open job by city area, with pay and employers: [Seattle, WA](https://nursi
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| CVS Health | [Licensed Practical Nurse (LPN)](https://nursingjobs.now/jobs/cvs-health/licensed-practical-nurse-lpn?utm_source=github&utm_medium=lpn-jobs-list) | Renton, WA | $21.10-$58.40/hr | Dec 31 |
 | Life Care Centers of America | [LPN Licensed Practical Nurse](https://nursingjobs.now/jobs/life-care-centers-of-america/lpn-licensed-practical-nurse?utm_source=github&utm_medium=lpn-jobs-list) | Spokane, Federal Way and 7 more, WA |  | Dec 30 |
 | UnitedHealth Group | [LPN, Home Health](https://nursingjobs.now/jobs/unitedhealth-group/lpn-home-health?utm_source=github&utm_medium=lpn-jobs-list) | Kennewick, WA | $21.11-$46.68/hr | Dec 30 |
 | Maxim Healthcare Services | [LPN Home Healthcare](https://nursingjobs.now/jobs/maxim-healthcare-services/lpn-home-healthcare?utm_source=github&utm_medium=lpn-jobs-list) | Tacoma, WA | $35 - $42 / Hour | Dec 22 |
@@ -50,6 +49,7 @@ Every open job by city area, with pay and employers: [Seattle, WA](https://nursi
 | TotalMed | [Travel LPN - Home Health](https://nursingjobs.now/jobs/totalmed/travel-lpn-home-health?utm_source=github&utm_medium=lpn-jobs-list) | Everett, Tukwila and 2 more, WA | $1,365-$1,950/wk | Dec 31 |
 | Advantis Medical | [LPN Travel](https://nursingjobs.now/jobs/advantis-medical/lpn-travel?utm_source=github&utm_medium=lpn-jobs-list) | Everett, WA | $1,088-$2,016/wk | Dec 31 |
 | Atlas MedStaff | [LPN/LVN: Office/Clinic](https://nursingjobs.now/jobs/atlas-medstaff/lpn-lvn-office-clinic?utm_source=github&utm_medium=lpn-jobs-list) | Lacey, WA |  | Dec 31 |
+| CVS Health | [Licensed Practical Nurse (LPN)](https://nursingjobs.now/jobs/cvs-health/licensed-practical-nurse-lpn?utm_source=github&utm_medium=lpn-jobs-list) | Renton, WA | $21.10-$58.40/hr | Dec 31 |
 | GHR Healthcare | [LPN LTC - Lacey, WA](https://nursingjobs.now/jobs/ghr-healthcare-llc/lpn-ltc-lacey-wa?utm_source=github&utm_medium=lpn-jobs-list) | Lacey, WA | $1570-$1650/wk | Dec 31 |
 | PACS Group | [LPN](https://nursingjobs.now/jobs/pacs-group/lpn?utm_source=github&utm_medium=lpn-jobs-list) | Camas, Centralia and 7 more, WA |  | Dec 31 |
 | Sunrise Senior Living | [LPN Med Care Manager](https://nursingjobs.now/jobs/sunrise-senior-living/lpn-med-care-manager?utm_source=github&utm_medium=lpn-jobs-list) | Redmond, WA |  | Dec 31 |

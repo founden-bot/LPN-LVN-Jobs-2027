@@ -1,11 +1,11 @@
 ---
 title: "LPN and LVN Jobs in Newark, DE (2027)"
-description: "10 open LPN and LVN jobs in Newark, Delaware, with the pay each posting states. Updated every day."
+description: "9 open LPN and LVN jobs in Newark, Delaware, with the pay each posting states. Updated every day."
 ---
 
 # LPN and LVN Jobs in Newark, DE (2027)
 
-**10 open LPN and LVN jobs in Newark, DE, are on this list. Updated Jan 1, 2027.** It holds some of each state's jobs: [all of them in Delaware, with filters](https://nursingjobs.now/occupations/licensed-practical-nurse/delaware?utm_source=github&utm_medium=lpn-jobs-list).
+**9 open LPN and LVN jobs in Newark, DE, are on this list. Updated Jan 1, 2027.** It holds some of each state's jobs: [all of them in Delaware, with filters](https://nursingjobs.now/occupations/licensed-practical-nurse/delaware?utm_source=github&utm_medium=lpn-jobs-list).
 
 "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
@@ -13,7 +13,6 @@ description: "10 open LPN and LVN jobs in Newark, Delaware, with the pay each po
 
 | Employer | Job | Pay in the posting | Posted on |
 |---|---|---|---|
-| BAYADA Home Health Care | [Pediatric Licensed Practical Nurse](https://nursingjobs.now/jobs/bayada/pediatric-licensed-practical-nurse?utm_source=github&utm_medium=lpn-jobs-list) | up to $40/hour | Dec 11 |
 | Care Options for Kids | [Licensed Practical Nurse (LPN) – SIGN ON BONUS](https://nursingjobs.now/jobs/care-options-for-kids/licensed-practical-nurse-lpn-sign-on-bonus?utm_source=github&utm_medium=lpn-jobs-list) |  | Nov 5 |
 | VITAS Healthcare | [Hospice LPN/LVN](https://nursingjobs.now/jobs/vitas-healthcare/hospice-lpn-lvn?utm_source=github&utm_medium=lpn-jobs-list) |  | Dec 28 |
 | BioLife Plasma Services | [Plasma Center Licensed Practical Nurse (LPN)](https://nursingjobs.now/jobs/biolife-plasma-services/plasma-center-licensed-practical-nurse-lpn?utm_source=github&utm_medium=lpn-jobs-list) | $23-$38.72/hr | Dec 25 |

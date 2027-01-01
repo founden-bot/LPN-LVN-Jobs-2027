@@ -19,8 +19,6 @@ Every open job by city area, with pay and employers: [Memphis, TN](https://nursi
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| UnitedHealth Group | [Licensed Practical Nurse](https://nursingjobs.now/jobs/unitedhealth-group/licensed-practical-nurse?utm_source=github&utm_medium=lpn-jobs-list) | Wiggins, MS |  | Dec 31 |
-| UnitedHealth Group | [Licensed Practical Nurse LPN](https://nursingjobs.now/jobs/unitedhealth-group/licensed-practical-nurse-lpn?utm_source=github&utm_medium=lpn-jobs-list) | Picayune, MS | $22.39-$37.31/hr | Dec 31 |
 | Baptist Memorial Health Care | [LPN-Expanded II - Med/Surg 6T](https://nursingjobs.now/jobs/baptist-memorial-health-care/lpn-expanded-ii-med-surg-6t?utm_source=github&utm_medium=lpn-jobs-list) | Southaven, MS |  | Dec 14 |
 | Baptist Memorial Health Care | [LPN-Expanded II PRN](https://nursingjobs.now/jobs/baptist-memorial-health-care/lpn-expanded-ii-prn?utm_source=github&utm_medium=lpn-jobs-list) | Calhoun City, MS |  | Nov 16 |
 | Baptist Memorial Health Care | [LPN-Expanded II](https://nursingjobs.now/jobs/baptist-memorial-health-care/lpn-expanded-ii?utm_source=github&utm_medium=lpn-jobs-list) | Calhoun City, MS |  | Nov 3 |
@@ -31,6 +29,8 @@ Every open job by city area, with pay and employers: [Memphis, TN](https://nursi
 | Valor Healthcare | [Telehealth Tech/LPN](https://nursingjobs.now/jobs/valor-healthcare/telehealth-tech-lpn?utm_source=github&utm_medium=lpn-jobs-list) | McComb, MS |  | Dec 31 |
 | Prime Time Healthcare | [Travel LPN Med Surg - Hattiesburg, MS](https://nursingjobs.now/jobs/prime-time-healthcare/travel-lpn-med-surg-hattiesburg-ms?utm_source=github&utm_medium=lpn-jobs-list) | Hattiesburg, MS | $1,025-$1,211/wk | Dec 31 |
 | Advantis Medical | [LPN Travel](https://nursingjobs.now/jobs/advantis-medical/lpn-travel?utm_source=github&utm_medium=lpn-jobs-list) | Hattiesburg, MS | $1,088-$2,016/wk | Dec 31 |
+| UnitedHealth Group | [Licensed Practical Nurse](https://nursingjobs.now/jobs/unitedhealth-group/licensed-practical-nurse?utm_source=github&utm_medium=lpn-jobs-list) | Wiggins, MS |  | Dec 31 |
+| UnitedHealth Group | [Licensed Practical Nurse LPN](https://nursingjobs.now/jobs/unitedhealth-group/licensed-practical-nurse-lpn?utm_source=github&utm_medium=lpn-jobs-list) | Picayune, MS | $22.39-$37.31/hr | Dec 31 |
 | Pulse Healthcare Services | [Licensed Practical Nurse, Med/Surg](https://nursingjobs.now/jobs/pulse-healthcare-services/licensed-practical-nurse-med-surg?utm_source=github&utm_medium=lpn-jobs-list) | Hattiesburg, MS |  | Dec 30 |
 | Convergence Medical Staffing | [Travel LPN - Geriatrics](https://nursingjobs.now/jobs/convergence-medical-staffing/travel-lpn-geriatrics?utm_source=github&utm_medium=lpn-jobs-list) | Hattiesburg, MS | $1,153-$1,726/wk | Dec 30 |
 | Openwork Health | [Travel LPN - Long Term Acute Care](https://nursingjobs.now/jobs/openwork-health/travel-lpn-long-term-acute-care?utm_source=github&utm_medium=lpn-jobs-list) | Hattiesburg, MS | $1,092-$1,981/wk | Dec 30 |

@@ -5,7 +5,7 @@ description: "Open LPN and LVN jobs at Maxim Healthcare Services, with the pay e
 
 # Maxim Healthcare Services: LPN and LVN jobs (2027)
 
-**246 open LPN and LVN jobs at Maxim Healthcare Services, from its own job site. Updated Jan 1, 2027.** [Maxim Healthcare Services on NursingJobs.Now](https://nursingjobs.now/employers/maxim-healthcare-services?utm_source=github&utm_medium=lpn-jobs-list) has all of its jobs.
+**245 open LPN and LVN jobs at Maxim Healthcare Services, from its own job site. Updated Jan 1, 2027.** [Maxim Healthcare Services on NursingJobs.Now](https://nursingjobs.now/employers/maxim-healthcare-services?utm_source=github&utm_medium=lpn-jobs-list) has all of its jobs.
 
 "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
@@ -13,6 +13,9 @@ description: "Open LPN and LVN jobs at Maxim Healthcare Services, with the pay e
 
 | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|
+| [1.1 LPN Novice Nurse](https://nursingjobs.now/jobs/maxim-healthcare-services/1-1-lpn-novice-nurse?utm_source=github&utm_medium=lpn-jobs-list) | Jonesborough, TN | $24 - $28 / per hour | Jan 1 |
+| [LPN - Skilled Nursing - Pearland, TX](https://nursingjobs.now/jobs/maxim-healthcare-services/lpn-skilled-nursing-pearland-tx?utm_source=github&utm_medium=lpn-jobs-list) | Stafford, TX | $26-$30/hr | Jan 1 |
+| [LVN - Skilled Nursing - Baytown, TX](https://nursingjobs.now/jobs/maxim-healthcare-services/lvn-skilled-nursing-baytown-tx?utm_source=github&utm_medium=lpn-jobs-list) | Baytown, TX | $26 - $30 / hour | Jan 1 |
 | [Homecare - LPN / 1.1](https://nursingjobs.now/jobs/maxim-healthcare-services/homecare-lpn-1-1?utm_source=github&utm_medium=lpn-jobs-list) | Erwin, TN | $26 - $32 / per hour | Dec 31 |
 | [Homecare - LPN / Novice Nurse](https://nursingjobs.now/jobs/maxim-healthcare-services/homecare-lpn-novice-nurse?utm_source=github&utm_medium=lpn-jobs-list) | Erwin, TN | $24 - $28 / per hour | Dec 31 |
 | [LPN - Part-time - Homecare](https://nursingjobs.now/jobs/maxim-healthcare-services/lpn-part-time-homecare?utm_source=github&utm_medium=lpn-jobs-list) | Shelbyville, Westfield and 1 more, IN | $28-$40/hr | Dec 31 |
@@ -160,6 +163,3 @@ description: "Open LPN and LVN jobs at Maxim Healthcare Services, with the pay e
 | [LPN 1.1 Homecare - Night Shift](https://nursingjobs.now/jobs/maxim-healthcare-services/lpn-1-1-homecare-night-shift?utm_source=github&utm_medium=lpn-jobs-list) | Joint Base Lewis McChord, WA | $35 - $42 / Hour | Dec 15 |
 | [LPN Homecare - Adult - Day Shifts](https://nursingjobs.now/jobs/maxim-healthcare-services/lpn-homecare-adult-day-shifts?utm_source=github&utm_medium=lpn-jobs-list) | Dundalk, MD | $38 - $40 /hr | Dec 15 |
 | [LPN Homecare - Overnight - Peds](https://nursingjobs.now/jobs/maxim-healthcare-services/lpn-homecare-overnight-peds?utm_source=github&utm_medium=lpn-jobs-list) | Darlington, MD | $38 - $40 /hr | Dec 15 |
-| [LPN Homecare - Pediatric - Vent - Full Time Night Shift](https://nursingjobs.now/jobs/maxim-healthcare-services/lpn-homecare-pediatric-vent-full-time-night-shift?utm_source=github&utm_medium=lpn-jobs-list) | Rosedale, MD | $40 /hr | Dec 15 |
-| [LVN 1.1 AM/PM Shifts](https://nursingjobs.now/jobs/maxim-healthcare-services/lvn-1-1-am-pm-shifts?utm_source=github&utm_medium=lpn-jobs-list) | Huntington Beach, CA | $ 30 / per hour | Dec 15 |
-| [LVN Private Duty](https://nursingjobs.now/jobs/maxim-healthcare-services/lvn-private-duty?utm_source=github&utm_medium=lpn-jobs-list) | Burleson, TX | $26.50 - $32 / an hour | Dec 15 |

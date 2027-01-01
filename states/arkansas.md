@@ -21,7 +21,6 @@ Every open job by city area, with pay and employers: [Memphis, TN](https://nursi
 |---|---|---|---|---|
 | Mercy | [LPN - Med 3 (Nights)](https://nursingjobs.now/jobs/mercy/lpn-med-3-nights?utm_source=github&utm_medium=lpn-jobs-list) | Fort Smith, AR |  | Dec 31 |
 | Mercy | [Primary Care Assistant - LPN - Chaffee Crossing Clinic](https://nursingjobs.now/jobs/mercy/primary-care-assistant-lpn-chaffee-crossing-clinic?utm_source=github&utm_medium=lpn-jobs-list) | Fort Smith, AR |  | Dec 31 |
-| UnitedHealth Group | [LPN](https://nursingjobs.now/jobs/unitedhealth-group/lpn?utm_source=github&utm_medium=lpn-jobs-list) | Springdale, AR | $22.39-$38/hr | Dec 29 |
 | Baptist Memorial Health Care | [LPN](https://nursingjobs.now/jobs/baptist-memorial-health-care/lpn?utm_source=github&utm_medium=lpn-jobs-list) | Paragould, AR |  | Dec 22 |
 | Mercy | [Licensed Practical Nurse - Medical 4 (4200/4300) Nights](https://nursingjobs.now/jobs/mercy/licensed-practical-nurse-medical-4-4200-4300-nights?utm_source=github&utm_medium=lpn-jobs-list) | Fort Smith, AR |  | Dec 21 |
 | Mercy | [LPN - 79th St Clinic](https://nursingjobs.now/jobs/mercy/lpn-79th-st-clinic?utm_source=github&utm_medium=lpn-jobs-list) | Fort Smith, AR |  | Dec 17 |
@@ -57,6 +56,7 @@ Every open job by city area, with pay and employers: [Memphis, TN](https://nursi
 | StoneBridge Senior Living | [LPN](https://nursingjobs.now/jobs/stonebridge-senior-living/lpn?utm_source=github&utm_medium=lpn-jobs-list) | Cabot, AR |  | Dec 29 |
 | Octapharma Plasma | [Medical Professional, LPN](https://nursingjobs.now/jobs/octapharma-plasma/medical-professional-lpn?utm_source=github&utm_medium=lpn-jobs-list) | Springdale, AR |  | Dec 29 |
 | Baptist Health (Arkansas) | [Clinic Nurse LPN](https://nursingjobs.now/jobs/baptist-health-arkansas/clinic-nurse-lpn?utm_source=github&utm_medium=lpn-jobs-list) | Little Rock, Malvern and 1 more, AR |  | Dec 29 |
+| UnitedHealth Group | [LPN](https://nursingjobs.now/jobs/unitedhealth-group/lpn?utm_source=github&utm_medium=lpn-jobs-list) | Springdale, AR | $22.39-$38/hr | Dec 29 |
 | Sono Bello | [Licensed Practical Nurse](https://nursingjobs.now/jobs/sono-bello/licensed-practical-nurse?utm_source=github&utm_medium=lpn-jobs-list) | Little Rock, AR |  | Dec 28 |
 | StoneBridge Senior Living | [LPN-PRN](https://nursingjobs.now/jobs/stonebridge-senior-living/lpn-prn?utm_source=github&utm_medium=lpn-jobs-list) | Conway, AR |  | Dec 28 |
 | Encompass Health | [LPN/LVN](https://nursingjobs.now/jobs/encompass-health/lpn-lvn?utm_source=github&utm_medium=lpn-jobs-list) | Sherwood and Hot Springs, AR |  | Dec 28 |
