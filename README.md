@@ -16,7 +16,7 @@ The busiest schedules in the start date search, including jobs outside this list
 | [Jan 4, 2027](https://nursingjobs.now/nursing-jobs-by-start-date?type=travel&license=lpn&from=2027-01-04&hours=40&utm_campaign=travel-hours&utm_source=github&utm_medium=lpn-jobs-list#results) | LPN | 40 | 9 | $1,692 (8 rates, 2 agencies) |
 | [Jan 11, 2027](https://nursingjobs.now/nursing-jobs-by-start-date?type=travel&license=lpn&from=2027-01-11&hours=36&utm_campaign=travel-hours&utm_source=github&utm_medium=lpn-jobs-list#results) | LPN | 36 | 14 | $1,490 (14 rates, 2 agencies) |
 | [Jan 11, 2027](https://nursingjobs.now/nursing-jobs-by-start-date?type=travel&license=lpn&from=2027-01-11&hours=40&utm_campaign=travel-hours&utm_source=github&utm_medium=lpn-jobs-list#results) | LPN | 40 | 12 | $1,753 (12 rates, 2 agencies) |
-| [Jan 18, 2027](https://nursingjobs.now/nursing-jobs-by-start-date?type=travel&license=lpn&from=2027-01-18&hours=36&utm_campaign=travel-hours&utm_source=github&utm_medium=lpn-jobs-list#results) | LPN | 36 | 10 | $1,428 (10 rates, 2 agencies) |
+| [Jan 18, 2027](https://nursingjobs.now/nursing-jobs-by-start-date?type=travel&license=lpn&from=2027-01-18&hours=36&utm_campaign=travel-hours&utm_source=github&utm_medium=lpn-jobs-list#results) | LPN | 36 | 9 | $1,427 (9 rates, 2 agencies) |
 | [Jan 18, 2027](https://nursingjobs.now/nursing-jobs-by-start-date?type=travel&license=lpn&from=2027-01-18&hours=40&utm_campaign=travel-hours&utm_source=github&utm_medium=lpn-jobs-list#results) | LPN | 40 | 11 | $1,638 (11 rates, 2 agencies) |
 
 Each agency, job title and weekly rate counts once. Ranges count at their midpoint. Blank cells mean too few rates. Packages may include stipends. Check each start and the onboarding deadline with the agency.
@@ -32,7 +32,7 @@ Jump to: [by state](#by-state), [by city](#by-city), [by employer](#by-employer)
 Choose a first day of work. Confirm the onboarding deadline with the agency.
 
 - [Jan 1 to Jan 15, 2027](https://nursingjobs.now/nursing-jobs-by-start-date?type=travel&license=lpn&from=2027-01-01&to=2027-01-15&utm_campaign=license-starts&utm_source=github&utm_medium=lpn-jobs-list) · 50 contracts
-- [Jan 16 to Jan 31, 2027](https://nursingjobs.now/nursing-jobs-by-start-date?type=travel&license=lpn&from=2027-01-16&to=2027-01-31&utm_campaign=license-starts&utm_source=github&utm_medium=lpn-jobs-list) · 44 contracts
+- [Jan 16 to Jan 31, 2027](https://nursingjobs.now/nursing-jobs-by-start-date?type=travel&license=lpn&from=2027-01-16&to=2027-01-31&utm_campaign=license-starts&utm_source=github&utm_medium=lpn-jobs-list) · 42 contracts
 - [Feb 1 to Feb 15, 2027](https://nursingjobs.now/nursing-jobs-by-start-date?type=travel&license=lpn&from=2027-02-01&to=2027-02-15&utm_campaign=license-starts&utm_source=github&utm_medium=lpn-jobs-list) · 1 contract
 
 ## Remote clinical AI projects
