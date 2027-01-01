@@ -1,6 +1,6 @@
 ---
 title: "LPN and LVN Jobs in New York (2027)"
-description: "902 open LPN and LVN jobs in New York, at Maxim Healthcare Services, Prime Time Healthcare, UnitedHealth Group and others, with the pay each posting states. Updated every day."
+description: "902 open LPN and LVN jobs in New York, at Maxim Healthcare Services, TotalMed, ARMStaffing and others, with the pay each posting states. Updated every day."
 ---
 
 # LPN and LVN Jobs in New York (2027)

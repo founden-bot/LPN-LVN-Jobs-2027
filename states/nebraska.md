@@ -1,6 +1,6 @@
 ---
 title: "LPN and LVN Jobs in Nebraska (2027)"
-description: "162 open LPN and LVN jobs in Nebraska, at Maxim Healthcare Services, Ventura MedStaff, Sanford Health and others, with the pay each posting states. Updated every day."
+description: "162 open LPN and LVN jobs in Nebraska, at Maxim Healthcare Services, Malone Healthcare, Sanford Health and others, with the pay each posting states. Updated every day."
 ---
 
 # LPN and LVN Jobs in Nebraska (2027)

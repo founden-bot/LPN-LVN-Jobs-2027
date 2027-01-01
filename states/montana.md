@@ -1,6 +1,6 @@
 ---
 title: "LPN and LVN Jobs in Montana (2027)"
-description: "75 open LPN and LVN jobs in Montana, at Nursa, Park Place Transitional Care and Rehabilitation, Addus HomeCare and others, with the pay each posting states. Updated every day."
+description: "75 open LPN and LVN jobs in Montana, at Park Place Transitional Care and Rehabilitation, Nursa, Enhabit Home Health & Hospice and others, with the pay each posting states. Updated every day."
 ---
 
 # LPN and LVN Jobs in Montana (2027)
@@ -17,15 +17,16 @@ Choose a first day of work. Confirm the onboarding deadline with the agency.
 
 - [Jan 16 to Jan 31, 2027](https://nursingjobs.now/nursing-jobs-by-start-date?type=travel&license=lpn&state=MT&from=2027-01-16&to=2027-01-31&utm_campaign=license-starts&utm_source=github&utm_medium=lpn-jobs-list) · 2 contracts
 
-By city: [Billings](../cities/billings-mt.md) (14), [Havre](../cities/havre-mt.md) (7)
+By city: [Billings](../cities/billings-mt.md) (14), [Havre](../cities/havre-mt.md) (7), [Missoula](../cities/missoula-mt.md) (5)
 
 Every open job by city area, with pay and employers: [Helena, MT](https://nursingjobs.now/occupations/licensed-practical-nurse/in/helena-mt?utm_source=github&utm_medium=lpn-jobs-list) (17), [Great Falls, MT](https://nursingjobs.now/occupations/licensed-practical-nurse/in/great-falls-mt?utm_source=github&utm_medium=lpn-jobs-list) (7), [Missoula, MT](https://nursingjobs.now/occupations/licensed-practical-nurse/in/missoula-mt?utm_source=github&utm_medium=lpn-jobs-list) (6).
 
-**75 open in Montana. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $31.26 and $43.13, with $35.50 in the middle. The 41 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/licensed-practical-nurse/montana?utm_source=github&utm_medium=lpn-jobs-list).
+**75 open in Montana. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $31.26 and $43.13, with $35.50 in the middle. The 42 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/licensed-practical-nurse/montana?utm_source=github&utm_medium=lpn-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
 | Barrett Hospital & HealthCare | [Certified/ Registered Medical Assistant OR Licensed Practical Nurse](https://nursingjobs.now/jobs/barrett-hospital-and-healthcare/certified-registered-medical-assistant-or-licensed-practical-nurse?utm_source=github&utm_medium=lpn-jobs-list) | Dillon, MT |  | Nov 19 |
+| Providence | [LPN LVN - Behavioral Health](https://nursingjobs.now/jobs/providence/lpn-lvn-behavioral-health?utm_source=github&utm_medium=lpn-jobs-list) | Missoula, MT | $25.17-$38.49/hr | Nov 18 |
 | TotalMed | [Travel LPN - Rehabilitation](https://nursingjobs.now/jobs/totalmed/travel-lpn-rehabilitation?utm_source=github&utm_medium=lpn-jobs-list) | Billings, MT | $1,203-$1,455/wk | Dec 31 |
 | Supplemental Health Care | [Travel Clinic Specialty Lpn/lvn - Havre, MT](https://nursingjobs.now/jobs/supplemental-healthcare/travel-clinic-specialty-lpn-lvn-havre-mt?utm_source=github&utm_medium=lpn-jobs-list) | Havre, MT | $1598-$1759/wk | Dec 31 |
 | Pulse Healthcare Services | [Licensed Practical Nurse, Rehab](https://nursingjobs.now/jobs/pulse-healthcare-services/licensed-practical-nurse-rehab?utm_source=github&utm_medium=lpn-jobs-list) | Billings, MT |  | Dec 31 |

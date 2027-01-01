@@ -1,6 +1,6 @@
 ---
 title: "LPN and LVN Jobs in Oregon (2027)"
-description: "159 open LPN and LVN jobs in Oregon, at Nursa, Kaiser Permanente, PACS Group and others, with the pay each posting states. Updated every day."
+description: "159 open LPN and LVN jobs in Oregon, at PACS Group, Nursa, Cascadia Healthcare and others, with the pay each posting states. Updated every day."
 ---
 
 # LPN and LVN Jobs in Oregon (2027)

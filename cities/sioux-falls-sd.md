@@ -1,11 +1,11 @@
 ---
 title: "LPN and LVN Jobs in Sioux Falls, SD (2027)"
-description: "9 open LPN and LVN jobs in Sioux Falls, South Dakota, with the pay each posting states. Updated every day."
+description: "8 open LPN and LVN jobs in Sioux Falls, South Dakota, with the pay each posting states. Updated every day."
 ---
 
 # LPN and LVN Jobs in Sioux Falls, SD (2027)
 
-**9 open LPN and LVN jobs in Sioux Falls, SD, are on this list. Updated Dec 31, 2026.** It holds some of each state's jobs: [all 93 LPN and LVN jobs in the Sioux Falls, SD area](https://nursingjobs.now/occupations/licensed-practical-nurse/in/sioux-falls-sd?utm_source=github&utm_medium=lpn-jobs-list).
+**8 open LPN and LVN jobs in Sioux Falls, SD, are on this list. Updated Dec 31, 2026.** It holds some of each state's jobs: [all 93 LPN and LVN jobs in the Sioux Falls, SD area](https://nursingjobs.now/occupations/licensed-practical-nurse/in/sioux-falls-sd?utm_source=github&utm_medium=lpn-jobs-list).
 
 "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
 
@@ -13,7 +13,6 @@ description: "9 open LPN and LVN jobs in Sioux Falls, South Dakota, with the pay
 
 | Employer | Job | Pay in the posting | Posted on |
 |---|---|---|---|
-| Sanford Health | [LPN - Licensed Practical Nurse - 32nd & Ellis Family Medicine Clinic - FT Days](https://nursingjobs.now/jobs/sanford-health/lpn-licensed-practical-nurse-32nd-ellis-family-medicine-clinic-ft-days?utm_source=github&utm_medium=lpn-jobs-list) | $21.75 - $29.50/hour | Nov 17 |
 | TotalMed | [Travel LPN - Long-Term Care (LTC)](https://nursingjobs.now/jobs/totalmed/travel-lpn-long-term-care-ltc?utm_source=github&utm_medium=lpn-jobs-list) | $718-$1,972/wk | Dec 31 |
 | Clear Choice Resources | [LVN/LPN - LTC](https://nursingjobs.now/jobs/clear-choice-resources/lvn-lpn-ltc?utm_source=github&utm_medium=lpn-jobs-list) | $615-$1,440/wk | Dec 30 |
 | Clear Choice Resources | [Travel LVN/LPN - Med/Surg](https://nursingjobs.now/jobs/clear-choice-resources/travel-lvn-lpn-med-surg?utm_source=github&utm_medium=lpn-jobs-list) | $1,268-$1,454/wk | Dec 30 |

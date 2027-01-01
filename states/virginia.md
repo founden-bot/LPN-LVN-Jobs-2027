@@ -1,6 +1,6 @@
 ---
 title: "LPN and LVN Jobs in Virginia (2027)"
-description: "450 open LPN and LVN jobs in Virginia, at Maxim Healthcare Services, Health Advocates Network, Cell Staff and others, with the pay each posting states. Updated every day."
+description: "450 open LPN and LVN jobs in Virginia, at Maxim Healthcare Services, Cell Staff, Health Advocates Network and others, with the pay each posting states. Updated every day."
 ---
 
 # LPN and LVN Jobs in Virginia (2027)

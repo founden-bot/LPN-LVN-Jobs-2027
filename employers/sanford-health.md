@@ -5,7 +5,7 @@ description: "Open LPN and LVN jobs at Sanford Health, with the pay each posting
 
 # Sanford Health: LPN and LVN jobs (2027)
 
-**24 open LPN and LVN jobs at Sanford Health, from its own job site. Updated Dec 31, 2026.** [Sanford Health on NursingJobs.Now](https://nursingjobs.now/employers/sanford-health?utm_source=github&utm_medium=lpn-jobs-list) has all of its jobs.
+**21 open LPN and LVN jobs at Sanford Health, from its own job site. Updated Dec 31, 2026.** [Sanford Health on NursingJobs.Now](https://nursingjobs.now/employers/sanford-health?utm_source=github&utm_medium=lpn-jobs-list) has all of its jobs.
 
 "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
 
@@ -22,10 +22,7 @@ description: "Open LPN and LVN jobs at Sanford Health, with the pay each posting
 | [LPN - Licensed Practical Nurse - PT Days - Woodland](https://nursingjobs.now/jobs/sanford-health/lpn-licensed-practical-nurse-pt-days-woodland?utm_source=github&utm_medium=lpn-jobs-list) | Brainerd, MN | $29.00 - $36.00/hour | Dec 16 |
 | [LPN - Licensed Practical Nurse - PT Straight Weekend Nights - Woodland](https://nursingjobs.now/jobs/sanford-health/lpn-licensed-practical-nurse-pt-straight-weekend-nights-woodland?utm_source=github&utm_medium=lpn-jobs-list) | Brainerd, MN | $29.00 - $36.00/hour | Dec 16 |
 | [LPN Long Term Care (LTC) - PRN](https://nursingjobs.now/jobs/sanford-health/lpn-long-term-care-ltc-prn?utm_source=github&utm_medium=lpn-jobs-list) | Atkinson, NE | $27.12-$36/hr | Dec 15 |
-| [LPN - Aberdeen Clinic - Family Medicine - Full Time](https://nursingjobs.now/jobs/sanford-health/lpn-aberdeen-clinic-family-medicine-full-time?utm_source=github&utm_medium=lpn-jobs-list) | Aberdeen, SD | $21.75-$29.60/hr | Dec 10 |
 | [LPN - Licensed Practical Nurse](https://nursingjobs.now/jobs/sanford-health/lpn-licensed-practical-nurse?utm_source=github&utm_medium=lpn-jobs-list) | West Union, IA | $24.00 - $36.00/hour | Dec 2 |
-| [LPN - Licensed Practical Nurse - 32nd & Ellis Family Medicine Clinic - FT Days](https://nursingjobs.now/jobs/sanford-health/lpn-licensed-practical-nurse-32nd-ellis-family-medicine-clinic-ft-days?utm_source=github&utm_medium=lpn-jobs-list) | Sioux Falls, SD | $21.75 - $29.50/hour | Nov 17 |
-| [LPN - Pediatric Veterans Square Clinic](https://nursingjobs.now/jobs/sanford-health/lpn-pediatric-veterans-square-clinic?utm_source=github&utm_medium=lpn-jobs-list) | Fargo, ND | $21.00 - $29.50/hour | Oct 28 |
 | [LPN Long Term Care (LTC) - PT Nights](https://nursingjobs.now/jobs/sanford-health/lpn-long-term-care-ltc-pt-nights?utm_source=github&utm_medium=lpn-jobs-list) | Atkinson, NE | $30.00 - $36.00/hour | Oct 15 |
 | [LPN or Certified Medical Assistant - Family Medicine Clinic](https://nursingjobs.now/jobs/sanford-health/lpn-or-certified-medical-assistant-family-medicine-clinic?utm_source=github&utm_medium=lpn-jobs-list) | Perham and Detroit Lakes, MN | $17.00 - $29.50/hour | Dec 30 |
 | [LPN - Full Time PMs - SF Village](https://nursingjobs.now/jobs/sanford-health/lpn-full-time-pms-sf-village?utm_source=github&utm_medium=lpn-jobs-list) | Sioux Falls, SD | $26.00 - $36.00/hour | Dec 29 |

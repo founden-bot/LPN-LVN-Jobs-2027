@@ -1,6 +1,6 @@
 ---
 title: "LPN and LVN Jobs in South Dakota (2027)"
-description: "203 open LPN and LVN jobs in South Dakota, at Sanford Health, Monument Health, Clear Choice Resources and others, with the pay each posting states. Updated every day."
+description: "203 open LPN and LVN jobs in South Dakota, at TRS Healthcare, TotalMed, Clear Choice Resources and others, with the pay each posting states. Updated every day."
 ---
 
 # LPN and LVN Jobs in South Dakota (2027)
@@ -19,18 +19,16 @@ Choose a first day of work. Confirm the onboarding deadline with the agency.
 - [Jan 16 to Jan 31, 2027](https://nursingjobs.now/nursing-jobs-by-start-date?type=travel&license=lpn&state=SD&from=2027-01-16&to=2027-01-31&utm_campaign=license-starts&utm_source=github&utm_medium=lpn-jobs-list) · 1 contract
 - [Feb 1 to Feb 15, 2027](https://nursingjobs.now/nursing-jobs-by-start-date?type=travel&license=lpn&state=SD&from=2027-02-01&to=2027-02-15&utm_campaign=license-starts&utm_source=github&utm_medium=lpn-jobs-list) · 1 contract
 
-By city: [Rapid City](../cities/rapid-city-sd.md) (10), [Sioux Falls](../cities/sioux-falls-sd.md) (9), [Aberdeen](../cities/aberdeen-sd.md) (7), [Canistota](../cities/canistota-sd.md) (5)
+By city: [Rapid City](../cities/rapid-city-sd.md) (10), [Sioux Falls](../cities/sioux-falls-sd.md) (8), [Aberdeen](../cities/aberdeen-sd.md) (6), [Canistota](../cities/canistota-sd.md) (5)
 
 Every open job by city area, with pay and employers: [Sioux Falls, SD](https://nursingjobs.now/occupations/licensed-practical-nurse/in/sioux-falls-sd?utm_source=github&utm_medium=lpn-jobs-list) (93), [Rapid City, SD](https://nursingjobs.now/occupations/licensed-practical-nurse/in/rapid-city-sd?utm_source=github&utm_medium=lpn-jobs-list) (57), [Sioux City, IA](https://nursingjobs.now/occupations/licensed-practical-nurse/in/sioux-city-ia?utm_source=github&utm_medium=lpn-jobs-list) (8).
 
-**203 open in South Dakota. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $25.75 and $30.00, with $27.81 in the middle. The 44 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/licensed-practical-nurse/south-dakota?utm_source=github&utm_medium=lpn-jobs-list).
+**203 open in South Dakota. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $25.75 and $30.00, with $27.81 in the middle. The 42 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/licensed-practical-nurse/south-dakota?utm_source=github&utm_medium=lpn-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
 | Avera Health | [Licensed Practical Nurse (LPN) / Long Term Care](https://nursingjobs.now/jobs/avera-health/licensed-practical-nurse-lpn-long-term-care?utm_source=github&utm_medium=lpn-jobs-list) | Parkston, Mitchell and 2 more, SD | $25-$39.25/hr | Dec 16 |
-| Sanford Health | [LPN - Aberdeen Clinic - Family Medicine - Full Time](https://nursingjobs.now/jobs/sanford-health/lpn-aberdeen-clinic-family-medicine-full-time?utm_source=github&utm_medium=lpn-jobs-list) | Aberdeen, SD | $21.75-$29.60/hr | Dec 10 |
 | Avera Health | [Licensed Practical Nurse (LPN)](https://nursingjobs.now/jobs/avera-health/licensed-practical-nurse-lpn?utm_source=github&utm_medium=lpn-jobs-list) | Gettysburg, SD | $27.00 - $39.25/hour | Nov 23 |
-| Sanford Health | [LPN - Licensed Practical Nurse - 32nd & Ellis Family Medicine Clinic - FT Days](https://nursingjobs.now/jobs/sanford-health/lpn-licensed-practical-nurse-32nd-ellis-family-medicine-clinic-ft-days?utm_source=github&utm_medium=lpn-jobs-list) | Sioux Falls, SD | $21.75 - $29.50/hour | Nov 17 |
 | TotalMed | [Travel LPN - Clinic](https://nursingjobs.now/jobs/totalmed/travel-lpn-clinic?utm_source=github&utm_medium=lpn-jobs-list) | Rapid City, SD | $1,199-$1,921/wk | Dec 31 |
 | TotalMed | [Travel LPN - Long-Term Care (LTC)](https://nursingjobs.now/jobs/totalmed/travel-lpn-long-term-care-ltc?utm_source=github&utm_medium=lpn-jobs-list) | Aberdeen, Sioux Falls and 3 more, SD | $718-$1,972/wk | Dec 31 |
 | Advantis Medical | [LPN Travel](https://nursingjobs.now/jobs/advantis-medical/lpn-travel?utm_source=github&utm_medium=lpn-jobs-list) | Garretson and Flandreau, SD | $1,088-$2,016/wk | Dec 31 |

@@ -1,6 +1,6 @@
 ---
 title: "LPN and LVN Jobs in Georgia (2027)"
-description: "359 open LPN and LVN jobs in Georgia, at UnitedHealth Group, Maxim Healthcare Services, Kaiser Permanente and others, with the pay each posting states. Updated every day."
+description: "359 open LPN and LVN jobs in Georgia, at UnitedHealth Group, Maxim Healthcare Services, Benchmark Human Services-GA and others, with the pay each posting states. Updated every day."
 ---
 
 # LPN and LVN Jobs in Georgia (2027)

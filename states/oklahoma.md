@@ -1,6 +1,6 @@
 ---
 title: "LPN and LVN Jobs in Oklahoma (2027)"
-description: "208 open LPN and LVN jobs in Oklahoma, at Nursa, UnitedHealth Group, TotalMed and others, with the pay each posting states. Updated every day."
+description: "208 open LPN and LVN jobs in Oklahoma, at Nursa, TRS Healthcare, TotalMed and others, with the pay each posting states. Updated every day."
 ---
 
 # LPN and LVN Jobs in Oklahoma (2027)

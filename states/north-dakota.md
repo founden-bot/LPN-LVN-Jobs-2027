@@ -1,6 +1,6 @@
 ---
 title: "LPN and LVN Jobs in North Dakota (2027)"
-description: "151 open LPN and LVN jobs in North Dakota, at Sanford Health, Prime Time Healthcare, Clear Choice Resources and others, with the pay each posting states. Updated every day."
+description: "151 open LPN and LVN jobs in North Dakota, at Clear Choice Resources, Sanford Health, Triage Staffing and others, with the pay each posting states. Updated every day."
 ---
 
 # LPN and LVN Jobs in North Dakota (2027)
@@ -17,15 +17,14 @@ Choose a first day of work. Confirm the onboarding deadline with the agency.
 
 - [Jan 1 to Jan 15, 2027](https://nursingjobs.now/nursing-jobs-by-start-date?type=travel&license=lpn&state=ND&from=2027-01-01&to=2027-01-15&utm_campaign=license-starts&utm_source=github&utm_medium=lpn-jobs-list) · 4 contracts
 
-By city: [Lakota](../cities/lakota-nd.md) (11), [Larimore](../cities/larimore-nd.md) (11), [Fargo](../cities/fargo-nd.md) (7), [Bismarck](../cities/bismarck-nd.md) (5)
+By city: [Lakota](../cities/lakota-nd.md) (11), [Larimore](../cities/larimore-nd.md) (11), [Fargo](../cities/fargo-nd.md) (6), [Bismarck](../cities/bismarck-nd.md) (5)
 
 Every open job by city area, with pay and employers: [Fargo, ND](https://nursingjobs.now/occupations/licensed-practical-nurse/in/fargo-nd?utm_source=github&utm_medium=lpn-jobs-list) (58), [Bismarck, ND](https://nursingjobs.now/occupations/licensed-practical-nurse/in/bismarck-nd?utm_source=github&utm_medium=lpn-jobs-list) (38), [Grand Forks, ND](https://nursingjobs.now/occupations/licensed-practical-nurse/in/grand-forks-nd?utm_source=github&utm_medium=lpn-jobs-list) (29).
 
-**151 open in North Dakota. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $25.25 and $31.00, with $25.94 in the middle. The 41 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/licensed-practical-nurse/north-dakota?utm_source=github&utm_medium=lpn-jobs-list).
+**151 open in North Dakota. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $25.25 and $31.00, with $25.94 in the middle. The 40 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/licensed-practical-nurse/north-dakota?utm_source=github&utm_medium=lpn-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| Sanford Health | [LPN - Pediatric Veterans Square Clinic](https://nursingjobs.now/jobs/sanford-health/lpn-pediatric-veterans-square-clinic?utm_source=github&utm_medium=lpn-jobs-list) | Fargo, ND | $21.00 - $29.50/hour | Oct 28 |
 | Prime Time Healthcare | [Travel LPN LTC - Lakota, ND](https://nursingjobs.now/jobs/prime-time-healthcare/travel-lpn-ltc-lakota-nd?utm_source=github&utm_medium=lpn-jobs-list) | Lakota, ND | $1193.22-$1333.59/wk | Dec 31 |
 | Prime Time Healthcare | [Travel LPN LTC - Larimore, ND](https://nursingjobs.now/jobs/prime-time-healthcare/travel-lpn-ltc-larimore-nd?utm_source=github&utm_medium=lpn-jobs-list) | Larimore, ND | $1551.09-$1733.57/wk | Dec 31 |
 | TotalMed | [Travel LPN - Long-Term Care (LTC)](https://nursingjobs.now/jobs/totalmed/travel-lpn-long-term-care-ltc?utm_source=github&utm_medium=lpn-jobs-list) | Lakota, Larimore and 3 more, ND | $718-$1,972/wk | Dec 31 |

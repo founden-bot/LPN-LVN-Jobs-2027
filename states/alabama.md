@@ -1,6 +1,6 @@
 ---
 title: "LPN and LVN Jobs in Alabama (2027)"
-description: "164 open LPN and LVN jobs in Alabama, at Maxim Healthcare Services, LifePoint Health, Concentric Healthcare Solutions and others, with the pay each posting states. Updated every day."
+description: "164 open LPN and LVN jobs in Alabama, at LifePoint Health, Concentric Healthcare Solutions, Maxim Healthcare Services and others, with the pay each posting states. Updated every day."
 ---
 
 # LPN and LVN Jobs in Alabama (2027)

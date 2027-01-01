@@ -1,6 +1,6 @@
 ---
 title: "LPN and LVN Jobs in Louisiana (2027)"
-description: "294 open LPN and LVN jobs in Louisiana, at Ochsner Health, UnitedHealth Group, FMOL Health and others, with the pay each posting states. Updated every day."
+description: "294 open LPN and LVN jobs in Louisiana, at Ochsner Health, FMOL Health, UnitedHealth Group and others, with the pay each posting states. Updated every day."
 ---
 
 # LPN and LVN Jobs in Louisiana (2027)

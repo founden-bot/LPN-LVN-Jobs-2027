@@ -1,6 +1,6 @@
 ---
 title: "LPN and LVN Jobs in Washington (2027)"
-description: "227 open LPN and LVN jobs in Washington, at Nursa, Maxim Healthcare Services, Life Care Centers of America and others, with the pay each posting states. Updated every day."
+description: "227 open LPN and LVN jobs in Washington, at Nursa, Life Care Centers of America, Concentric Healthcare Solutions and others, with the pay each posting states. Updated every day."
 ---
 
 # LPN and LVN Jobs in Washington (2027)
@@ -22,7 +22,7 @@ By city: [Lacey](../cities/lacey-wa.md) (8), [Vancouver](../cities/vancouver-wa.
 
 Every open job by city area, with pay and employers: [Seattle, WA](https://nursingjobs.now/occupations/licensed-practical-nurse/in/seattle-wa?utm_source=github&utm_medium=lpn-jobs-list) (101), [Portland, OR](https://nursingjobs.now/occupations/licensed-practical-nurse/in/portland-or?utm_source=github&utm_medium=lpn-jobs-list) (96), [Olympia, WA](https://nursingjobs.now/occupations/licensed-practical-nurse/in/olympia-wa?utm_source=github&utm_medium=lpn-jobs-list) (33), [Spokane, WA](https://nursingjobs.now/occupations/licensed-practical-nurse/in/spokane-wa?utm_source=github&utm_medium=lpn-jobs-list) (24), [Bremerton, WA](https://nursingjobs.now/occupations/licensed-practical-nurse/in/bremerton-wa?utm_source=github&utm_medium=lpn-jobs-list) (9).
 
-**227 open in Washington. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $37.28 and $47.75, with $40.55 in the middle. The 44 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/licensed-practical-nurse/washington?utm_source=github&utm_medium=lpn-jobs-list).
+**227 open in Washington. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $37.28 and $47.75, with $40.55 in the middle. The 45 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/licensed-practical-nurse/washington?utm_source=github&utm_medium=lpn-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -31,6 +31,7 @@ Every open job by city area, with pay and employers: [Seattle, WA](https://nursi
 | UnitedHealth Group | [Licensed Practical Nurse, Home Health](https://nursingjobs.now/jobs/unitedhealth-group/licensed-practical-nurse-home-health?utm_source=github&utm_medium=lpn-jobs-list) | Olympia and Mountlake Terrace, WA |  | Dec 22 |
 | Maxim Healthcare Services | [LPN Private Duty Nursing](https://nursingjobs.now/jobs/maxim-healthcare-services/lpn-private-duty-nursing?utm_source=github&utm_medium=lpn-jobs-list) | Yelm, WA | $24-$42/hr | Dec 19 |
 | Maxim Healthcare Services | [LPN - Weekend Day Shift - 1.1 Pediatrics](https://nursingjobs.now/jobs/maxim-healthcare-services/lpn-weekend-day-shift-1-1-pediatrics?utm_source=github&utm_medium=lpn-jobs-list) | Renton, WA | $42-$46/hr | Dec 5 |
+| Providence | [Senior LPN LVN (Full/Part Time) - Long Term Care - Transitional Care - Float Pool](https://nursingjobs.now/jobs/providence/senior-lpn-lvn-full-part-time-long-term-care-transitional-care-float-pool?utm_source=github&utm_medium=lpn-jobs-list) | Seattle, WA | $35.1-$46.35/hr | Nov 19 |
 | TotalMed | [Travel LPN - Clinic](https://nursingjobs.now/jobs/totalmed/travel-lpn-clinic?utm_source=github&utm_medium=lpn-jobs-list) | Lacey, WA | $1,199-$1,921/wk | Dec 31 |
 | TotalMed | [Travel LPN - Home Health](https://nursingjobs.now/jobs/totalmed/travel-lpn-home-health?utm_source=github&utm_medium=lpn-jobs-list) | Everett, Tukwila and 2 more, WA | $1,365-$1,950/wk | Dec 31 |
 | Advantis Medical | [LPN Travel](https://nursingjobs.now/jobs/advantis-medical/lpn-travel?utm_source=github&utm_medium=lpn-jobs-list) | Everett, WA | $1,088-$2,016/wk | Dec 31 |

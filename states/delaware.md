@@ -15,7 +15,7 @@ By city: [Newark](../cities/newark-de.md) (10), [Dover](../cities/dover-de.md) (
 
 Every open job by city area, with pay and employers: [Philadelphia, PA](https://nursingjobs.now/occupations/licensed-practical-nurse/in/philadelphia-pa?utm_source=github&utm_medium=lpn-jobs-list) (265), [Dover, DE](https://nursingjobs.now/occupations/licensed-practical-nurse/in/dover-de?utm_source=github&utm_medium=lpn-jobs-list) (19).
 
-**65 open in Delaware. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $30.97 and $35.63, with $33.50 in the middle. The 52 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/licensed-practical-nurse/delaware?utm_source=github&utm_medium=lpn-jobs-list).
+**65 open in Delaware. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $30.97 and $35.63, with $33.50 in the middle. The 51 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/licensed-practical-nurse/delaware?utm_source=github&utm_medium=lpn-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -28,7 +28,6 @@ Every open job by city area, with pay and employers: [Philadelphia, PA](https://
 | BAYADA Home Health Care | [STAT LPN - Overnights](https://nursingjobs.now/jobs/bayada/stat-lpn-overnights?utm_source=github&utm_medium=lpn-jobs-list) | Millsboro, DE | $50/Hour | Nov 25 |
 | BAYADA Home Health Care | [LPN - Weekend Shifts](https://nursingjobs.now/jobs/bayada/lpn-weekend-shifts?utm_source=github&utm_medium=lpn-jobs-list) | Milford, DE | up to $40 HOURLY | Nov 25 |
 | BAYADA Home Health Care | [LPN - Overnight Nursing](https://nursingjobs.now/jobs/bayada/lpn-overnight-nursing?utm_source=github&utm_medium=lpn-jobs-list) | Dover, DE | up to $40 HOURLY | Nov 25 |
-| BAYADA Home Health Care | [LPN Group Home Shifts](https://nursingjobs.now/jobs/bayada/lpn-group-home-shifts?utm_source=github&utm_medium=lpn-jobs-list) | Millsboro, DE | up to $40 hourly | Nov 25 |
 | BAYADA Home Health Care | [LPN - Pediatric Home Care Nurse](https://nursingjobs.now/jobs/bayada/lpn-pediatric-home-care-nurse?utm_source=github&utm_medium=lpn-jobs-list) | Lewes, DE | $30-40 HOURLY | Nov 25 |
 | BAYADA Home Health Care | [LPN – Adult Private Duty Nursing](https://nursingjobs.now/jobs/bayada/lpn-adult-private-duty-nursing?utm_source=github&utm_medium=lpn-jobs-list) | Dover, DE | $30-40 HOURLY | Nov 25 |
 | BAYADA Home Health Care | [LPN - Adult Home Care](https://nursingjobs.now/jobs/bayada/lpn-adult-home-care?utm_source=github&utm_medium=lpn-jobs-list) | Seaford, DE | up to $40/hr | Nov 25 |

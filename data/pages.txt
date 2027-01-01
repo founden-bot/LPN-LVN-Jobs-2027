@@ -20,6 +20,7 @@ https://founden-bot.github.io/LPN-LVN-Jobs-2027/cities/brattleboro-vt.html
 https://founden-bot.github.io/LPN-LVN-Jobs-2027/cities/bridgeton-nj.html
 https://founden-bot.github.io/LPN-LVN-Jobs-2027/cities/camden-me.html
 https://founden-bot.github.io/LPN-LVN-Jobs-2027/cities/canistota-sd.html
+https://founden-bot.github.io/LPN-LVN-Jobs-2027/cities/cape-girardeau-mo.html
 https://founden-bot.github.io/LPN-LVN-Jobs-2027/cities/carson-city-nv.html
 https://founden-bot.github.io/LPN-LVN-Jobs-2027/cities/chandler-az.html
 https://founden-bot.github.io/LPN-LVN-Jobs-2027/cities/cheyenne-wy.html
@@ -40,6 +41,7 @@ https://founden-bot.github.io/LPN-LVN-Jobs-2027/cities/everett-wa.html
 https://founden-bot.github.io/LPN-LVN-Jobs-2027/cities/fairbanks-ak.html
 https://founden-bot.github.io/LPN-LVN-Jobs-2027/cities/fargo-nd.html
 https://founden-bot.github.io/LPN-LVN-Jobs-2027/cities/florence-al.html
+https://founden-bot.github.io/LPN-LVN-Jobs-2027/cities/fort-smith-ar.html
 https://founden-bot.github.io/LPN-LVN-Jobs-2027/cities/fort-wayne-in.html
 https://founden-bot.github.io/LPN-LVN-Jobs-2027/cities/freehold-nj.html
 https://founden-bot.github.io/LPN-LVN-Jobs-2027/cities/gillette-wy.html
@@ -69,6 +71,7 @@ https://founden-bot.github.io/LPN-LVN-Jobs-2027/cities/mattoon-il.html
 https://founden-bot.github.io/LPN-LVN-Jobs-2027/cities/memphis-tn.html
 https://founden-bot.github.io/LPN-LVN-Jobs-2027/cities/mesa-az.html
 https://founden-bot.github.io/LPN-LVN-Jobs-2027/cities/minneapolis-mn.html
+https://founden-bot.github.io/LPN-LVN-Jobs-2027/cities/missoula-mt.html
 https://founden-bot.github.io/LPN-LVN-Jobs-2027/cities/montour-falls-ny.html
 https://founden-bot.github.io/LPN-LVN-Jobs-2027/cities/morgantown-wv.html
 https://founden-bot.github.io/LPN-LVN-Jobs-2027/cities/nashville-tn.html
@@ -94,6 +97,7 @@ https://founden-bot.github.io/LPN-LVN-Jobs-2027/cities/rutland-vt.html
 https://founden-bot.github.io/LPN-LVN-Jobs-2027/cities/salem-or.html
 https://founden-bot.github.io/LPN-LVN-Jobs-2027/cities/san-antonio-tx.html
 https://founden-bot.github.io/LPN-LVN-Jobs-2027/cities/scottsdale-az.html
+https://founden-bot.github.io/LPN-LVN-Jobs-2027/cities/seward-ak.html
 https://founden-bot.github.io/LPN-LVN-Jobs-2027/cities/sioux-falls-sd.html
 https://founden-bot.github.io/LPN-LVN-Jobs-2027/cities/soldotna-ak.html
 https://founden-bot.github.io/LPN-LVN-Jobs-2027/cities/springfield-mo.html
@@ -145,6 +149,7 @@ https://founden-bot.github.io/LPN-LVN-Jobs-2027/employers/openwork-health.html
 https://founden-bot.github.io/LPN-LVN-Jobs-2027/employers/pacs-group.html
 https://founden-bot.github.io/LPN-LVN-Jobs-2027/employers/platinum-healthcare-staffing.html
 https://founden-bot.github.io/LPN-LVN-Jobs-2027/employers/prime-time-healthcare.html
+https://founden-bot.github.io/LPN-LVN-Jobs-2027/employers/providence.html
 https://founden-bot.github.io/LPN-LVN-Jobs-2027/employers/pulse-healthcare-services.html
 https://founden-bot.github.io/LPN-LVN-Jobs-2027/employers/sanford-health.html
 https://founden-bot.github.io/LPN-LVN-Jobs-2027/employers/sevita.html

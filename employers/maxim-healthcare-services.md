@@ -5,7 +5,7 @@ description: "Open LPN and LVN jobs at Maxim Healthcare Services, with the pay e
 
 # Maxim Healthcare Services: LPN and LVN jobs (2027)
 
-**261 open LPN and LVN jobs at Maxim Healthcare Services, from its own job site. Updated Dec 31, 2026.** [Maxim Healthcare Services on NursingJobs.Now](https://nursingjobs.now/employers/maxim-healthcare-services?utm_source=github&utm_medium=lpn-jobs-list) has all of its jobs.
+**259 open LPN and LVN jobs at Maxim Healthcare Services, from its own job site. Updated Dec 31, 2026.** [Maxim Healthcare Services on NursingJobs.Now](https://nursingjobs.now/employers/maxim-healthcare-services?utm_source=github&utm_medium=lpn-jobs-list) has all of its jobs.
 
 "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
 
@@ -16,6 +16,7 @@ description: "Open LPN and LVN jobs at Maxim Healthcare Services, with the pay e
 | [LPN - Part-time - Homecare](https://nursingjobs.now/jobs/maxim-healthcare-services/lpn-part-time-homecare?utm_source=github&utm_medium=lpn-jobs-list) | Shelbyville, Westfield and 1 more, IN | $28-$40/hr | Dec 31 |
 | [LPN Homecare](https://nursingjobs.now/jobs/maxim-healthcare-services/lpn-homecare?utm_source=github&utm_medium=lpn-jobs-list) | Anchorage, AK |  | Dec 31 |
 | [LPN Homecare Evening Shift](https://nursingjobs.now/jobs/maxim-healthcare-services/lpn-homecare-evening-shift?utm_source=github&utm_medium=lpn-jobs-list) | Basehor, KS | $30-$38/hr | Dec 31 |
+| [LVN Novice Nurse](https://nursingjobs.now/jobs/maxim-healthcare-services/lvn-novice-nurse?utm_source=github&utm_medium=lpn-jobs-list) | Simi Valley, CA | $28 - $30 / per hour | Dec 31 |
 | [LPN - Pediatric Homecare](https://nursingjobs.now/jobs/maxim-healthcare-services/lpn-pediatric-homecare?utm_source=github&utm_medium=lpn-jobs-list) | Palatine, IL | $27-$42/hr | Dec 30 |
 | [LPN 1.1 School Nurse](https://nursingjobs.now/jobs/maxim-healthcare-services/lpn-1-1-school-nurse?utm_source=github&utm_medium=lpn-jobs-list) | Omaha, NE | $30.50-$38/hr | Dec 30 |
 | [LPN Homecare - Pediatrics - Full Time](https://nursingjobs.now/jobs/maxim-healthcare-services/lpn-homecare-pediatrics-full-time?utm_source=github&utm_medium=lpn-jobs-list) | Michigan City and Crown Point, IN | $29-$30/hr | Dec 30 |
@@ -162,4 +163,3 @@ description: "Open LPN and LVN jobs at Maxim Healthcare Services, with the pay e
 | [East Valley Weekend LPN](https://nursingjobs.now/jobs/maxim-healthcare-services/east-valley-weekend-lpn?utm_source=github&utm_medium=lpn-jobs-list) | Chandler, AZ | $28 - $32 per hour | Dec 15 |
 | [Experienced LVN – Private Duty Nursing](https://nursingjobs.now/jobs/maxim-healthcare-services/experienced-lvn-private-duty-nursing?utm_source=github&utm_medium=lpn-jobs-list) | Rancho Santa Margarita, CA | $ 30 - $ 36 / hour | Dec 15 |
 | [Homecare - LPN](https://nursingjobs.now/jobs/maxim-healthcare-services/homecare-lpn?utm_source=github&utm_medium=lpn-jobs-list) | Charlotte, NC | $25-$33/hr | Dec 15 |
-| [LPN - Pediatric Care](https://nursingjobs.now/jobs/maxim-healthcare-services/lpn-pediatric-care?utm_source=github&utm_medium=lpn-jobs-list) | Indianapolis, IN | $28 - $30 / per hour | Dec 15 |
