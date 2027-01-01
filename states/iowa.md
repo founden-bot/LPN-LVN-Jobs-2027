@@ -1,6 +1,6 @@
 ---
 title: "LPN and LVN Jobs in Iowa (2027)"
-description: "267 open LPN and LVN jobs in Iowa, at Maxim Healthcare Services, Advantis Medical, Sanford Health and others, with the pay each posting states. Updated every day."
+description: "267 open LPN and LVN jobs in Iowa, at Maxim Healthcare Services, Advantis Medical, Amare Medical Network and others, with the pay each posting states. Updated every day."
 ---
 
 # LPN and LVN Jobs in Iowa (2027)
@@ -16,7 +16,11 @@ Jobs whose page takes you straight to the application come first, then the newes
 Choose a first day of work. Confirm the onboarding deadline with the agency.
 
 - [Jan 1 to Jan 15, 2027](https://nursingjobs.now/nursing-jobs-by-start-date?type=travel&license=lpn&state=IA&from=2027-01-01&to=2027-01-15&utm_campaign=license-starts&utm_source=github&utm_medium=lpn-jobs-list) · 1 contract
-- [Jan 16 to Jan 31, 2027](https://nursingjobs.now/nursing-jobs-by-start-date?type=travel&license=lpn&state=IA&from=2027-01-16&to=2027-01-31&utm_campaign=license-starts&utm_source=github&utm_medium=lpn-jobs-list) · 2 contracts
+- [Jan 16 to Jan 31, 2027](https://nursingjobs.now/nursing-jobs-by-start-date?type=travel&license=lpn&state=IA&from=2027-01-16&to=2027-01-31&utm_campaign=license-starts&utm_source=github&utm_medium=lpn-jobs-list) · 1 contract
+
+One schedule from these dates
+
+- [1 LPN contract starting Jan 4, 2027 at 40 hours a week](https://nursingjobs.now/nursing-jobs-by-start-date?type=travel&license=lpn&from=2027-01-04&hours=40&state=IA&utm_campaign=travel-hours&utm_source=github&utm_medium=lpn-jobs-list#results)
 
 By city: [Clive](../cities/clive-ia.md) (8), [West Union](../cities/west-union-ia.md) (7)
 

@@ -1,6 +1,6 @@
 ---
 title: "LPN and LVN Jobs in Mississippi (2027)"
-description: "155 open LPN and LVN jobs in Mississippi, at Humana, Supplemental Health Care, ARMStaffing and others, with the pay each posting states. Updated every day."
+description: "155 open LPN and LVN jobs in Mississippi, at Humana, ARMStaffing, CHS (Community Health Systems) and others, with the pay each posting states. Updated every day."
 ---
 
 # LPN and LVN Jobs in Mississippi (2027)

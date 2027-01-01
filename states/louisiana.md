@@ -17,6 +17,10 @@ Choose a first day of work. Confirm the onboarding deadline with the agency.
 
 - [Jan 16 to Jan 31, 2027](https://nursingjobs.now/nursing-jobs-by-start-date?type=travel&license=lpn&state=LA&from=2027-01-16&to=2027-01-31&utm_campaign=license-starts&utm_source=github&utm_medium=lpn-jobs-list) · 1 contract
 
+One schedule from these dates
+
+- [1 LPN contract starting Jan 18, 2027 at 36 hours a week](https://nursingjobs.now/nursing-jobs-by-start-date?type=travel&license=lpn&from=2027-01-18&hours=36&state=LA&utm_campaign=travel-hours&utm_source=github&utm_medium=lpn-jobs-list#results)
+
 By city: [Alexandria](../cities/alexandria-la.md) (12), [Baton Rouge](../cities/baton-rouge-la.md) (7), [Covington](../cities/covington-la.md) (5), [New Orleans](../cities/new-orleans-la.md) (5)
 
 Every open job by city area, with pay and employers: [New Orleans, LA](https://nursingjobs.now/occupations/licensed-practical-nurse/in/new-orleans-la?utm_source=github&utm_medium=lpn-jobs-list) (52), [Baton Rouge, LA](https://nursingjobs.now/occupations/licensed-practical-nurse/in/baton-rouge-la?utm_source=github&utm_medium=lpn-jobs-list) (46), [Shreveport, LA](https://nursingjobs.now/occupations/licensed-practical-nurse/in/shreveport-la?utm_source=github&utm_medium=lpn-jobs-list) (35), [Alexandria, LA](https://nursingjobs.now/occupations/licensed-practical-nurse/in/alexandria-la?utm_source=github&utm_medium=lpn-jobs-list) (33), [Slidell, LA](https://nursingjobs.now/occupations/licensed-practical-nurse/in/slidell-la?utm_source=github&utm_medium=lpn-jobs-list) (33), [Lafayette, LA](https://nursingjobs.now/occupations/licensed-practical-nurse/in/lafayette-la?utm_source=github&utm_medium=lpn-jobs-list) (28), [Houma, LA](https://nursingjobs.now/occupations/licensed-practical-nurse/in/houma-la?utm_source=github&utm_medium=lpn-jobs-list) (21), [Monroe, LA](https://nursingjobs.now/occupations/licensed-practical-nurse/in/monroe-la?utm_source=github&utm_medium=lpn-jobs-list) (17), [Lake Charles, LA](https://nursingjobs.now/occupations/licensed-practical-nurse/in/lake-charles-la?utm_source=github&utm_medium=lpn-jobs-list) (13).

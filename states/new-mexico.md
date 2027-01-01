@@ -1,6 +1,6 @@
 ---
 title: "LPN and LVN Jobs in New Mexico (2027)"
-description: "216 open LPN and LVN jobs in New Mexico, at Tact Medical Staffing, Triage Staffing, Cell Staff and others, with the pay each posting states. Updated every day."
+description: "216 open LPN and LVN jobs in New Mexico, at Cell Staff, Tact Medical Staffing, Triage Staffing and others, with the pay each posting states. Updated every day."
 ---
 
 # LPN and LVN Jobs in New Mexico (2027)
@@ -16,6 +16,10 @@ Jobs whose page takes you straight to the application come first, then the newes
 Choose a first day of work. Confirm the onboarding deadline with the agency.
 
 - [Jan 16 to Jan 31, 2027](https://nursingjobs.now/nursing-jobs-by-start-date?type=travel&license=lpn&state=NM&from=2027-01-16&to=2027-01-31&utm_campaign=license-starts&utm_source=github&utm_medium=lpn-jobs-list) · 2 contracts
+
+One schedule from these dates
+
+- [1 LPN contract starting Jan 25, 2027 at 36 hours a week](https://nursingjobs.now/nursing-jobs-by-start-date?type=travel&license=lpn&from=2027-01-25&hours=36&state=NM&utm_campaign=travel-hours&utm_source=github&utm_medium=lpn-jobs-list#results)
 
 By city: [Albuquerque](../cities/albuquerque-nm.md) (12), [Roswell](../cities/roswell-nm.md) (11)
 

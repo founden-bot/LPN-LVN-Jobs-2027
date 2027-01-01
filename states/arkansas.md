@@ -1,6 +1,6 @@
 ---
 title: "LPN and LVN Jobs in Arkansas (2027)"
-description: "171 open LPN and LVN jobs in Arkansas, at Mercy, StoneBridge Senior Living, LifePoint Health and others, with the pay each posting states. Updated every day."
+description: "171 open LPN and LVN jobs in Arkansas, at Mercy, LifePoint Health, StoneBridge Senior Living and others, with the pay each posting states. Updated every day."
 ---
 
 # LPN and LVN Jobs in Arkansas (2027)

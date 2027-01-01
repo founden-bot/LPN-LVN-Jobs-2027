@@ -1,6 +1,6 @@
 ---
 title: "LPN and LVN Jobs in Kansas (2027)"
-description: "211 open LPN and LVN jobs in Kansas, at Brookdale Senior Living, Angels Care Home Health, Phoenix Home Care and Hospice and others, with the pay each posting states. Updated every day."
+description: "211 open LPN and LVN jobs in Kansas, at Angels Care Home Health, Brookdale Senior Living, Maxim Healthcare Services and others, with the pay each posting states. Updated every day."
 ---
 
 # LPN and LVN Jobs in Kansas (2027)
@@ -16,6 +16,10 @@ Jobs whose page takes you straight to the application come first, then the newes
 Choose a first day of work. Confirm the onboarding deadline with the agency.
 
 - [Jan 1 to Jan 15, 2027](https://nursingjobs.now/nursing-jobs-by-start-date?type=travel&license=lpn&state=KS&from=2027-01-01&to=2027-01-15&utm_campaign=license-starts&utm_source=github&utm_medium=lpn-jobs-list) · 1 contract
+
+One schedule from these dates
+
+- [1 LPN contract starting Jan 11, 2027 at 36 hours a week](https://nursingjobs.now/nursing-jobs-by-start-date?type=travel&license=lpn&from=2027-01-11&hours=36&state=KS&utm_campaign=travel-hours&utm_source=github&utm_medium=lpn-jobs-list#results)
 
 By city: [Overland Park](../cities/overland-park-ks.md) (9), [Topeka](../cities/topeka-ks.md) (8), [Wichita](../cities/wichita-ks.md) (5)
 

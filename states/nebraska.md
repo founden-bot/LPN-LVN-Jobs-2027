@@ -1,6 +1,6 @@
 ---
 title: "LPN and LVN Jobs in Nebraska (2027)"
-description: "162 open LPN and LVN jobs in Nebraska, at Maxim Healthcare Services, Ventura MedStaff, Triage Staffing and others, with the pay each posting states. Updated every day."
+description: "162 open LPN and LVN jobs in Nebraska, at Maxim Healthcare Services, Malone Healthcare, Sanford Health and others, with the pay each posting states. Updated every day."
 ---
 
 # LPN and LVN Jobs in Nebraska (2027)
@@ -16,6 +16,10 @@ Jobs whose page takes you straight to the application come first, then the newes
 Choose a first day of work. Confirm the onboarding deadline with the agency.
 
 - [Jan 1 to Jan 15, 2027](https://nursingjobs.now/nursing-jobs-by-start-date?type=travel&license=lpn&state=NE&from=2027-01-01&to=2027-01-15&utm_campaign=license-starts&utm_source=github&utm_medium=lpn-jobs-list) · 2 contracts
+
+One schedule from these dates
+
+- [1 LPN contract starting Jan 4, 2027 at 36 hours a week](https://nursingjobs.now/nursing-jobs-by-start-date?type=travel&license=lpn&from=2027-01-04&hours=36&state=NE&utm_campaign=travel-hours&utm_source=github&utm_medium=lpn-jobs-list#results)
 
 By city: [Omaha](../cities/omaha-ne.md) (13), [Lincoln](../cities/lincoln-ne.md) (7), [Bloomfield](../cities/bloomfield-ne.md) (6)
 

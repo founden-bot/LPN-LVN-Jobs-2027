@@ -1,6 +1,6 @@
 ---
 title: "LPN and LVN Jobs in North Dakota (2027)"
-description: "151 open LPN and LVN jobs in North Dakota, at Triage Staffing, Sanford Health, Clear Choice Resources and others, with the pay each posting states. Updated every day."
+description: "151 open LPN and LVN jobs in North Dakota, at Clear Choice Resources, Prime Time Healthcare, Sanford Health and others, with the pay each posting states. Updated every day."
 ---
 
 # LPN and LVN Jobs in North Dakota (2027)
@@ -16,6 +16,10 @@ Jobs whose page takes you straight to the application come first, then the newes
 Choose a first day of work. Confirm the onboarding deadline with the agency.
 
 - [Jan 1 to Jan 15, 2027](https://nursingjobs.now/nursing-jobs-by-start-date?type=travel&license=lpn&state=ND&from=2027-01-01&to=2027-01-15&utm_campaign=license-starts&utm_source=github&utm_medium=lpn-jobs-list) · 4 contracts
+
+One schedule from these dates
+
+- [4 LPN contracts starting Jan 11, 2027 at 36 hours a week](https://nursingjobs.now/nursing-jobs-by-start-date?type=travel&license=lpn&from=2027-01-11&hours=36&state=ND&utm_campaign=travel-hours&utm_source=github&utm_medium=lpn-jobs-list#results) · Median package $1,508/week across 4 distinct rates
 
 By city: [Lakota](../cities/lakota-nd.md) (11), [Larimore](../cities/larimore-nd.md) (11), [Fargo](../cities/fargo-nd.md) (6), [Bismarck](../cities/bismarck-nd.md) (5)
 

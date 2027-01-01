@@ -17,6 +17,10 @@ Choose a first day of work. Confirm the onboarding deadline with the agency.
 
 - [Jan 1 to Jan 15, 2027](https://nursingjobs.now/nursing-jobs-by-start-date?type=travel&license=lpn&state=AK&from=2027-01-01&to=2027-01-15&utm_campaign=license-starts&utm_source=github&utm_medium=lpn-jobs-list) · 1 contract
 
+One schedule from these dates
+
+- [1 LPN contract starting Jan 11, 2027 at 40 hours a week](https://nursingjobs.now/nursing-jobs-by-start-date?type=travel&license=lpn&from=2027-01-11&hours=40&state=AK&utm_campaign=travel-hours&utm_source=github&utm_medium=lpn-jobs-list#results)
+
 By city: [Bethel](../cities/bethel-ak.md) (14), [Soldotna](../cities/soldotna-ak.md) (9), [Anchorage](../cities/anchorage-ak.md) (6), [Fairbanks](../cities/fairbanks-ak.md) (5), [Seward](../cities/seward-ak.md) (5)
 
 Every open job by city area, with pay and employers: [Anchorage, AK](https://nursingjobs.now/occupations/licensed-practical-nurse/in/anchorage-ak?utm_source=github&utm_medium=lpn-jobs-list) (7).

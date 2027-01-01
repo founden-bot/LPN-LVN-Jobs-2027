@@ -1,6 +1,6 @@
 ---
 title: "LPN and LVN Jobs in Virginia (2027)"
-description: "450 open LPN and LVN jobs in Virginia, at Maxim Healthcare Services, Health Advocates Network, Cell Staff and others, with the pay each posting states. Updated every day."
+description: "450 open LPN and LVN jobs in Virginia, at Maxim Healthcare Services, Cell Staff, Health Advocates Network and others, with the pay each posting states. Updated every day."
 ---
 
 # LPN and LVN Jobs in Virginia (2027)
@@ -17,6 +17,10 @@ Choose a first day of work. Confirm the onboarding deadline with the agency.
 
 - [Jan 1 to Jan 15, 2027](https://nursingjobs.now/nursing-jobs-by-start-date?type=travel&license=lpn&state=VA&from=2027-01-01&to=2027-01-15&utm_campaign=license-starts&utm_source=github&utm_medium=lpn-jobs-list) · 2 contracts
 - [Jan 16 to Jan 31, 2027](https://nursingjobs.now/nursing-jobs-by-start-date?type=travel&license=lpn&state=VA&from=2027-01-16&to=2027-01-31&utm_campaign=license-starts&utm_source=github&utm_medium=lpn-jobs-list) · 4 contracts
+
+One schedule from these dates
+
+- [3 LPN contracts starting Jan 18, 2027 at 36 hours a week](https://nursingjobs.now/nursing-jobs-by-start-date?type=travel&license=lpn&from=2027-01-18&hours=36&state=VA&utm_campaign=travel-hours&utm_source=github&utm_medium=lpn-jobs-list#results) · Median package $1,352/week across 3 distinct rates
 
 Every open job by city area, with pay and employers: [Virginia Beach, VA](https://nursingjobs.now/occupations/licensed-practical-nurse/in/virginia-beach-va?utm_source=github&utm_medium=lpn-jobs-list) (154), [Washington, DC](https://nursingjobs.now/occupations/licensed-practical-nurse/in/washington-dc?utm_source=github&utm_medium=lpn-jobs-list) (130), [Richmond, VA](https://nursingjobs.now/occupations/licensed-practical-nurse/in/richmond-va?utm_source=github&utm_medium=lpn-jobs-list) (75), [Roanoke, VA](https://nursingjobs.now/occupations/licensed-practical-nurse/in/roanoke-va?utm_source=github&utm_medium=lpn-jobs-list) (33), [Kingsport, TN](https://nursingjobs.now/occupations/licensed-practical-nurse/in/kingsport-tn?utm_source=github&utm_medium=lpn-jobs-list) (31), [Lynchburg, VA](https://nursingjobs.now/occupations/licensed-practical-nurse/in/lynchburg-va?utm_source=github&utm_medium=lpn-jobs-list) (17), [Harrisonburg, VA](https://nursingjobs.now/occupations/licensed-practical-nurse/in/harrisonburg-va?utm_source=github&utm_medium=lpn-jobs-list) (13), [Charlottesville, VA](https://nursingjobs.now/occupations/licensed-practical-nurse/in/charlottesville-va?utm_source=github&utm_medium=lpn-jobs-list) (11), [Winchester, VA](https://nursingjobs.now/occupations/licensed-practical-nurse/in/winchester-va?utm_source=github&utm_medium=lpn-jobs-list) (11), [Staunton, VA](https://nursingjobs.now/occupations/licensed-practical-nurse/in/staunton-va?utm_source=github&utm_medium=lpn-jobs-list) (7), [Blacksburg, VA](https://nursingjobs.now/occupations/licensed-practical-nurse/in/blacksburg-va?utm_source=github&utm_medium=lpn-jobs-list) (6).
 

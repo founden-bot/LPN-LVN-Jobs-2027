@@ -1,6 +1,6 @@
 ---
 title: "LPN and LVN Jobs in Missouri (2027)"
-description: "505 open LPN and LVN jobs in Missouri, at Mercy, Maxim Healthcare Services, StoneBridge Senior Living and others, with the pay each posting states. Updated every day."
+description: "505 open LPN and LVN jobs in Missouri, at Mercy, Maxim Healthcare Services, Life Care Centers of America and others, with the pay each posting states. Updated every day."
 ---
 
 # LPN and LVN Jobs in Missouri (2027)
@@ -16,6 +16,10 @@ Jobs whose page takes you straight to the application come first, then the newes
 Choose a first day of work. Confirm the onboarding deadline with the agency.
 
 - [Jan 1 to Jan 15, 2027](https://nursingjobs.now/nursing-jobs-by-start-date?type=travel&license=lpn&state=MO&from=2027-01-01&to=2027-01-15&utm_campaign=license-starts&utm_source=github&utm_medium=lpn-jobs-list) · 3 contracts
+
+One schedule from these dates
+
+- [2 LPN contracts starting Jan 4, 2027 at 36 hours a week](https://nursingjobs.now/nursing-jobs-by-start-date?type=travel&license=lpn&from=2027-01-04&hours=36&state=MO&utm_campaign=travel-hours&utm_source=github&utm_medium=lpn-jobs-list#results)
 
 By city: [Springfield](../cities/springfield-mo.md) (18), [St. Louis](../cities/st-louis-mo.md) (18), [Cape Girardeau](../cities/cape-girardeau-mo.md) (5)
 

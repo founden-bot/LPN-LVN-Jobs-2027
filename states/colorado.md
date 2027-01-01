@@ -1,6 +1,6 @@
 ---
 title: "LPN and LVN Jobs in Colorado (2027)"
-description: "204 open LPN and LVN jobs in Colorado, at Maxim Healthcare Services, Nursa, Life Care Centers of America and others, with the pay each posting states. Updated every day."
+description: "204 open LPN and LVN jobs in Colorado, at Life Care Centers of America, Maxim Healthcare Services, Nursa and others, with the pay each posting states. Updated every day."
 ---
 
 # LPN and LVN Jobs in Colorado (2027)

@@ -1,6 +1,6 @@
 ---
 title: "LPN and LVN Jobs in North Carolina (2027)"
-description: "566 open LPN and LVN jobs in North Carolina, at Maxim Healthcare Services, Supplemental Health Care, Concentric Healthcare Solutions and others, with the pay each posting states. Updated every day."
+description: "566 open LPN and LVN jobs in North Carolina, at Maxim Healthcare Services, BAYADA Home Health Care, Cell Staff and others, with the pay each posting states. Updated every day."
 ---
 
 # LPN and LVN Jobs in North Carolina (2027)

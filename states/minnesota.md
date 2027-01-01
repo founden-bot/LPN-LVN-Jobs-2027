@@ -18,6 +18,10 @@ Choose a first day of work. Confirm the onboarding deadline with the agency.
 - [Jan 1 to Jan 15, 2027](https://nursingjobs.now/nursing-jobs-by-start-date?type=travel&license=lpn&state=MN&from=2027-01-01&to=2027-01-15&utm_campaign=license-starts&utm_source=github&utm_medium=lpn-jobs-list) · 3 contracts
 - [Jan 16 to Jan 31, 2027](https://nursingjobs.now/nursing-jobs-by-start-date?type=travel&license=lpn&state=MN&from=2027-01-16&to=2027-01-31&utm_campaign=license-starts&utm_source=github&utm_medium=lpn-jobs-list) · 1 contract
 
+One schedule from these dates
+
+- [2 LPN contracts starting Jan 4, 2027 at 40 hours a week](https://nursingjobs.now/nursing-jobs-by-start-date?type=travel&license=lpn&from=2027-01-04&hours=40&state=MN&utm_campaign=travel-hours&utm_source=github&utm_medium=lpn-jobs-list#results)
+
 By city: [Minneapolis](../cities/minneapolis-mn.md) (7), [Brainerd](../cities/brainerd-mn.md) (5)
 
 Every open job by city area, with pay and employers: [Minneapolis-St. Paul, MN](https://nursingjobs.now/occupations/licensed-practical-nurse/in/minneapolis-st-paul-mn?utm_source=github&utm_medium=lpn-jobs-list) (180), [Sioux Falls, SD](https://nursingjobs.now/occupations/licensed-practical-nurse/in/sioux-falls-sd?utm_source=github&utm_medium=lpn-jobs-list) (93), [Fargo, ND](https://nursingjobs.now/occupations/licensed-practical-nurse/in/fargo-nd?utm_source=github&utm_medium=lpn-jobs-list) (58), [Rochester, MN](https://nursingjobs.now/occupations/licensed-practical-nurse/in/rochester-mn?utm_source=github&utm_medium=lpn-jobs-list) (36), [Duluth, MN](https://nursingjobs.now/occupations/licensed-practical-nurse/in/duluth-mn?utm_source=github&utm_medium=lpn-jobs-list) (29), [Grand Forks, ND](https://nursingjobs.now/occupations/licensed-practical-nurse/in/grand-forks-nd?utm_source=github&utm_medium=lpn-jobs-list) (29), [St. Cloud, MN](https://nursingjobs.now/occupations/licensed-practical-nurse/in/st-cloud-mn?utm_source=github&utm_medium=lpn-jobs-list) (22).

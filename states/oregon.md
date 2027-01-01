@@ -1,6 +1,6 @@
 ---
 title: "LPN and LVN Jobs in Oregon (2027)"
-description: "159 open LPN and LVN jobs in Oregon, at Cascadia Healthcare, Nursa, UnitedHealth Group and others, with the pay each posting states. Updated every day."
+description: "159 open LPN and LVN jobs in Oregon, at Cascadia Healthcare, Kaiser Permanente, Nursa and others, with the pay each posting states. Updated every day."
 ---
 
 # LPN and LVN Jobs in Oregon (2027)
@@ -16,6 +16,10 @@ Jobs whose page takes you straight to the application come first, then the newes
 Choose a first day of work. Confirm the onboarding deadline with the agency.
 
 - [Jan 16 to Jan 31, 2027](https://nursingjobs.now/nursing-jobs-by-start-date?type=travel&license=lpn&state=OR&from=2027-01-16&to=2027-01-31&utm_campaign=license-starts&utm_source=github&utm_medium=lpn-jobs-list) · 1 contract
+
+One schedule from these dates
+
+- [1 LPN contract starting Jan 18, 2027 at 36 hours a week](https://nursingjobs.now/nursing-jobs-by-start-date?type=travel&license=lpn&from=2027-01-18&hours=36&state=OR&utm_campaign=travel-hours&utm_source=github&utm_medium=lpn-jobs-list#results)
 
 By city: [Salem](../cities/salem-or.md) (11), [Portland](../cities/portland-or.md) (8)
 

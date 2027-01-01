@@ -1,6 +1,6 @@
 ---
 title: "LPN and LVN Jobs in Massachusetts (2027)"
-description: "317 open LPN and LVN jobs in Massachusetts, at Maxim Healthcare Services, Concentric Healthcare Solutions, Life Care Centers of America and others, with the pay each posting states. Updated every day."
+description: "317 open LPN and LVN jobs in Massachusetts, at Maxim Healthcare Services, BAYADA Home Health Care, Concentric Healthcare Solutions and others, with the pay each posting states. Updated every day."
 ---
 
 # LPN and LVN Jobs in Massachusetts (2027)
@@ -17,6 +17,10 @@ Choose a first day of work. Confirm the onboarding deadline with the agency.
 
 - [Jan 1 to Jan 15, 2027](https://nursingjobs.now/nursing-jobs-by-start-date?type=travel&license=lpn&state=MA&from=2027-01-01&to=2027-01-15&utm_campaign=license-starts&utm_source=github&utm_medium=lpn-jobs-list) · 2 contracts
 - [Jan 16 to Jan 31, 2027](https://nursingjobs.now/nursing-jobs-by-start-date?type=travel&license=lpn&state=MA&from=2027-01-16&to=2027-01-31&utm_campaign=license-starts&utm_source=github&utm_medium=lpn-jobs-list) · 2 contracts
+
+One schedule from these dates
+
+- [2 LPN contracts starting Jan 4, 2027 at 40 hours a week](https://nursingjobs.now/nursing-jobs-by-start-date?type=travel&license=lpn&from=2027-01-04&hours=40&state=MA&utm_campaign=travel-hours&utm_source=github&utm_medium=lpn-jobs-list#results)
 
 Every open job by city area, with pay and employers: [Boston, MA](https://nursingjobs.now/occupations/licensed-practical-nurse/in/boston-ma?utm_source=github&utm_medium=lpn-jobs-list) (185), [Worcester, MA](https://nursingjobs.now/occupations/licensed-practical-nurse/in/worcester-ma?utm_source=github&utm_medium=lpn-jobs-list) (70), [Providence, RI](https://nursingjobs.now/occupations/licensed-practical-nurse/in/providence-ri?utm_source=github&utm_medium=lpn-jobs-list) (66), [Springfield, MA](https://nursingjobs.now/occupations/licensed-practical-nurse/in/springfield-ma?utm_source=github&utm_medium=lpn-jobs-list) (23), [Amherst Town, MA](https://nursingjobs.now/occupations/licensed-practical-nurse/in/amherst-town-ma?utm_source=github&utm_medium=lpn-jobs-list) (10).
 

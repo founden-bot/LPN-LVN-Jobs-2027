@@ -1,6 +1,6 @@
 ---
 title: "LPN and LVN Jobs in Vermont (2027)"
-description: "61 open LPN and LVN jobs in Vermont, at Central Vermont Medical Center, Benchmark Senior Living, Triage Staffing and others, with the pay each posting states. Updated every day."
+description: "61 open LPN and LVN jobs in Vermont, at Benchmark Senior Living, Brattleboro Retreat, Cell Staff and others, with the pay each posting states. Updated every day."
 ---
 
 # LPN and LVN Jobs in Vermont (2027)
@@ -16,6 +16,10 @@ Jobs whose page takes you straight to the application come first, then the newes
 Choose a first day of work. Confirm the onboarding deadline with the agency.
 
 - [Jan 16 to Jan 31, 2027](https://nursingjobs.now/nursing-jobs-by-start-date?type=travel&license=lpn&state=VT&from=2027-01-16&to=2027-01-31&utm_campaign=license-starts&utm_source=github&utm_medium=lpn-jobs-list) · 1 contract
+
+One schedule from these dates
+
+- [1 LPN contract starting Jan 18, 2027 at 40 hours a week](https://nursingjobs.now/nursing-jobs-by-start-date?type=travel&license=lpn&from=2027-01-18&hours=40&state=VT&utm_campaign=travel-hours&utm_source=github&utm_medium=lpn-jobs-list#results)
 
 By city: [Bennington](../cities/bennington-vt.md) (7), [Rutland](../cities/rutland-vt.md) (7), [Brattleboro](../cities/brattleboro-vt.md) (5)
 

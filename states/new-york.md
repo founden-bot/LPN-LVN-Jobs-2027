@@ -1,6 +1,6 @@
 ---
 title: "LPN and LVN Jobs in New York (2027)"
-description: "902 open LPN and LVN jobs in New York, at Maxim Healthcare Services, Oswego Health, ARMStaffing and others, with the pay each posting states. Updated every day."
+description: "902 open LPN and LVN jobs in New York, at Maxim Healthcare Services, ARMStaffing, Oswego Health and others, with the pay each posting states. Updated every day."
 ---
 
 # LPN and LVN Jobs in New York (2027)
@@ -17,6 +17,10 @@ Choose a first day of work. Confirm the onboarding deadline with the agency.
 
 - [Jan 1 to Jan 15, 2027](https://nursingjobs.now/nursing-jobs-by-start-date?type=travel&license=lpn&state=NY&from=2027-01-01&to=2027-01-15&utm_campaign=license-starts&utm_source=github&utm_medium=lpn-jobs-list) · 3 contracts
 - [Jan 16 to Jan 31, 2027](https://nursingjobs.now/nursing-jobs-by-start-date?type=travel&license=lpn&state=NY&from=2027-01-16&to=2027-01-31&utm_campaign=license-starts&utm_source=github&utm_medium=lpn-jobs-list) · 8 contracts
+
+One schedule from these dates
+
+- [2 LPN contracts starting Jan 12, 2027 at 40 hours a week](https://nursingjobs.now/nursing-jobs-by-start-date?type=travel&license=lpn&from=2027-01-12&hours=40&state=NY&utm_campaign=travel-hours&utm_source=github&utm_medium=lpn-jobs-list#results)
 
 By city: [Utica](../cities/utica-ny.md) (11), [Montour Falls](../cities/montour-falls-ny.md) (8), [Penn Yan](../cities/penn-yan-ny.md) (5)
 

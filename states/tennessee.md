@@ -17,6 +17,10 @@ Choose a first day of work. Confirm the onboarding deadline with the agency.
 
 - [Jan 16 to Jan 31, 2027](https://nursingjobs.now/nursing-jobs-by-start-date?type=travel&license=lpn&state=TN&from=2027-01-16&to=2027-01-31&utm_campaign=license-starts&utm_source=github&utm_medium=lpn-jobs-list) · 1 contract
 
+One schedule from these dates
+
+- [1 LPN contract starting Jan 18, 2027 at 48 hours a week](https://nursingjobs.now/nursing-jobs-by-start-date?type=travel&license=lpn&from=2027-01-18&hours=48&state=TN&utm_campaign=travel-hours&utm_source=github&utm_medium=lpn-jobs-list#results)
+
 By city: [Nashville](../cities/nashville-tn.md) (11), [Memphis](../cities/memphis-tn.md) (5)
 
 Every open job by city area, with pay and employers: [Nashville, TN](https://nursingjobs.now/occupations/licensed-practical-nurse/in/nashville-tn?utm_source=github&utm_medium=lpn-jobs-list) (127), [Memphis, TN](https://nursingjobs.now/occupations/licensed-practical-nurse/in/memphis-tn?utm_source=github&utm_medium=lpn-jobs-list) (64), [Knoxville, TN](https://nursingjobs.now/occupations/licensed-practical-nurse/in/knoxville-tn?utm_source=github&utm_medium=lpn-jobs-list) (52), [Chattanooga, TN](https://nursingjobs.now/occupations/licensed-practical-nurse/in/chattanooga-tn?utm_source=github&utm_medium=lpn-jobs-list) (45), [Kingsport, TN](https://nursingjobs.now/occupations/licensed-practical-nurse/in/kingsport-tn?utm_source=github&utm_medium=lpn-jobs-list) (31), [Johnson City, TN](https://nursingjobs.now/occupations/licensed-practical-nurse/in/johnson-city-tn?utm_source=github&utm_medium=lpn-jobs-list) (23), [Clarksville, TN](https://nursingjobs.now/occupations/licensed-practical-nurse/in/clarksville-tn?utm_source=github&utm_medium=lpn-jobs-list) (22), [Jackson, TN](https://nursingjobs.now/occupations/licensed-practical-nurse/in/jackson-tn?utm_source=github&utm_medium=lpn-jobs-list) (16), [Cleveland, TN](https://nursingjobs.now/occupations/licensed-practical-nurse/in/cleveland-tn?utm_source=github&utm_medium=lpn-jobs-list) (11), [Morristown, TN](https://nursingjobs.now/occupations/licensed-practical-nurse/in/morristown-tn?utm_source=github&utm_medium=lpn-jobs-list) (11).

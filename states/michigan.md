@@ -1,6 +1,6 @@
 ---
 title: "LPN and LVN Jobs in Michigan (2027)"
-description: "246 open LPN and LVN jobs in Michigan, at Concentric Healthcare Solutions, AdvisaCare, Maxim Healthcare Services and others, with the pay each posting states. Updated every day."
+description: "246 open LPN and LVN jobs in Michigan, at AdvisaCare, Concentric Healthcare Solutions, Maxim Healthcare Services and others, with the pay each posting states. Updated every day."
 ---
 
 # LPN and LVN Jobs in Michigan (2027)
@@ -16,7 +16,10 @@ Jobs whose page takes you straight to the application come first, then the newes
 Choose a first day of work. Confirm the onboarding deadline with the agency.
 
 - [Jan 1 to Jan 15, 2027](https://nursingjobs.now/nursing-jobs-by-start-date?type=travel&license=lpn&state=MI&from=2027-01-01&to=2027-01-15&utm_campaign=license-starts&utm_source=github&utm_medium=lpn-jobs-list) · 1 contract
-- [Jan 16 to Jan 31, 2027](https://nursingjobs.now/nursing-jobs-by-start-date?type=travel&license=lpn&state=MI&from=2027-01-16&to=2027-01-31&utm_campaign=license-starts&utm_source=github&utm_medium=lpn-jobs-list) · 1 contract
+
+One schedule from these dates
+
+- [1 LPN contract starting Jan 11, 2027 at 36 hours a week](https://nursingjobs.now/nursing-jobs-by-start-date?type=travel&license=lpn&from=2027-01-11&hours=36&state=MI&utm_campaign=travel-hours&utm_source=github&utm_medium=lpn-jobs-list#results)
 
 By city: [Petoskey](../cities/petoskey-mi.md) (11), [Grand Rapids](../cities/grand-rapids-mi.md) (6)
 

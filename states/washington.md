@@ -1,6 +1,6 @@
 ---
 title: "LPN and LVN Jobs in Washington (2027)"
-description: "227 open LPN and LVN jobs in Washington, at Concentric Healthcare Solutions, Maxim Healthcare Services, Nursa and others, with the pay each posting states. Updated every day."
+description: "227 open LPN and LVN jobs in Washington, at Concentric Healthcare Solutions, Life Care Centers of America, Maxim Healthcare Services and others, with the pay each posting states. Updated every day."
 ---
 
 # LPN and LVN Jobs in Washington (2027)
@@ -17,6 +17,10 @@ Choose a first day of work. Confirm the onboarding deadline with the agency.
 
 - [Jan 1 to Jan 15, 2027](https://nursingjobs.now/nursing-jobs-by-start-date?type=travel&license=lpn&state=WA&from=2027-01-01&to=2027-01-15&utm_campaign=license-starts&utm_source=github&utm_medium=lpn-jobs-list) · 3 contracts
 - [Jan 16 to Jan 31, 2027](https://nursingjobs.now/nursing-jobs-by-start-date?type=travel&license=lpn&state=WA&from=2027-01-16&to=2027-01-31&utm_campaign=license-starts&utm_source=github&utm_medium=lpn-jobs-list) · 7 contracts
+
+One schedule from these dates
+
+- [4 LPN contracts starting Jan 18, 2027 at 40 hours a week](https://nursingjobs.now/nursing-jobs-by-start-date?type=travel&license=lpn&from=2027-01-18&hours=40&state=WA&utm_campaign=travel-hours&utm_source=github&utm_medium=lpn-jobs-list#results) · Median package $1,742/week across 4 distinct rates
 
 By city: [Lacey](../cities/lacey-wa.md) (8), [Vancouver](../cities/vancouver-wa.md) (6), [Everett](../cities/everett-wa.md) (5)
 
