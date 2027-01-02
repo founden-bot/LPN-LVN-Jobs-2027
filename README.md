@@ -2,7 +2,7 @@
 
 Open jobs for licensed practical nurses (LPN), called licensed vocational nurses (LVN) in Texas and California: nursing homes, clinics, hospitals, home health and private duty, by state, with the pay each posting states.
 
-**12,896 open LPN and LVN jobs in 50 states. Updated Jan 1, 2027.** This list holds 1,747 of them, 1,066 with the pay in the posting: open your state for its jobs.
+**12,896 open LPN and LVN jobs in 50 states. Updated Jan 1, 2027.** This list holds 1,743 of them, 1,062 with the pay in the posting: open your state for its jobs.
 
 [NursingJobs.Now](https://nursingjobs.now/?utm_source=github&utm_medium=lpn-jobs-list) reads the employers' own job sites every night, and this list follows once a day. A job leaves it when the employer takes it down.
 
@@ -104,7 +104,7 @@ Pay is the middle half of the hourly pay in the state's postings: a quarter pay 
 
 [Oklahoma City, OK](cities/oklahoma-city-ok.md) (21), [Las Vegas, NV](cities/las-vegas-nv.md) (20), [Havre, MT](cities/havre-mt.md) (19), [Hattiesburg, MS](cities/hattiesburg-ms.md) (18), [Sioux Falls, SD](cities/sioux-falls-sd.md) (18), [Claremont, NH](cities/claremont-nh.md) (17), [Louisville, KY](cities/louisville-ky.md) (17), [Springfield, MO](cities/springfield-mo.md) (17), [St. Louis, MO](cities/st-louis-mo.md) (17), [Alexandria, LA](cities/alexandria-la.md) (16), [Asheville, NC](cities/asheville-nc.md) (15), [Bethel, AK](cities/bethel-ak.md) (15), [Albuquerque, NM](cities/albuquerque-nm.md) (13), [Omaha, NE](cities/omaha-ne.md) (13), [Wilkes-Barre, PA](cities/wilkes-barre-pa.md) (13), [Billings, MT](cities/billings-mt.md) (12), [Lakota, ND](cities/lakota-nd.md) (12), [Larimore, ND](cities/larimore-nd.md) (12), [San Antonio, TX](cities/san-antonio-tx.md) (12), [Coleman, TX](cities/coleman-tx.md) (11), [Denver, CO](cities/denver-co.md) (11), [Lacey, WA](cities/lacey-wa.md) (11), [Pasadena, CA](cities/pasadena-ca.md) (11), [Phoenix, AZ](cities/phoenix-az.md) (11), [Rapid City, SD](cities/rapid-city-sd.md) (11), [Salem, OR](cities/salem-or.md) (11), [Atlanta, GA](cities/atlanta-ga.md) (10), [Danville, PA](cities/danville-pa.md) (10), [Enterprise, AL](cities/enterprise-al.md) (10), [Fort Smith, AR](cities/fort-smith-ar.md) (10), [Olathe, KS](cities/olathe-ks.md) (10), [Providence, RI](cities/providence-ri.md) (10), [Scranton, PA](cities/scranton-pa.md) (10), [Bennington, VT](cities/bennington-vt.md) (9), [Camden, ME](cities/camden-me.md) (9), [Clive, IA](cities/clive-ia.md) (9), [Indianapolis, IN](cities/indianapolis-in.md) (9), [Nashville, TN](cities/nashville-tn.md) (9), [Newark, DE](cities/newark-de.md) (9), [Petoskey, MI](cities/petoskey-mi.md) (9), [Duluth, GA](cities/duluth-ga.md) (8), [Florence, AL](cities/florence-al.md) (8), [Greensboro, NC](cities/greensboro-nc.md) (8), [Jacksonville, FL](cities/jacksonville-fl.md) (8), [Lincoln, NE](cities/lincoln-ne.md) (8), [Minneapolis, MN](cities/minneapolis-mn.md) (8), [Overland Park, KS](cities/overland-park-ks.md) (8), [Portland, ME](cities/portland-me.md) (8), [Soldotna, AK](cities/soldotna-ak.md) (8), [Warwick, RI](cities/warwick-ri.md) (8), [Aberdeen, SD](cities/aberdeen-sd.md) (7), [Augusta, GA](cities/augusta-ga.md) (7), [Bloomfield, NE](cities/bloomfield-ne.md) (7), [Boise, ID](cities/boise-id.md) (7), [Columbia, SC](cities/columbia-sc.md) (7), [Dover, DE](cities/dover-de.md) (7), [Elizabethtown, KY](cities/elizabethtown-ky.md) (7), [Fargo, ND](cities/fargo-nd.md) (7), [Fort Wayne, IN](cities/fort-wayne-in.md) (7), [Gillette, WY](cities/gillette-wy.md) (7)
 
-56 more cities have a page: each state's page names its own.
+55 more cities have a page: each state's page names its own.
 
 ## By employer
 
@@ -415,10 +415,10 @@ A few from every state, first the ones whose page takes you straight to the appl
 |---|---|---|---|---|
 | Maxim Healthcare Services | [LPN Homecare](https://nursingjobs.now/jobs/maxim-healthcare-services/lpn-homecare?utm_source=github&utm_medium=lpn-jobs-list) | Kansas City, Liberty and 7 more, MO |  | Dec 31 |
 | Mercy | [Licensed Practical Nurse or Graduate LPN 6B Medical Telemetry](https://nursingjobs.now/jobs/mercy/licensed-practical-nurse-or-graduate-lpn-6b-medical-telemetry?utm_source=github&utm_medium=lpn-jobs-list) | Springfield, MO |  | Dec 30 |
-| Addus HomeCare | [Part Time Home Care Licensed Practical Nurse](https://nursingjobs.now/jobs/addus-homecare/part-time-home-care-licensed-practical-nurse?utm_source=github&utm_medium=lpn-jobs-list) | Farmington, MO | $30-32 per hour | Dec 17 |
 | UnitedHealth Group | [Licensed Practical Nurse / Joplin, MO / Part-Time Benefited](https://nursingjobs.now/jobs/unitedhealth-group/licensed-practical-nurse-joplin-mo-part-time-benefited?utm_source=github&utm_medium=lpn-jobs-list) | Joplin, MO | $22.39 - $33.58 hourly | Dec 4 |
 | Cooperative Home Care | [LPN, Licensed Practical Nurse - Wentzville](https://nursingjobs.now/jobs/cooperative-home-care/lpn-licensed-practical-nurse-wentzville?utm_source=github&utm_medium=lpn-jobs-list) | Wentzville, MO | $32-$35/hr | Dec 31 |
 | BAYADA Home Health Care | [Licensed Practical Nurse, LPN - Homecare](https://nursingjobs.now/jobs/bayada/licensed-practical-nurse-lpn-homecare?utm_source=github&utm_medium=lpn-jobs-list) | Warrensburg, Dora and 14 more, MO |  | Dec 31 |
+| Helia Healthcare | [Licensed Practical Nurse](https://nursingjobs.now/jobs/helia-healthcare/licensed-practical-nurse?utm_source=github&utm_medium=lpn-jobs-list) | St. Louis and Florissant, MO | $26-$44/hr | Dec 31 |
 
 ### Montana
 
@@ -615,8 +615,8 @@ A few from every state, first the ones whose page takes you straight to the appl
 | University Health System - San Antonio | [LVN Clinic Supervisor](https://nursingjobs.now/jobs/university-health-system-san-antonio/lvn-clinic-supervisor?utm_source=github&utm_medium=lpn-jobs-list) | San Antonio, TX | $21-$35.1/hr | Dec 31 |
 | Care Options for Kids | [Pediatric Licensed Vocational Nurse (LVN)](https://nursingjobs.now/jobs/care-options-for-kids/pediatric-licensed-vocational-nurse-lvn?utm_source=github&utm_medium=lpn-jobs-list) | Kerrville, Lufkin and 23 more, TX | $21-$35/hr | Nov 16 |
 | VitalCaring | [Licensed Vocational Nurse (LVN) - Home Health - Webster](https://nursingjobs.now/jobs/vitalcaring/licensed-vocational-nurse-lvn-home-health-webster?utm_source=github&utm_medium=lpn-jobs-list) | Webster, TX |  | Nov 6 |
-| Lifespace Communities | [LVN Memory Care](https://nursingjobs.now/jobs/lifespace-communities/lvn-memory-care?utm_source=github&utm_medium=lpn-jobs-list) | Tyler, TX | $25.24-$34.73+ Hourly | Oct 30 |
 | Ro Health | [LVN - Giles W. Dalby Unit](https://nursingjobs.now/jobs/ro-health/lvn-giles-w-dalby-unit?utm_source=github&utm_medium=lpn-jobs-list) | Midland, TX |  | Jun 2 |
+| LifePoint Health | [Licensed Practical Nurse (LPN - LVN) - Rehabilitation](https://nursingjobs.now/jobs/lifepoint-health/licensed-practical-nurse-lpn-lvn-rehabilitation?utm_source=github&utm_medium=lpn-jobs-list) | Fort Worth and Dallas, TX |  | Dec 31 |
 
 ### Utah
 
@@ -646,10 +646,10 @@ A few from every state, first the ones whose page takes you straight to the appl
 |---|---|---|---|---|
 | Maxim Healthcare Services | [LPN Homecare](https://nursingjobs.now/jobs/maxim-healthcare-services/lpn-homecare?utm_source=github&utm_medium=lpn-jobs-list) | Newport News, Leesburg and 1 more, VA |  | Dec 31 |
 | UnitedHealth Group | [Licensed Practical Nurse](https://nursingjobs.now/jobs/unitedhealth-group/licensed-practical-nurse?utm_source=github&utm_medium=lpn-jobs-list) | Staunton, Roanoke and 1 more, VA |  | Dec 31 |
-| Sevita | [Licensed Practical Nurse](https://nursingjobs.now/jobs/sevita/licensed-practical-nurse?utm_source=github&utm_medium=lpn-jobs-list) | Richmond, VA |  | Dec 23 |
 | Westminster-Canterbury of Lynchburg | [Licensed Practical Nurse (LPN) – Healthcare – Nights](https://nursingjobs.now/jobs/westminster-canterbury-of-lynchburg/licensed-practical-nurse-lpn-healthcare-nights?utm_source=github&utm_medium=lpn-jobs-list) | Lynchburg, VA | $28-$38/hr | Dec 17 |
 | Brookdale Senior Living | [LPN or LVN](https://nursingjobs.now/jobs/brookdale-senior-living/lpn-or-lvn?utm_source=github&utm_medium=lpn-jobs-list) | Staunton, Danville and 2 more, VA |  | Dec 31 |
 | Allegro Senior Living | [Licensed Practical Nurse ( LPN )](https://nursingjobs.now/jobs/allegro-senior-living/licensed-practical-nurse-lpn?utm_source=github&utm_medium=lpn-jobs-list) | Warrenton, Gainesville and 3 more, VA |  | Dec 31 |
+| DaVita | [Licensed Vocational Nurse](https://nursingjobs.now/jobs/davita/licensed-vocational-nurse?utm_source=github&utm_medium=lpn-jobs-list) | Salem, VA |  | Dec 31 |
 
 ### Washington
 
