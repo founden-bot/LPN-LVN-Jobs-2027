@@ -7,7 +7,7 @@ description: "62 open LPN and LVN jobs in Nevada, at Care Options for Kids, Life
 
 Jobs whose page takes you straight to the application come first, then the newest.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 2, 2027.
 
 [New LPN and LVN jobs in Nevada by email, three times a week](https://nursingjobs.now/job-alerts?alert=licensed-practical-nurse%2Frole&state=NV&utm_source=github&utm_medium=lpn-jobs-list) · [All LPN and LVN jobs](../README.md) · [Other states](../README.md#by-state)
 
@@ -15,7 +15,7 @@ By city: [Las Vegas](../cities/las-vegas-nv.md) (20), [Carson City](../cities/ca
 
 Every open job by city area, with pay and employers: [Las Vegas, NV](https://nursingjobs.now/occupations/licensed-practical-nurse/in/las-vegas-nv?utm_source=github&utm_medium=lpn-jobs-list) (34), [Reno, NV](https://nursingjobs.now/occupations/licensed-practical-nurse/in/reno-nv?utm_source=github&utm_medium=lpn-jobs-list) (11), [Carson City, NV](https://nursingjobs.now/occupations/licensed-practical-nurse/in/carson-city-nv?utm_source=github&utm_medium=lpn-jobs-list) (9).
 
-**62 open in Nevada. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $28.50 and $39.66, with $34.00 in the middle. The 40 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/licensed-practical-nurse/nevada?utm_source=github&utm_medium=lpn-jobs-list).
+**62 open in Nevada. Updated Jan 2, 2027.** Half of the hourly pay in these postings is between $28.50 and $39.66, with $34.00 in the middle. The 40 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/licensed-practical-nurse/nevada?utm_source=github&utm_medium=lpn-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|

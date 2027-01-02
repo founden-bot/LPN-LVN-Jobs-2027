@@ -1,13 +1,13 @@
 ---
 title: "LPN and LVN Jobs in Tennessee (2027)"
-description: "381 open LPN and LVN jobs in Tennessee, at Maxim Healthcare Services, UnitedHealth Group, Life Care Centers of America and others, with the pay each posting states. Updated every day."
+description: "380 open LPN and LVN jobs in Tennessee, at Maxim Healthcare Services, UnitedHealth Group, Life Care Centers of America and others, with the pay each posting states. Updated every day."
 ---
 
 # LPN and LVN Jobs in Tennessee (2027)
 
 Jobs whose page takes you straight to the application come first, then the newest.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 2, 2027.
 
 [New LPN and LVN jobs in Tennessee by email, three times a week](https://nursingjobs.now/job-alerts?alert=licensed-practical-nurse%2Frole&state=TN&utm_source=github&utm_medium=lpn-jobs-list) · [All LPN and LVN jobs](../README.md) · [Other states](../README.md#by-state)
 
@@ -23,9 +23,9 @@ One schedule from these dates
 
 By city: [Nashville](../cities/nashville-tn.md) (9), [Jackson](../cities/jackson-tn.md) (5)
 
-Every open job by city area, with pay and employers: [Nashville, TN](https://nursingjobs.now/occupations/licensed-practical-nurse/in/nashville-tn?utm_source=github&utm_medium=lpn-jobs-list) (126), [Memphis, TN](https://nursingjobs.now/occupations/licensed-practical-nurse/in/memphis-tn?utm_source=github&utm_medium=lpn-jobs-list) (64), [Knoxville, TN](https://nursingjobs.now/occupations/licensed-practical-nurse/in/knoxville-tn?utm_source=github&utm_medium=lpn-jobs-list) (52), [Chattanooga, TN](https://nursingjobs.now/occupations/licensed-practical-nurse/in/chattanooga-tn?utm_source=github&utm_medium=lpn-jobs-list) (45), [Kingsport, TN](https://nursingjobs.now/occupations/licensed-practical-nurse/in/kingsport-tn?utm_source=github&utm_medium=lpn-jobs-list) (31), [Johnson City, TN](https://nursingjobs.now/occupations/licensed-practical-nurse/in/johnson-city-tn?utm_source=github&utm_medium=lpn-jobs-list) (29), [Clarksville, TN](https://nursingjobs.now/occupations/licensed-practical-nurse/in/clarksville-tn?utm_source=github&utm_medium=lpn-jobs-list) (21), [Jackson, TN](https://nursingjobs.now/occupations/licensed-practical-nurse/in/jackson-tn?utm_source=github&utm_medium=lpn-jobs-list) (17), [Morristown, TN](https://nursingjobs.now/occupations/licensed-practical-nurse/in/morristown-tn?utm_source=github&utm_medium=lpn-jobs-list) (11), [Cleveland, TN](https://nursingjobs.now/occupations/licensed-practical-nurse/in/cleveland-tn?utm_source=github&utm_medium=lpn-jobs-list) (10).
+Every open job by city area, with pay and employers: [Nashville, TN](https://nursingjobs.now/occupations/licensed-practical-nurse/in/nashville-tn?utm_source=github&utm_medium=lpn-jobs-list) (125), [Memphis, TN](https://nursingjobs.now/occupations/licensed-practical-nurse/in/memphis-tn?utm_source=github&utm_medium=lpn-jobs-list) (64), [Knoxville, TN](https://nursingjobs.now/occupations/licensed-practical-nurse/in/knoxville-tn?utm_source=github&utm_medium=lpn-jobs-list) (52), [Chattanooga, TN](https://nursingjobs.now/occupations/licensed-practical-nurse/in/chattanooga-tn?utm_source=github&utm_medium=lpn-jobs-list) (45), [Kingsport, TN](https://nursingjobs.now/occupations/licensed-practical-nurse/in/kingsport-tn?utm_source=github&utm_medium=lpn-jobs-list) (31), [Johnson City, TN](https://nursingjobs.now/occupations/licensed-practical-nurse/in/johnson-city-tn?utm_source=github&utm_medium=lpn-jobs-list) (29), [Clarksville, TN](https://nursingjobs.now/occupations/licensed-practical-nurse/in/clarksville-tn?utm_source=github&utm_medium=lpn-jobs-list) (21), [Jackson, TN](https://nursingjobs.now/occupations/licensed-practical-nurse/in/jackson-tn?utm_source=github&utm_medium=lpn-jobs-list) (17), [Morristown, TN](https://nursingjobs.now/occupations/licensed-practical-nurse/in/morristown-tn?utm_source=github&utm_medium=lpn-jobs-list) (11), [Cleveland, TN](https://nursingjobs.now/occupations/licensed-practical-nurse/in/cleveland-tn?utm_source=github&utm_medium=lpn-jobs-list) (10).
 
-**381 open in Tennessee. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $27.25 and $33.00, with $29.00 in the middle. The 60 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/licensed-practical-nurse/tennessee?utm_source=github&utm_medium=lpn-jobs-list).
+**380 open in Tennessee. Updated Jan 2, 2027.** Half of the hourly pay in these postings is between $27.50 and $33.00, with $29.25 in the middle. The 61 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/licensed-practical-nurse/tennessee?utm_source=github&utm_medium=lpn-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -40,6 +40,7 @@ Every open job by city area, with pay and employers: [Nashville, TN](https://nur
 | Sevita | [Licensed Practical Nurse](https://nursingjobs.now/jobs/sevita/licensed-practical-nurse?utm_source=github&utm_medium=lpn-jobs-list) | Nashville, Memphis and 4 more, TN |  | Dec 23 |
 | Maxim Healthcare Services | [LPN - Homecare - 1.1](https://nursingjobs.now/jobs/maxim-healthcare-services/lpn-homecare-1-1?utm_source=github&utm_medium=lpn-jobs-list) | Bluff City, TN | $26-$42/hr | Dec 23 |
 | Maxim Healthcare Services | [LPN Homecare - Dayshift](https://nursingjobs.now/jobs/maxim-healthcare-services/lpn-homecare-dayshift?utm_source=github&utm_medium=lpn-jobs-list) | Madisonville, TN | $25-$30/hr | Dec 23 |
+| Baptist Memorial Health Care | [LPN](https://nursingjobs.now/jobs/baptist-memorial-health-care/lpn?utm_source=github&utm_medium=lpn-jobs-list) | Huntingdon and Germantown, TN |  | Dec 22 |
 | UnitedHealth Group | [Full-Time LPN Lebanon, TN](https://nursingjobs.now/jobs/unitedhealth-group/full-time-lpn-lebanon-tn?utm_source=github&utm_medium=lpn-jobs-list) | Lebanon, TN | $23.63 - $35.45 hourly | Dec 21 |
 | UnitedHealth Group | [LPN Licensed Practical Nurse Home Health Part Time](https://nursingjobs.now/jobs/unitedhealth-group/lpn-licensed-practical-nurse-home-health-part-time?utm_source=github&utm_medium=lpn-jobs-list) | Jefferson City, TN | $ 22.39 - $ 33.58 hourly | Dec 21 |
 | Maxim Healthcare Services | [LPN Private Duty Nursing](https://nursingjobs.now/jobs/maxim-healthcare-services/lpn-private-duty-nursing?utm_source=github&utm_medium=lpn-jobs-list) | Mountain City, Sneedville and 1 more, TN | $24-$38/hr | Dec 19 |
@@ -53,7 +54,8 @@ Every open job by city area, with pay and employers: [Nashville, TN](https://nur
 | Maxim Healthcare Services | [LPN (Novice Nurse) / 1.1](https://nursingjobs.now/jobs/maxim-healthcare-services/lpn-novice-nurse-1-1?utm_source=github&utm_medium=lpn-jobs-list) | Bristol, TN | $24 - $28 / per hour | Dec 10 |
 | Maxim Healthcare Services | [LPN (Novice Nurse) / 1.1 PDN](https://nursingjobs.now/jobs/maxim-healthcare-services/lpn-novice-nurse-1-1-pdn?utm_source=github&utm_medium=lpn-jobs-list) | Kingsport, TN | $24 - $28 / per hour | Dec 10 |
 | Maxim Healthcare Services | [Trach Homecare LPN/RN](https://nursingjobs.now/jobs/maxim-healthcare-services/trach-homecare-lpn-rn?utm_source=github&utm_medium=lpn-jobs-list) | Maryville, TN | $28 - $32 / per hour | Dec 9 |
-| Health Advocates Network | [LPN - LTC](https://nursingjobs.now/jobs/health-advocates-network/lpn-ltc?utm_source=github&utm_medium=lpn-jobs-list) | Rockwood, Spring City and 7 more, TN |  | Jan 1 |
+| TotalMed | [Travel LPN - Acute Care](https://nursingjobs.now/jobs/totalmed/travel-lpn-acute-care?utm_source=github&utm_medium=lpn-jobs-list) | Nashville, TN |  | Jan 2 |
+| Health Advocates Network | [LPN - LTC](https://nursingjobs.now/jobs/health-advocates-network/lpn-ltc?utm_source=github&utm_medium=lpn-jobs-list) | Rockwood, Cleveland and 7 more, TN |  | Jan 2 |
 | Brookdale Senior Living | [LPN](https://nursingjobs.now/jobs/brookdale-senior-living/lpn?utm_source=github&utm_medium=lpn-jobs-list) | Jackson, TN |  | Dec 31 |
 | Easter Seals TN | [FT LPN - Night Shift](https://nursingjobs.now/jobs/easter-seals-tn/ft-lpn-night-shift?utm_source=github&utm_medium=lpn-jobs-list) | Humbolt, TN | $23-$25/hr | Dec 31 |
 | Easter Seals TN | [Part Time LPN Franklin](https://nursingjobs.now/jobs/easter-seals-tn/part-time-lpn-franklin?utm_source=github&utm_medium=lpn-jobs-list) | Franklin, TN | $23-$25/hr | Dec 31 |
@@ -75,7 +77,6 @@ Every open job by city area, with pay and employers: [Nashville, TN](https://nur
 | LifePoint Health | [Licensed Practical Nurse (LPN) Medical-Surgical (Med Surg) PRN](https://nursingjobs.now/jobs/lifepoint-health/licensed-practical-nurse-lpn-medical-surgical-med-surg-prn?utm_source=github&utm_medium=lpn-jobs-list) | Winchester and Pulaski, TN |  | Dec 30 |
 | VitalCore Health Strategies | [Licensed Practical Nurse (LPN)](https://nursingjobs.now/jobs/vitalcore-health-strategies/licensed-practical-nurse-lpn?utm_source=github&utm_medium=lpn-jobs-list) | Nashville, TN |  | Dec 30 |
 | Interim HealthCare of East Tennessee | [Licensed Practical Nurse (LPN) - Private Duty - Day Shift](https://nursingjobs.now/jobs/interim-healthcare-of-east-tennessee/licensed-practical-nurse-lpn-private-duty-day-shift?utm_source=github&utm_medium=lpn-jobs-list) | Church Hill, Wartburg and 2 more, TN |  | Dec 30 |
-| TotalMed | [Travel LPN - Acute Care](https://nursingjobs.now/jobs/totalmed/travel-lpn-acute-care?utm_source=github&utm_medium=lpn-jobs-list) | Nashville, TN |  | Dec 30 |
 | DaVita | [Licensed Practical Nurse](https://nursingjobs.now/jobs/davita/licensed-practical-nurse?utm_source=github&utm_medium=lpn-jobs-list) | Memphis, Jackson and 8 more, TN |  | Dec 30 |
 | Humana | [Home Health Licensed Practical Nurse](https://nursingjobs.now/jobs/humana/home-health-licensed-practical-nurse?utm_source=github&utm_medium=lpn-jobs-list) | Chattanooga, TN | $47,700-$87,600/yr | Dec 30 |
 | Methodist Le Bonheur Healthcare | [LPN Med/Surg FT Days](https://nursingjobs.now/jobs/methodist-le-bonheur-healthcare/lpn-med-surg-ft-days?utm_source=github&utm_medium=lpn-jobs-list) | Memphis, TN |  | Dec 30 |

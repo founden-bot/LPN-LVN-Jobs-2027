@@ -5,9 +5,9 @@ description: "Open LPN and LVN jobs at LifePoint Health, with the pay each posti
 
 # LifePoint Health: LPN and LVN jobs (2027)
 
-**15 open LPN and LVN jobs at LifePoint Health, from its own job site. Updated Jan 1, 2027.** [LifePoint Health on NursingJobs.Now](https://nursingjobs.now/employers/lifepoint-health?utm_source=github&utm_medium=lpn-jobs-list) has all of its jobs.
+**14 open LPN and LVN jobs at LifePoint Health, from its own job site. Updated Jan 2, 2027.** [LifePoint Health on NursingJobs.Now](https://nursingjobs.now/employers/lifepoint-health?utm_source=github&utm_medium=lpn-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 2, 2027.
 
 [All LPN and LVN jobs](../README.md)
 
@@ -24,7 +24,6 @@ description: "Open LPN and LVN jobs at LifePoint Health, with the pay each posti
 | [Licensed Practical Nurse (LPN)/Licensed Vocational Nurse (LVN) - Rehabilitation](https://nursingjobs.now/jobs/lifepoint-health/licensed-practical-nurse-lpn-licensed-vocational-nurse-lvn-rehabilitation?utm_source=github&utm_medium=lpn-jobs-list) | Billings, MT |  | Dec 29 |
 | [Medical Surgical (LPN/LVN)](https://nursingjobs.now/jobs/lifepoint-health/medical-surgical-lpn-lvn?utm_source=github&utm_medium=lpn-jobs-list) | Beckley, WV |  | Dec 28 |
 | [Licensed Practical Nurse (LPN) – Vascular](https://nursingjobs.now/jobs/lifepoint-health/licensed-practical-nurse-lpn-vascular?utm_source=github&utm_medium=lpn-jobs-list) | Florence, AL |  | Dec 24 |
-| [Licensed Practical Nurse (LPN) - Acute Care](https://nursingjobs.now/jobs/lifepoint-health/licensed-practical-nurse-lpn-acute-care?utm_source=github&utm_medium=lpn-jobs-list) | Florence, AL |  | Dec 23 |
 | [Licensed Practical Nurse (LPN) Behavioral Health](https://nursingjobs.now/jobs/lifepoint-health/licensed-practical-nurse-lpn-behavioral-health?utm_source=github&utm_medium=lpn-jobs-list) | Russellville, AR |  | Dec 23 |
 | [Licensed Practical Nurse(LPN/LVN)Licensed Vocational Nurse](https://nursingjobs.now/jobs/lifepoint-health/licensed-practical-nurse-lpn-lvn-licensed-vocational-nurse?utm_source=github&utm_medium=lpn-jobs-list) | Price, UT |  | Dec 10 |
 | [Licensed Practical Nurse LPN/LVN Licensed Vocational Nurse, Clinic](https://nursingjobs.now/jobs/lifepoint-health/licensed-practical-nurse-lpn-lvn-licensed-vocational-nurse-clinic?utm_source=github&utm_medium=lpn-jobs-list) | Price, UT |  | Sep 2 |

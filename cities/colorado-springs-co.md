@@ -5,9 +5,9 @@ description: "6 open LPN and LVN jobs in Colorado Springs, Colorado, with the pa
 
 # LPN and LVN Jobs in Colorado Springs, CO (2027)
 
-**6 open LPN and LVN jobs in Colorado Springs, CO, are on this list. Updated Jan 1, 2027.** It holds some of each state's jobs: [all 24 LPN and LVN jobs in the Colorado Springs, CO area](https://nursingjobs.now/occupations/licensed-practical-nurse/in/colorado-springs-co?utm_source=github&utm_medium=lpn-jobs-list).
+**6 open LPN and LVN jobs in Colorado Springs, CO, are on this list. Updated Jan 2, 2027.** It holds some of each state's jobs: [all 24 LPN and LVN jobs in the Colorado Springs, CO area](https://nursingjobs.now/occupations/licensed-practical-nurse/in/colorado-springs-co?utm_source=github&utm_medium=lpn-jobs-list).
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 2, 2027.
 
 [This list in Colorado](../states/colorado.md) · [New ones by email, three times a week](https://nursingjobs.now/job-alerts?alert=licensed-practical-nurse%2Frole&state=CO&utm_source=github&utm_medium=lpn-jobs-list) · [All LPN and LVN jobs](../README.md)
 

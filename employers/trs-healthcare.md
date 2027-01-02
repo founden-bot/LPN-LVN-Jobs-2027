@@ -5,9 +5,9 @@ description: "Open LPN and LVN jobs at TRS Healthcare, with the pay each posting
 
 # TRS Healthcare: LPN and LVN jobs (2027)
 
-**13 open LPN and LVN jobs at TRS Healthcare, from its own job site. Updated Jan 1, 2027.** [TRS Healthcare on NursingJobs.Now](https://nursingjobs.now/employers/trs-healthcare?utm_source=github&utm_medium=lpn-jobs-list) has all of its jobs.
+**12 open LPN and LVN jobs at TRS Healthcare, from its own job site. Updated Jan 2, 2027.** [TRS Healthcare on NursingJobs.Now](https://nursingjobs.now/employers/trs-healthcare?utm_source=github&utm_medium=lpn-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 2, 2027.
 
 [All LPN and LVN jobs](../README.md)
 
@@ -22,7 +22,6 @@ description: "Open LPN and LVN jobs at TRS Healthcare, with the pay each posting
 | [Travel Licensed Practical/Vocational Nurse - Medical Surgical - Elk City, OK](https://nursingjobs.now/jobs/trs-healthcare/travel-licensed-practical-vocational-nurse-medical-surgical-elk-city-ok?utm_source=github&utm_medium=lpn-jobs-list) | Elk City, OK | $1509.12/wk | Dec 30 |
 | [Travel Licensed Practical/Vocational Nurse - LTC/SNF/Rehab - Aberdeen, SD](https://nursingjobs.now/jobs/trs-healthcare/travel-licensed-practical-vocational-nurse-ltc-snf-rehab-aberdeen-sd?utm_source=github&utm_medium=lpn-jobs-list) | Aberdeen, SD | $1656.72/wk | Dec 29 |
 | [Travel Licensed Practical/Vocational Nurse - Wound Care - Decatur, IL](https://nursingjobs.now/jobs/trs-healthcare/travel-licensed-practical-vocational-nurse-wound-care-decatur-il?utm_source=github&utm_medium=lpn-jobs-list) | Decatur, IL | $2376.3/wk | Dec 29 |
-| [Travel Licensed Practical/Vocational Nurse - Clinic - Dermatology - Rapid City, SD](https://nursingjobs.now/jobs/trs-healthcare/travel-licensed-practical-vocational-nurse-clinic-dermatology-rapid-city-sd?utm_source=github&utm_medium=lpn-jobs-list) | Rapid City, SD | $1924.5/wk | Dec 28 |
 | [Travel Licensed Practical/Vocational Nurse - LTC/SNF/Rehab - Gillette, WY](https://nursingjobs.now/jobs/trs-healthcare/travel-licensed-practical-vocational-nurse-ltc-snf-rehab-gillette-wy?utm_source=github&utm_medium=lpn-jobs-list) | Gillette, WY | $1509.12/wk | Dec 21 |
 | [Travel Licensed Practical/Vocational Nurse - Clinic/Outpatient - Bethel, AK](https://nursingjobs.now/jobs/trs-healthcare/travel-licensed-practical-vocational-nurse-clinic-outpatient-bethel-ak?utm_source=github&utm_medium=lpn-jobs-list) | Bethel, AK | $1451.8/wk | Dec 9 |
 | [Travel Licensed Practical/Vocational Nurse - Behavioral Health - Soldotna, AK](https://nursingjobs.now/jobs/trs-healthcare/travel-licensed-practical-vocational-nurse-behavioral-health-soldotna-ak?utm_source=github&utm_medium=lpn-jobs-list) | Soldotna, AK | $1913.7/wk | Sep 20 |

@@ -1,13 +1,13 @@
 ---
 title: "LPN and LVN Jobs in Louisiana (2027)"
-description: "296 open LPN and LVN jobs in Louisiana, at FMOL Health, UnitedHealth Group, Brookdale Senior Living and others, with the pay each posting states. Updated every day."
+description: "295 open LPN and LVN jobs in Louisiana, at FMOL Health, UnitedHealth Group, Brookdale Senior Living and others, with the pay each posting states. Updated every day."
 ---
 
 # LPN and LVN Jobs in Louisiana (2027)
 
 Jobs whose page takes you straight to the application come first, then the newest.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 2, 2027.
 
 [New LPN and LVN jobs in Louisiana by email, three times a week](https://nursingjobs.now/job-alerts?alert=licensed-practical-nurse%2Frole&state=LA&utm_source=github&utm_medium=lpn-jobs-list) · [All LPN and LVN jobs](../README.md) · [Other states](../README.md#by-state)
 
@@ -23,16 +23,17 @@ One schedule from these dates
 
 By city: [Alexandria](../cities/alexandria-la.md) (16), [New Orleans](../cities/new-orleans-la.md) (5)
 
-Every open job by city area, with pay and employers: [New Orleans, LA](https://nursingjobs.now/occupations/licensed-practical-nurse/in/new-orleans-la?utm_source=github&utm_medium=lpn-jobs-list) (51), [Baton Rouge, LA](https://nursingjobs.now/occupations/licensed-practical-nurse/in/baton-rouge-la?utm_source=github&utm_medium=lpn-jobs-list) (45), [Alexandria, LA](https://nursingjobs.now/occupations/licensed-practical-nurse/in/alexandria-la?utm_source=github&utm_medium=lpn-jobs-list) (37), [Shreveport, LA](https://nursingjobs.now/occupations/licensed-practical-nurse/in/shreveport-la?utm_source=github&utm_medium=lpn-jobs-list) (35), [Slidell, LA](https://nursingjobs.now/occupations/licensed-practical-nurse/in/slidell-la?utm_source=github&utm_medium=lpn-jobs-list) (33), [Lafayette, LA](https://nursingjobs.now/occupations/licensed-practical-nurse/in/lafayette-la?utm_source=github&utm_medium=lpn-jobs-list) (28), [Houma, LA](https://nursingjobs.now/occupations/licensed-practical-nurse/in/houma-la?utm_source=github&utm_medium=lpn-jobs-list) (21), [Monroe, LA](https://nursingjobs.now/occupations/licensed-practical-nurse/in/monroe-la?utm_source=github&utm_medium=lpn-jobs-list) (16), [Lake Charles, LA](https://nursingjobs.now/occupations/licensed-practical-nurse/in/lake-charles-la?utm_source=github&utm_medium=lpn-jobs-list) (13).
+Every open job by city area, with pay and employers: [New Orleans, LA](https://nursingjobs.now/occupations/licensed-practical-nurse/in/new-orleans-la?utm_source=github&utm_medium=lpn-jobs-list) (51), [Baton Rouge, LA](https://nursingjobs.now/occupations/licensed-practical-nurse/in/baton-rouge-la?utm_source=github&utm_medium=lpn-jobs-list) (45), [Alexandria, LA](https://nursingjobs.now/occupations/licensed-practical-nurse/in/alexandria-la?utm_source=github&utm_medium=lpn-jobs-list) (37), [Shreveport, LA](https://nursingjobs.now/occupations/licensed-practical-nurse/in/shreveport-la?utm_source=github&utm_medium=lpn-jobs-list) (35), [Slidell, LA](https://nursingjobs.now/occupations/licensed-practical-nurse/in/slidell-la?utm_source=github&utm_medium=lpn-jobs-list) (33), [Lafayette, LA](https://nursingjobs.now/occupations/licensed-practical-nurse/in/lafayette-la?utm_source=github&utm_medium=lpn-jobs-list) (27), [Houma, LA](https://nursingjobs.now/occupations/licensed-practical-nurse/in/houma-la?utm_source=github&utm_medium=lpn-jobs-list) (21), [Monroe, LA](https://nursingjobs.now/occupations/licensed-practical-nurse/in/monroe-la?utm_source=github&utm_medium=lpn-jobs-list) (16), [Lake Charles, LA](https://nursingjobs.now/occupations/licensed-practical-nurse/in/lake-charles-la?utm_source=github&utm_medium=lpn-jobs-list) (13).
 
-**296 open in Louisiana. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $25.06 and $28.32, with $27.50 in the middle. The 42 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/licensed-practical-nurse/louisiana?utm_source=github&utm_medium=lpn-jobs-list).
+**295 open in Louisiana. Updated Jan 2, 2027.** Half of the hourly pay in these postings is between $25.06 and $28.32, with $27.50 in the middle. The 42 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/licensed-practical-nurse/louisiana?utm_source=github&utm_medium=lpn-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
 | UnitedHealth Group | [Licensed Practical Nurse](https://nursingjobs.now/jobs/unitedhealth-group/licensed-practical-nurse?utm_source=github&utm_medium=lpn-jobs-list) | Covington, Houma and 1 more, LA |  | Dec 31 |
 | UnitedHealth Group | [LPN Per Diem - Marthaville](https://nursingjobs.now/jobs/unitedhealth-group/lpn-per-diem-marthaville?utm_source=github&utm_medium=lpn-jobs-list) | Marthaville, LA | $22.90 to $34.35 per hour | Dec 18 |
 | Sevita | [LPN Thibodaux](https://nursingjobs.now/jobs/sevita/lpn-thibodaux?utm_source=github&utm_medium=lpn-jobs-list) | Thibodaux, LA |  | Dec 9 |
-| Health Advocates Network | [LPN - Acute](https://nursingjobs.now/jobs/health-advocates-network/lpn-acute?utm_source=github&utm_medium=lpn-jobs-list) | Alexandria, LA |  | Jan 1 |
+| TotalMed | [Travel LPN - Acute Care](https://nursingjobs.now/jobs/totalmed/travel-lpn-acute-care?utm_source=github&utm_medium=lpn-jobs-list) | Alexandria, LA |  | Jan 2 |
+| Health Advocates Network | [LPN - Acute](https://nursingjobs.now/jobs/health-advocates-network/lpn-acute?utm_source=github&utm_medium=lpn-jobs-list) | Alexandria, LA |  | Jan 2 |
 | Convergence Medical Staffing | [Travel LPN - Med Surg](https://nursingjobs.now/jobs/convergence-medical-staffing/travel-lpn-med-surg?utm_source=github&utm_medium=lpn-jobs-list) | Alexandria, LA | $1,068-$1,613/wk | Jan 1 |
 | Openwork Health | [Travel LPN - Telemetry](https://nursingjobs.now/jobs/openwork-health/travel-lpn-telemetry?utm_source=github&utm_medium=lpn-jobs-list) | Alexandria, LA | $1,163-$1,296/wk | Jan 1 |
 | Brookdale Senior Living | [LPN or LVN](https://nursingjobs.now/jobs/brookdale-senior-living/lpn-or-lvn?utm_source=github&utm_medium=lpn-jobs-list) | Lake Charles, LA |  | Dec 31 |
@@ -42,7 +43,6 @@ Every open job by city area, with pay and employers: [New Orleans, LA](https://n
 | Humana | [Home Health Licensed Practical Nurse, Per Diem](https://nursingjobs.now/jobs/humana/home-health-licensed-practical-nurse-per-diem?utm_source=github&utm_medium=lpn-jobs-list) | Alexandria, LA | $53,000 - $73,000 per year | Dec 31 |
 | iDEAL Hire | [LVN - LPN Telemetry - Alexandria, LA](https://nursingjobs.now/jobs/ideal-hire/lvn-lpn-telemetry-alexandria-la?utm_source=github&utm_medium=lpn-jobs-list) | Alexandria, LA | $1386/wk | Dec 31 |
 | Concentric Healthcare Solutions | [Trinity Health PACE of Alexandria LPN](https://nursingjobs.now/jobs/concentric-healthcare-solutions/trinity-health-pace-of-alexandria-lpn?utm_source=github&utm_medium=lpn-jobs-list) | Louisiana |  | Dec 30 |
-| TotalMed | [Travel LPN - Acute Care](https://nursingjobs.now/jobs/totalmed/travel-lpn-acute-care?utm_source=github&utm_medium=lpn-jobs-list) | Alexandria, LA |  | Dec 30 |
 | Lake Charles Memorial Health System | [Licensed Practical Nurse - PRN](https://nursingjobs.now/jobs/lake-charles-memorial-health-system/licensed-practical-nurse-prn?utm_source=github&utm_medium=lpn-jobs-list) | Lake Charles, LA |  | Dec 30 |
 | Humana | [Home Health Licensed Practical Nurse](https://nursingjobs.now/jobs/humana/home-health-licensed-practical-nurse?utm_source=github&utm_medium=lpn-jobs-list) | Natchitoches, LA | $47,700-$87,600/yr | Dec 30 |
 | Stone Harbor Staffing Group (Tidepoint) | [Travel LPN/LVN](https://nursingjobs.now/jobs/stone-harbor-staffing/travel-lpn-lvn?utm_source=github&utm_medium=lpn-jobs-list) | Alexandria, LA | $957-$2,677/wk | Dec 30 |
@@ -56,11 +56,11 @@ Every open job by city area, with pay and employers: [New Orleans, LA](https://n
 | FMOL Health | [Licensed Practical Nurse, Pediatric Primary Care Maurice Clinic](https://nursingjobs.now/jobs/fmol-health/licensed-practical-nurse-pediatric-primary-care-maurice-clinic?utm_source=github&utm_medium=lpn-jobs-list) | Lafayette, LA |  | Dec 28 |
 | FMOL Health | [Licensed Practical Nurse - Bariatric Surgery Clinic](https://nursingjobs.now/jobs/fmol-health/licensed-practical-nurse-bariatric-surgery-clinic?utm_source=github&utm_medium=lpn-jobs-list) | Baton Rouge, LA |  | Dec 28 |
 | Gifted Healthcare | [Travel Skilled Nursing Licensed Practical Nurse (LPN) job in Jefferson, LA - Jefferson, LA](https://nursingjobs.now/jobs/gifted-healthcare/travel-skilled-nursing-licensed-practical-nurse-lpn-job-in-jefferson-la-jefferson-la?utm_source=github&utm_medium=lpn-jobs-list) | Jefferson, LA |  | Dec 28 |
-| Malone Healthcare | [Telemetry - LVN / LPN](https://nursingjobs.now/jobs/malone-healthcare/telemetry-lvn-lpn?utm_source=github&utm_medium=lpn-jobs-list) | Alexandria, LA | $1,304-$1,437/wk | Dec 28 |
 | LCMC Health | [Licensed Practical Nurse (LPN) - Multispecialty Clinic](https://nursingjobs.now/jobs/lcmc-health/licensed-practical-nurse-lpn-multispecialty-clinic?utm_source=github&utm_medium=lpn-jobs-list) | New Orleans, LA |  | Dec 28 |
 | LCMC Health | [LPN Clinic](https://nursingjobs.now/jobs/lcmc-health/lpn-clinic?utm_source=github&utm_medium=lpn-jobs-list) | New Orleans, LA |  | Dec 28 |
 | Willis-Knighton Health System | [Licensed Practical Nurse (LN II)](https://nursingjobs.now/jobs/willis-knighton-health-system/licensed-practical-nurse-ln-ii?utm_source=github&utm_medium=lpn-jobs-list) | Shreveport, LA |  | Dec 28 |
 | St. Tammany Health System | [LPN Hospitalist Clinical Assistant](https://nursingjobs.now/jobs/st-tammany-health-system/lpn-hospitalist-clinical-assistant?utm_source=github&utm_medium=lpn-jobs-list) | Covington, LA |  | Dec 27 |
+| Malone Healthcare | [Telemetry - LVN / LPN](https://nursingjobs.now/jobs/malone-healthcare/telemetry-lvn-lpn?utm_source=github&utm_medium=lpn-jobs-list) | Alexandria, LA | $1,304-$1,437/wk | Dec 26 |
 | Supplemental Health Care | [Travel Lpn/lvn – Telemetry - Alexandria, LA](https://nursingjobs.now/jobs/supplemental-healthcare/travel-lpn-lvn-telemetry-alexandria-la?utm_source=github&utm_medium=lpn-jobs-list) | Alexandria, LA | $1,015-$1,218/wk | Dec 25 |
 | Avenues Recovery | [LPN - Licensed Practical Nurse, Evening shift](https://nursingjobs.now/jobs/avenues-recovery/lpn-licensed-practical-nurse-evening-shift?utm_source=github&utm_medium=lpn-jobs-list) | Covington, LA |  | Dec 25 |
 | American Traveler | [Travel LPN - Med/Surg Tele - Alexandria, LA](https://nursingjobs.now/jobs/american-traveler/travel-lpn-med-surg-tele-alexandria-la?utm_source=github&utm_medium=lpn-jobs-list) | Alexandria, LA | $1012.91/wk | Dec 24 |

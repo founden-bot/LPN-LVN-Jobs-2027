@@ -1,21 +1,21 @@
 ---
 title: "LPN and LVN Jobs in Delaware (2027)"
-description: "65 open LPN and LVN jobs in Delaware, at BAYADA Home Health Care, Bayhealth, Harmony Senior Services and others, with the pay each posting states. Updated every day."
+description: "64 open LPN and LVN jobs in Delaware, at BAYADA Home Health Care, Bayhealth, Harmony Senior Services and others, with the pay each posting states. Updated every day."
 ---
 
 # LPN and LVN Jobs in Delaware (2027)
 
 Jobs whose page takes you straight to the application come first, then the newest.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 2, 2027.
 
 [New LPN and LVN jobs in Delaware by email, three times a week](https://nursingjobs.now/job-alerts?alert=licensed-practical-nurse%2Frole&state=DE&utm_source=github&utm_medium=lpn-jobs-list) · [All LPN and LVN jobs](../README.md) · [Other states](../README.md#by-state)
 
 By city: [Newark](../cities/newark-de.md) (9), [Dover](../cities/dover-de.md) (7), [Wilmington](../cities/wilmington-de.md) (6)
 
-Every open job by city area, with pay and employers: [Philadelphia, PA](https://nursingjobs.now/occupations/licensed-practical-nurse/in/philadelphia-pa?utm_source=github&utm_medium=lpn-jobs-list) (297), [Dover, DE](https://nursingjobs.now/occupations/licensed-practical-nurse/in/dover-de?utm_source=github&utm_medium=lpn-jobs-list) (18).
+Every open job by city area, with pay and employers: [Philadelphia, PA](https://nursingjobs.now/occupations/licensed-practical-nurse/in/philadelphia-pa?utm_source=github&utm_medium=lpn-jobs-list) (299), [Dover, DE](https://nursingjobs.now/occupations/licensed-practical-nurse/in/dover-de?utm_source=github&utm_medium=lpn-jobs-list) (17).
 
-**65 open in Delaware. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $30.97 and $35.63, with $33.50 in the middle. The 40 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/licensed-practical-nurse/delaware?utm_source=github&utm_medium=lpn-jobs-list).
+**64 open in Delaware. Updated Jan 2, 2027.** Half of the hourly pay in these postings is between $30.97 and $35.63, with $33.50 in the middle. The 40 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/licensed-practical-nurse/delaware?utm_source=github&utm_medium=lpn-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -23,11 +23,11 @@ Every open job by city area, with pay and employers: [Philadelphia, PA](https://
 | UnitedHealth Group | [Licensed Practical Nurse - PT Eastern Sussex County](https://nursingjobs.now/jobs/unitedhealth-group/licensed-practical-nurse-pt-eastern-sussex-county?utm_source=github&utm_medium=lpn-jobs-list) | Georgetown, DE | $24.87 - $37.31 hourly | Dec 9 |
 | Care Options for Kids | [Licensed Practical Nurse (LPN) – SIGN ON BONUS](https://nursingjobs.now/jobs/care-options-for-kids/licensed-practical-nurse-lpn-sign-on-bonus?utm_source=github&utm_medium=lpn-jobs-list) | Claymont, Newark and 4 more, DE |  | Nov 5 |
 | Brookdale Senior Living | [LPN](https://nursingjobs.now/jobs/brookdale-senior-living/lpn?utm_source=github&utm_medium=lpn-jobs-list) | Dover, DE |  | Dec 31 |
+| Malone Healthcare | [Home Health - LVN / LPN](https://nursingjobs.now/jobs/malone-healthcare/home-health-lvn-lpn?utm_source=github&utm_medium=lpn-jobs-list) | Bear, DE | $1,287-$1,638/wk | Dec 31 |
 | Saber Health Group | [Licensed Practical Charge Nurse (LPN)](https://nursingjobs.now/jobs/saber-health-group/licensed-practical-charge-nurse-lpn?utm_source=github&utm_medium=lpn-jobs-list) | New Castle, DE |  | Dec 31 |
 | Concentric Healthcare Solutions | [Saint Francis LIFE LPN](https://nursingjobs.now/jobs/concentric-healthcare-solutions/saint-francis-life-lpn?utm_source=github&utm_medium=lpn-jobs-list) | Delaware |  | Dec 30 |
 | HarborChase | [Licensed Practical Nurse](https://nursingjobs.now/jobs/harborchase/licensed-practical-nurse?utm_source=github&utm_medium=lpn-jobs-list) | Wilmington, DE |  | Dec 30 |
 | VitalCore Health Strategies | [Licensed Practical Nurse (LPN)](https://nursingjobs.now/jobs/vitalcore-health-strategies/licensed-practical-nurse-lpn?utm_source=github&utm_medium=lpn-jobs-list) | Georgetown, DE |  | Dec 30 |
-| Malone Healthcare | [Home Health - LVN / LPN](https://nursingjobs.now/jobs/malone-healthcare/home-health-lvn-lpn?utm_source=github&utm_medium=lpn-jobs-list) | Bear, DE | $1,287-$1,638/wk | Dec 30 |
 | Acadia Healthcare | [LPN Dispensing Nurse](https://nursingjobs.now/jobs/acadia-healthcare/lpn-dispensing-nurse?utm_source=github&utm_medium=lpn-jobs-list) | Dover, DE |  | Dec 30 |
 | BAYADA Home Health Care | [LPN - Pediatric Home Care](https://nursingjobs.now/jobs/bayada/lpn-pediatric-home-care?utm_source=github&utm_medium=lpn-jobs-list) | Dover, DE | $28-$40/hr | Dec 28 |
 | VITAS Healthcare | [Hospice LPN/LVN](https://nursingjobs.now/jobs/vitas-healthcare/hospice-lpn-lvn?utm_source=github&utm_medium=lpn-jobs-list) | Newark and Millsboro, DE |  | Dec 28 |
@@ -39,10 +39,10 @@ Every open job by city area, with pay and employers: [Philadelphia, PA](https://
 | Monarch Communities | [Wellness Nurse (LPN) Sign on Bonus](https://nursingjobs.now/jobs/monarch-communities/wellness-nurse-lpn-sign-on-bonus?utm_source=github&utm_medium=lpn-jobs-list) | Rehoboth Beach, DE | $35 - $38/hour | Dec 19 |
 | Nationwide Healthcare Services | [Licensed Practical Nurse (LPN)](https://nursingjobs.now/jobs/nationwide-healthcare-services/licensed-practical-nurse-lpn?utm_source=github&utm_medium=lpn-jobs-list) | Wilmington and Milford, DE |  | Dec 17 |
 | Nationwide Healthcare Services | [Licensed Practical Nurse (LPN) FT or PT 3-11](https://nursingjobs.now/jobs/nationwide-healthcare-services/licensed-practical-nurse-lpn-ft-or-pt-3-11?utm_source=github&utm_medium=lpn-jobs-list) | Hockessin, DE | $35-$38/hr | Dec 17 |
+| Coral Springs Rehabilitation And Nursing Center | [Licensed Practical Nurse (LPN)](https://nursingjobs.now/jobs/coral-springs-rehabilitation-and-nursing-center/licensed-practical-nurse-lpn?utm_source=github&utm_medium=lpn-jobs-list) | Wilmington, DE | $30-$41/hr | Dec 17 |
 | Monarch Communities | [Wellness Nurse-Staff Nurse LPN](https://nursingjobs.now/jobs/monarch-communities/wellness-nurse-staff-nurse-lpn?utm_source=github&utm_medium=lpn-jobs-list) | Selbyville, DE | $36 - $38/hour | Dec 16 |
 | Acadia Healthcare | [LPN](https://nursingjobs.now/jobs/acadia-healthcare/lpn?utm_source=github&utm_medium=lpn-jobs-list) | New Castle, DE |  | Dec 15 |
 | VitalCore Health Strategies | [Full-Time Day & Night Shift Licensed Practical Nurse (LPN)-](https://nursingjobs.now/jobs/vitalcore-health-strategies/full-time-day-night-shift-licensed-practical-nurse-lpn?utm_source=github&utm_medium=lpn-jobs-list) | Wilmington, DE | $29-$37/hr | Dec 14 |
-| Coral Springs Rehabilitation And Nursing Center | [Licensed Practical Nurse (LPN)](https://nursingjobs.now/jobs/coral-springs-rehabilitation-and-nursing-center/licensed-practical-nurse-lpn?utm_source=github&utm_medium=lpn-jobs-list) | Wilmington, DE | $30-$41/hr | Dec 13 |
 | Brandywine Counseling & Community Services | [Community Nurse - LPN or RN](https://nursingjobs.now/jobs/brandywine-counseling-and-community-services/community-nurse-lpn-or-rn?utm_source=github&utm_medium=lpn-jobs-list) | Milford, DE | $30.00 hour | Dec 11 |
 | Brandywine Counseling & Community Services | [Dispensing Nurse - Per Diem - LPN or RN](https://nursingjobs.now/jobs/brandywine-counseling-and-community-services/dispensing-nurse-per-diem-lpn-or-rn?utm_source=github&utm_medium=lpn-jobs-list) | Milford, DE | $30/hour | Dec 11 |
 | BAYADA Home Health Care | [Nurse Residency Program - LPN Graduates](https://nursingjobs.now/jobs/bayada/nurse-residency-program-lpn-graduates?utm_source=github&utm_medium=lpn-jobs-list) | New Castle, DE | up to $40 per hour | Dec 11 |

@@ -5,15 +5,15 @@ description: "11 open LPN and LVN jobs in Salem, Oregon, with the pay each posti
 
 # LPN and LVN Jobs in Salem, OR (2027)
 
-**11 open LPN and LVN jobs in Salem, OR, are on this list. Updated Jan 1, 2027.** It holds some of each state's jobs: [all of them in Oregon, with filters](https://nursingjobs.now/occupations/licensed-practical-nurse/oregon?utm_source=github&utm_medium=lpn-jobs-list).
+**11 open LPN and LVN jobs in Salem, OR, are on this list. Updated Jan 2, 2027.** It holds some of each state's jobs: [all of them in Oregon, with filters](https://nursingjobs.now/occupations/licensed-practical-nurse/oregon?utm_source=github&utm_medium=lpn-jobs-list).
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 2, 2027.
 
 [This list in Oregon](../states/oregon.md) · [New ones by email, three times a week](https://nursingjobs.now/job-alerts?alert=licensed-practical-nurse%2Frole&state=OR&utm_source=github&utm_medium=lpn-jobs-list) · [All LPN and LVN jobs](../README.md)
 
 | Employer | Job | Pay in the posting | Posted on |
 |---|---|---|---|
-| TotalMed | [Travel LPN - Clinic](https://nursingjobs.now/jobs/totalmed/travel-lpn-clinic?utm_source=github&utm_medium=lpn-jobs-list) | $1,199-$1,921/wk | Jan 1 |
+| TotalMed | [Travel LPN - Clinic](https://nursingjobs.now/jobs/totalmed/travel-lpn-clinic?utm_source=github&utm_medium=lpn-jobs-list) | $1,199-$1,921/wk | Jan 2 |
 | Atlas MedStaff | [LPN/LVN: Office/Clinic](https://nursingjobs.now/jobs/atlas-medstaff/lpn-lvn-office-clinic?utm_source=github&utm_medium=lpn-jobs-list) |  | Dec 31 |
 | Cell Staff | [Licensed Practical / Vocational Nurse - General - Salem, OR - Job ID: 75908](https://nursingjobs.now/jobs/cell-staff/licensed-practical-vocational-nurse-general-salem-or-job-id-75908?utm_source=github&utm_medium=lpn-jobs-list) |  | Dec 31 |
 | American Traveler | [Travel LPN - Salem, OR](https://nursingjobs.now/jobs/american-traveler/travel-lpn-salem-or?utm_source=github&utm_medium=lpn-jobs-list) | $1531.4/wk | Dec 30 |

@@ -5,9 +5,9 @@ description: "7 open LPN and LVN jobs in Boise, Idaho, with the pay each posting
 
 # LPN and LVN Jobs in Boise, ID (2027)
 
-**7 open LPN and LVN jobs in Boise, ID, are on this list. Updated Jan 1, 2027.** It holds some of each state's jobs: [all of them in Idaho, with filters](https://nursingjobs.now/occupations/licensed-practical-nurse/idaho?utm_source=github&utm_medium=lpn-jobs-list).
+**7 open LPN and LVN jobs in Boise, ID, are on this list. Updated Jan 2, 2027.** It holds some of each state's jobs: [all of them in Idaho, with filters](https://nursingjobs.now/occupations/licensed-practical-nurse/idaho?utm_source=github&utm_medium=lpn-jobs-list).
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 2, 2027.
 
 [This list in Idaho](../states/idaho.md) · [New ones by email, three times a week](https://nursingjobs.now/job-alerts?alert=licensed-practical-nurse%2Frole&state=ID&utm_source=github&utm_medium=lpn-jobs-list) · [All LPN and LVN jobs](../README.md)
 

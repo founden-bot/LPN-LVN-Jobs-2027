@@ -5,9 +5,9 @@ description: "Open LPN and LVN jobs at Concentric Healthcare Solutions, with the
 
 # Concentric Healthcare Solutions: LPN and LVN jobs (2027)
 
-**31 open LPN and LVN jobs at Concentric Healthcare Solutions, from its own job site. Updated Jan 1, 2027.** [Concentric Healthcare Solutions on NursingJobs.Now](https://nursingjobs.now/employers/concentric-healthcare-solutions?utm_source=github&utm_medium=lpn-jobs-list) has all of its jobs.
+**30 open LPN and LVN jobs at Concentric Healthcare Solutions, from its own job site. Updated Jan 2, 2027.** [Concentric Healthcare Solutions on NursingJobs.Now](https://nursingjobs.now/employers/concentric-healthcare-solutions?utm_source=github&utm_medium=lpn-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 2, 2027.
 
 [All LPN and LVN jobs](../README.md)
 
@@ -27,14 +27,13 @@ description: "Open LPN and LVN jobs at Concentric Healthcare Solutions, with the
 | [LPN - Chelsea/Logan Float](https://nursingjobs.now/jobs/concentric-healthcare-solutions/lpn-chelsea-logan-float?utm_source=github&utm_medium=lpn-jobs-list) | Newton, MA |  | Dec 30 |
 | [LPN/ LVN - Clinic](https://nursingjobs.now/jobs/concentric-healthcare-solutions/lpn-lvn-clinic?utm_source=github&utm_medium=lpn-jobs-list) | Somersworth, NH |  | Dec 30 |
 | [LPN/ LVN - LTC](https://nursingjobs.now/jobs/concentric-healthcare-solutions/lpn-lvn-ltc?utm_source=github&utm_medium=lpn-jobs-list) | Petoskey, MI |  | Dec 30 |
-| [LPN/ LVN - MedSurg](https://nursingjobs.now/jobs/concentric-healthcare-solutions/lpn-lvn-medsurg?utm_source=github&utm_medium=lpn-jobs-list) | Dothan, AL |  | Dec 30 |
 | [LPNT - IRF: Travel - LPN (DAYS) - Rehab UW Health Hospital- Madison, WI](https://nursingjobs.now/jobs/concentric-healthcare-solutions/lpnt-irf-travel-lpn-days-rehab-uw-health-hospital-madison-wi?utm_source=github&utm_medium=lpn-jobs-list) | Madison, WI |  | Dec 30 |
 | [LPNT IRF: PER DIEM - LPN - Rehab (DAYS)- MercyOne Rehab Hosp - Clive, IA](https://nursingjobs.now/jobs/concentric-healthcare-solutions/lpnt-irf-per-diem-lpn-rehab-days-mercyone-rehab-hosp-clive-ia?utm_source=github&utm_medium=lpn-jobs-list) | Clive, IA |  | Dec 30 |
-| [LVN / LPN - Ambulatory Care/Clinic/Outpatient](https://nursingjobs.now/jobs/concentric-healthcare-solutions/lvn-lpn-ambulatory-care-clinic-outpatient?utm_source=github&utm_medium=lpn-jobs-list) | Waimea, HI |  | Dec 30 |
 | [Local Licensed Practical Nurse](https://nursingjobs.now/jobs/concentric-healthcare-solutions/local-licensed-practical-nurse?utm_source=github&utm_medium=lpn-jobs-list) | Harvest, AL |  | Dec 30 |
 | [McAuley Center LPN](https://nursingjobs.now/jobs/concentric-healthcare-solutions/mcauley-center-lpn?utm_source=github&utm_medium=lpn-jobs-list) | Connecticut, CT |  | Dec 30 |
 | [Medical Surgical/ Telemetry LPN](https://nursingjobs.now/jobs/concentric-healthcare-solutions/medical-surgical-telemetry-lpn?utm_source=github&utm_medium=lpn-jobs-list) | Beckley, WV |  | Dec 30 |
 | [Mercy Home Health - Grand Rapids LPN](https://nursingjobs.now/jobs/concentric-healthcare-solutions/mercy-home-health-grand-rapids-lpn?utm_source=github&utm_medium=lpn-jobs-list) | Michigan |  | Dec 30 |
+| [Mercy LIFE Alabama LPN](https://nursingjobs.now/jobs/concentric-healthcare-solutions/mercy-life-alabama-lpn?utm_source=github&utm_medium=lpn-jobs-list) | Alabama |  | Dec 30 |
 | [Saint Francis LIFE LPN](https://nursingjobs.now/jobs/concentric-healthcare-solutions/saint-francis-life-lpn?utm_source=github&utm_medium=lpn-jobs-list) | Delaware |  | Dec 30 |
 | [Sanctuary at St Pauls LPN](https://nursingjobs.now/jobs/concentric-healthcare-solutions/sanctuary-at-st-pauls-lpn?utm_source=github&utm_medium=lpn-jobs-list) | Indiana |  | Dec 30 |
 | [St. Lukes LPN](https://nursingjobs.now/jobs/concentric-healthcare-solutions/st-lukes-lpn?utm_source=github&utm_medium=lpn-jobs-list) | Massachusetts, MA |  | Dec 30 |

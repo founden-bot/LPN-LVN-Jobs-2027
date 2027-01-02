@@ -5,9 +5,9 @@ description: "Open LPN and LVN jobs at Mercy, with the pay each posting states. 
 
 # Mercy: LPN and LVN jobs (2027)
 
-**42 open LPN and LVN jobs at Mercy, from its own job site. Updated Jan 1, 2027.** [Mercy on NursingJobs.Now](https://nursingjobs.now/employers/mercy?utm_source=github&utm_medium=lpn-jobs-list) has all of its jobs.
+**43 open LPN and LVN jobs at Mercy, from its own job site. Updated Jan 2, 2027.** [Mercy on NursingJobs.Now](https://nursingjobs.now/employers/mercy?utm_source=github&utm_medium=lpn-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 2, 2027.
 
 [All LPN and LVN jobs](../README.md)
 
@@ -28,6 +28,7 @@ description: "Open LPN and LVN jobs at Mercy, with the pay each posting states. 
 | [Specialty-LPN Heartcare Clinic](https://nursingjobs.now/jobs/mercy/specialty-lpn-heartcare-clinic?utm_source=github&utm_medium=lpn-jobs-list) | Joplin, MO |  | Dec 16 |
 | [LPN- Surgical Stepdown- PT, Nights](https://nursingjobs.now/jobs/mercy/lpn-surgical-stepdown-pt-nights?utm_source=github&utm_medium=lpn-jobs-list) | St. Louis, MO |  | Dec 15 |
 | [LPN - Branson Clinic (Weekdays, Full Time)](https://nursingjobs.now/jobs/mercy/lpn-branson-clinic-weekdays-full-time?utm_source=github&utm_medium=lpn-jobs-list) | Springfield, MO |  | Dec 14 |
+| [Licensed Practical Nurse II (Non-Exempt) (32003N)](https://nursingjobs.now/jobs/mercy/licensed-practical-nurse-ii-non-exempt-32003n?utm_source=github&utm_medium=lpn-jobs-list) | Oklahoma City, OK |  | Dec 14 |
 | [Licensed Practical Nurse - Mansfield Clinic](https://nursingjobs.now/jobs/mercy/licensed-practical-nurse-mansfield-clinic?utm_source=github&utm_medium=lpn-jobs-list) | Fort Smith, AR |  | Dec 11 |
 | [Primary Care Assistant MA or LPN - Crimson Spire](https://nursingjobs.now/jobs/mercy/primary-care-assistant-ma-or-lpn-crimson-spire?utm_source=github&utm_medium=lpn-jobs-list) | Oklahoma City, OK |  | Dec 11 |
 | [LPN - ICU Stepdown (3300) Nights](https://nursingjobs.now/jobs/mercy/lpn-icu-stepdown-3300-nights?utm_source=github&utm_medium=lpn-jobs-list) | Fort Smith, AR |  | Dec 10 |

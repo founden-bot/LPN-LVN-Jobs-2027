@@ -5,9 +5,9 @@ description: "7 open LPN and LVN jobs in Dover, Delaware, with the pay each post
 
 # LPN and LVN Jobs in Dover, DE (2027)
 
-**7 open LPN and LVN jobs in Dover, DE, are on this list. Updated Jan 1, 2027.** It holds some of each state's jobs: [all 18 LPN and LVN jobs in the Dover, DE area](https://nursingjobs.now/occupations/licensed-practical-nurse/in/dover-de?utm_source=github&utm_medium=lpn-jobs-list).
+**7 open LPN and LVN jobs in Dover, DE, are on this list. Updated Jan 2, 2027.** It holds some of each state's jobs: [all 17 LPN and LVN jobs in the Dover, DE area](https://nursingjobs.now/occupations/licensed-practical-nurse/in/dover-de?utm_source=github&utm_medium=lpn-jobs-list).
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 2, 2027.
 
 [This list in Delaware](../states/delaware.md) · [New ones by email, three times a week](https://nursingjobs.now/job-alerts?alert=licensed-practical-nurse%2Frole&state=DE&utm_source=github&utm_medium=lpn-jobs-list) · [All LPN and LVN jobs](../README.md)
 

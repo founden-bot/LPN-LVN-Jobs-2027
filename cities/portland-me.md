@@ -5,9 +5,9 @@ description: "8 open LPN and LVN jobs in Portland, Maine, with the pay each post
 
 # LPN and LVN Jobs in Portland, ME (2027)
 
-**8 open LPN and LVN jobs in Portland, ME, are on this list. Updated Jan 1, 2027.** It holds some of each state's jobs: [all 33 LPN and LVN jobs in the Portland, ME area](https://nursingjobs.now/occupations/licensed-practical-nurse/in/portland-me?utm_source=github&utm_medium=lpn-jobs-list).
+**8 open LPN and LVN jobs in Portland, ME, are on this list. Updated Jan 2, 2027.** It holds some of each state's jobs: [all 33 LPN and LVN jobs in the Portland, ME area](https://nursingjobs.now/occupations/licensed-practical-nurse/in/portland-me?utm_source=github&utm_medium=lpn-jobs-list).
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 2, 2027.
 
 [This list in Maine](../states/maine.md) · [New ones by email, three times a week](https://nursingjobs.now/job-alerts?alert=licensed-practical-nurse%2Frole&state=ME&utm_source=github&utm_medium=lpn-jobs-list) · [All LPN and LVN jobs](../README.md)
 

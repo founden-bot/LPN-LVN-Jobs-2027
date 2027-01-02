@@ -1,13 +1,13 @@
 ---
 title: "LPN and LVN Jobs in Oregon (2027)"
-description: "138 open LPN and LVN jobs in Oregon, at Cascadia Healthcare, Kaiser Permanente, Nursa and others, with the pay each posting states. Updated every day."
+description: "139 open LPN and LVN jobs in Oregon, at Cascadia Healthcare, Kaiser Permanente, Nursa and others, with the pay each posting states. Updated every day."
 ---
 
 # LPN and LVN Jobs in Oregon (2027)
 
 Jobs whose page takes you straight to the application come first, then the newest.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 2, 2027.
 
 [New LPN and LVN jobs in Oregon by email, three times a week](https://nursingjobs.now/job-alerts?alert=licensed-practical-nurse%2Frole&state=OR&utm_source=github&utm_medium=lpn-jobs-list) · [All LPN and LVN jobs](../README.md) · [Other states](../README.md#by-state)
 
@@ -23,9 +23,9 @@ One schedule from these dates
 
 By city: [Salem](../cities/salem-or.md) (11), [Portland](../cities/portland-or.md) (7)
 
-Every open job by city area, with pay and employers: [Portland, OR](https://nursingjobs.now/occupations/licensed-practical-nurse/in/portland-or?utm_source=github&utm_medium=lpn-jobs-list) (80), [Eugene, OR](https://nursingjobs.now/occupations/licensed-practical-nurse/in/eugene-or?utm_source=github&utm_medium=lpn-jobs-list) (14), [Albany, OR](https://nursingjobs.now/occupations/licensed-practical-nurse/in/albany-or?utm_source=github&utm_medium=lpn-jobs-list) (8), [Corvallis, OR](https://nursingjobs.now/occupations/licensed-practical-nurse/in/corvallis-or?utm_source=github&utm_medium=lpn-jobs-list) (8).
+Every open job by city area, with pay and employers: [Portland, OR](https://nursingjobs.now/occupations/licensed-practical-nurse/in/portland-or?utm_source=github&utm_medium=lpn-jobs-list) (80), [Eugene, OR](https://nursingjobs.now/occupations/licensed-practical-nurse/in/eugene-or?utm_source=github&utm_medium=lpn-jobs-list) (14), [Albany, OR](https://nursingjobs.now/occupations/licensed-practical-nurse/in/albany-or?utm_source=github&utm_medium=lpn-jobs-list) (9), [Corvallis, OR](https://nursingjobs.now/occupations/licensed-practical-nurse/in/corvallis-or?utm_source=github&utm_medium=lpn-jobs-list) (8).
 
-**138 open in Oregon. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $33.36 and $50.87, with $40.80 in the middle. The 40 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/licensed-practical-nurse/oregon?utm_source=github&utm_medium=lpn-jobs-list).
+**139 open in Oregon. Updated Jan 2, 2027.** Half of the hourly pay in these postings is between $33.36 and $51.12, with $41.40 in the middle. The 40 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/licensed-practical-nurse/oregon?utm_source=github&utm_medium=lpn-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -34,7 +34,7 @@ Every open job by city area, with pay and employers: [Portland, OR](https://nurs
 | Life Care Centers of America | [LPN Licensed Practical Nurse](https://nursingjobs.now/jobs/life-care-centers-of-america/lpn-licensed-practical-nurse?utm_source=github&utm_medium=lpn-jobs-list) | Eugene, Coos Bay and 1 more, OR |  | Dec 30 |
 | Life Care Centers of America | [MDS Nurse (Licensed Practical Nurse/LPN)](https://nursingjobs.now/jobs/life-care-centers-of-america/mds-nurse-licensed-practical-nurse-lpn?utm_source=github&utm_medium=lpn-jobs-list) | McMinnville, OR |  | Dec 28 |
 | UnitedHealth Group | [Patient Case Manager Assistant/LPN](https://nursingjobs.now/jobs/unitedhealth-group/patient-case-manager-assistant-lpn?utm_source=github&utm_medium=lpn-jobs-list) | Grants Pass, OR | $27.25 to $40.90 per hour | Dec 23 |
-| TotalMed | [Travel LPN - Clinic](https://nursingjobs.now/jobs/totalmed/travel-lpn-clinic?utm_source=github&utm_medium=lpn-jobs-list) | Salem, OR | $1,199-$1,921/wk | Jan 1 |
+| TotalMed | [Travel LPN - Clinic](https://nursingjobs.now/jobs/totalmed/travel-lpn-clinic?utm_source=github&utm_medium=lpn-jobs-list) | Salem, OR | $1,199-$1,921/wk | Jan 2 |
 | Touchmark | [Licensed Practical Nurse](https://nursingjobs.now/jobs/touchmark/licensed-practical-nurse?utm_source=github&utm_medium=lpn-jobs-list) | Portland, OR |  | Dec 31 |
 | Atlas MedStaff | [LPN/LVN: Office/Clinic](https://nursingjobs.now/jobs/atlas-medstaff/lpn-lvn-office-clinic?utm_source=github&utm_medium=lpn-jobs-list) | Salem, OR |  | Dec 31 |
 | Cell Staff | [Licensed Practical / Vocational Nurse - General - Salem, OR - Job ID: 75908](https://nursingjobs.now/jobs/cell-staff/licensed-practical-vocational-nurse-general-salem-or-job-id-75908?utm_source=github&utm_medium=lpn-jobs-list) | Salem, OR |  | Dec 31 |

@@ -1,23 +1,23 @@
 ---
 title: "LPN and LVN Jobs in Utah (2027)"
-description: "31 open LPN and LVN jobs in Utah, at Nursa, LifePoint Health, Maxim Healthcare Services and others, with the pay each posting states. Updated every day."
+description: "34 open LPN and LVN jobs in Utah, at Nursa, LifePoint Health, Maxim Healthcare Services and others, with the pay each posting states. Updated every day."
 ---
 
 # LPN and LVN Jobs in Utah (2027)
 
 Jobs whose page takes you straight to the application come first, then the newest.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 2, 2027.
 
 [New LPN and LVN jobs in Utah by email, three times a week](https://nursingjobs.now/job-alerts?alert=licensed-practical-nurse%2Frole&state=UT&utm_source=github&utm_medium=lpn-jobs-list) · [All LPN and LVN jobs](../README.md) · [Other states](../README.md#by-state)
 
-**31 open in Utah. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $39.90 and $47.76, with $41.07 in the middle. The 14 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/licensed-practical-nurse/utah?utm_source=github&utm_medium=lpn-jobs-list).
+**34 open in Utah. Updated Jan 2, 2027.** Half of the hourly pay in these postings is between $39.90 and $46.77, with $40.88 in the middle. The 14 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/licensed-practical-nurse/utah?utm_source=github&utm_medium=lpn-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| Nursa | [Per Diem Licensed Practical Nurse LPN - Long Term Care $37.00 per hour - Clearfield, UT](https://nursingjobs.now/jobs/nursa/per-diem-licensed-practical-nurse-lpn-long-term-care-37-00-per-hour-clearfield-ut?utm_source=github&utm_medium=lpn-jobs-list) | Clearfield, UT | $37/hr | Dec 29 |
-| Nursa | [Per Diem Licensed Practical Nurse LPN - Long Term Care $39.90 per hour - Clearfield, UT](https://nursingjobs.now/jobs/nursa/per-diem-licensed-practical-nurse-lpn-long-term-care-39-90-per-hour-clearfield-ut?utm_source=github&utm_medium=lpn-jobs-list) | Clearfield, UT | $39.9/hr | Dec 29 |
-| Nursa | [Per Diem Licensed Practical Nurse LPN - Long Term Care $42.80 per hour - Clearfield, UT](https://nursingjobs.now/jobs/nursa/per-diem-licensed-practical-nurse-lpn-long-term-care-42-80-per-hour-clearfield-ut?utm_source=github&utm_medium=lpn-jobs-list) | Clearfield, UT | $42.8/hr | Dec 29 |
+| Nursa | [Per Diem Licensed Practical Nurse LPN - Long Term Care, Skilled Nursing $40.50 per hour - Salt Lake City, UT](https://nursingjobs.now/jobs/nursa/per-diem-licensed-practical-nurse-lpn-long-term-care-skilled-nursing-40-50-per-hour-salt?utm_source=github&utm_medium=lpn-jobs-list) | Salt Lake City, UT | $40.5/hr | Dec 31 |
+| Nursa | [Per Diem Licensed Practical Nurse LPN - Long Term Care $43.24 per hour - West Valley City, UT](https://nursingjobs.now/jobs/nursa/per-diem-licensed-practical-nurse-lpn-long-term-care-43-24-per-hour-west-valley-city-ut?utm_source=github&utm_medium=lpn-jobs-list) | West Valley City, UT | $43.24/hr | Dec 30 |
+| Nursa | [Per Diem Licensed Practical Nurse LPN - Skilled Nursing, Assisted Living $40.69 per hour - Salt Lake City, UT](https://nursingjobs.now/jobs/nursa/per-diem-licensed-practical-nurse-lpn-skilled-nursing-assisted-living-40-69-per-hour-salt?utm_source=github&utm_medium=lpn-jobs-list) | Salt Lake City, UT | $40.69/hr | Dec 30 |
 | Encompass Health | [LPN/LVN](https://nursingjobs.now/jobs/encompass-health/lpn-lvn?utm_source=github&utm_medium=lpn-jobs-list) | Sandy, UT |  | Dec 28 |
 | VitalCore Health Strategies | [Licensed Practical Nurse](https://nursingjobs.now/jobs/vitalcore-health-strategies/licensed-practical-nurse?utm_source=github&utm_medium=lpn-jobs-list) | Ogden, UT |  | Dec 23 |
 | Prairie Band, LLC & Subsidiaries | [Licensed Practical Nurse/Licensed Vocational Nurse (LPN/LVN)](https://nursingjobs.now/jobs/prairie-band-llc-and-subsidiaries/licensed-practical-nurse-licensed-vocational-nurse-lpn-lvn?utm_source=github&utm_medium=lpn-jobs-list) | Fort Duchesne, UT |  | Dec 14 |

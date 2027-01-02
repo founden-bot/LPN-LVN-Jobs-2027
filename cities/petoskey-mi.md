@@ -5,15 +5,15 @@ description: "9 open LPN and LVN jobs in Petoskey, Michigan, with the pay each p
 
 # LPN and LVN Jobs in Petoskey, MI (2027)
 
-**9 open LPN and LVN jobs in Petoskey, MI, are on this list. Updated Jan 1, 2027.** It holds some of each state's jobs: [all of them in Michigan, with filters](https://nursingjobs.now/occupations/licensed-practical-nurse/michigan?utm_source=github&utm_medium=lpn-jobs-list).
+**9 open LPN and LVN jobs in Petoskey, MI, are on this list. Updated Jan 2, 2027.** It holds some of each state's jobs: [all of them in Michigan, with filters](https://nursingjobs.now/occupations/licensed-practical-nurse/michigan?utm_source=github&utm_medium=lpn-jobs-list).
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 2, 2027.
 
 [This list in Michigan](../states/michigan.md) · [New ones by email, three times a week](https://nursingjobs.now/job-alerts?alert=licensed-practical-nurse%2Frole&state=MI&utm_source=github&utm_medium=lpn-jobs-list) · [All LPN and LVN jobs](../README.md)
 
 | Employer | Job | Pay in the posting | Posted on |
 |---|---|---|---|
-| Converdia Health Staffing | [Travel LPN - LTC](https://nursingjobs.now/jobs/converdia-health-staffing/travel-lpn-ltc?utm_source=github&utm_medium=lpn-jobs-list) | $1,030-$2,229/wk | Jan 1 |
+| Converdia Health Staffing | [Travel LPN - LTC](https://nursingjobs.now/jobs/converdia-health-staffing/travel-lpn-ltc?utm_source=github&utm_medium=lpn-jobs-list) | $1,030-$2,229/wk | Jan 2 |
 | Modern Healthcare Solutions | [LPN](https://nursingjobs.now/jobs/modern-healthcare-solutions/lpn?utm_source=github&utm_medium=lpn-jobs-list) |  | Jan 1 |
 | Modern Healthcare Solutions | [Travel LPN](https://nursingjobs.now/jobs/modern-healthcare-solutions/travel-lpn?utm_source=github&utm_medium=lpn-jobs-list) | $980-$1,987/wk | Jan 1 |
 | Concentric Healthcare Solutions | [LPN/ LVN - LTC](https://nursingjobs.now/jobs/concentric-healthcare-solutions/lpn-lvn-ltc?utm_source=github&utm_medium=lpn-jobs-list) |  | Dec 30 |

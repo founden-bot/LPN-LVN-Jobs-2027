@@ -1,13 +1,13 @@
 ---
 title: "LPN and LVN Jobs in Washington (2027)"
-description: "220 open LPN and LVN jobs in Washington, at Concentric Healthcare Solutions, Life Care Centers of America, Maxim Healthcare Services and others, with the pay each posting states. Updated every day."
+description: "218 open LPN and LVN jobs in Washington, at Concentric Healthcare Solutions, Life Care Centers of America, Nursa and others, with the pay each posting states. Updated every day."
 ---
 
 # LPN and LVN Jobs in Washington (2027)
 
 Jobs whose page takes you straight to the application come first, then the newest.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 2, 2027.
 
 [New LPN and LVN jobs in Washington by email, three times a week](https://nursingjobs.now/job-alerts?alert=licensed-practical-nurse%2Frole&state=WA&utm_source=github&utm_medium=lpn-jobs-list) · [All LPN and LVN jobs](../README.md) · [Other states](../README.md#by-state)
 
@@ -15,7 +15,7 @@ Jobs whose page takes you straight to the application come first, then the newes
 
 Choose a first day of work. Confirm the onboarding deadline with the agency.
 
-- [Jan 1 to Jan 15, 2027](https://nursingjobs.now/nursing-jobs-by-start-date?type=travel&license=lpn&state=WA&from=2027-01-01&to=2027-01-15&utm_campaign=license-starts&utm_source=github&utm_medium=lpn-jobs-list) · 3 contracts
+- [Jan 2 to Jan 15, 2027](https://nursingjobs.now/nursing-jobs-by-start-date?type=travel&license=lpn&state=WA&from=2027-01-01&to=2027-01-15&utm_campaign=license-starts&utm_source=github&utm_medium=lpn-jobs-list) · 3 contracts
 - [Jan 16 to Jan 31, 2027](https://nursingjobs.now/nursing-jobs-by-start-date?type=travel&license=lpn&state=WA&from=2027-01-16&to=2027-01-31&utm_campaign=license-starts&utm_source=github&utm_medium=lpn-jobs-list) · 4 contracts
 - [Feb 1 to Feb 15, 2027](https://nursingjobs.now/nursing-jobs-by-start-date?type=travel&license=lpn&state=WA&from=2027-02-01&to=2027-02-15&utm_campaign=license-starts&utm_source=github&utm_medium=lpn-jobs-list) · 1 contract
 
@@ -23,31 +23,31 @@ One schedule from these dates
 
 - [4 LPN contracts starting Jan 18, 2027 at 40 hours a week](https://nursingjobs.now/nursing-jobs-by-start-date?type=travel&license=lpn&from=2027-01-18&hours=40&state=WA&utm_campaign=travel-hours&utm_source=github&utm_medium=lpn-jobs-list#results) · Median package $1,742/week across 4 distinct rates
 
-By city: [Lacey](../cities/lacey-wa.md) (11), [Everett](../cities/everett-wa.md) (5), [Vancouver](../cities/vancouver-wa.md) (5)
+By city: [Lacey](../cities/lacey-wa.md) (11), [Bellingham](../cities/bellingham-wa.md) (5), [Vancouver](../cities/vancouver-wa.md) (5)
 
 Every open job by city area, with pay and employers: [Seattle, WA](https://nursingjobs.now/occupations/licensed-practical-nurse/in/seattle-wa?utm_source=github&utm_medium=lpn-jobs-list) (103), [Portland, OR](https://nursingjobs.now/occupations/licensed-practical-nurse/in/portland-or?utm_source=github&utm_medium=lpn-jobs-list) (80), [Olympia, WA](https://nursingjobs.now/occupations/licensed-practical-nurse/in/olympia-wa?utm_source=github&utm_medium=lpn-jobs-list) (33), [Spokane, WA](https://nursingjobs.now/occupations/licensed-practical-nurse/in/spokane-wa?utm_source=github&utm_medium=lpn-jobs-list) (22), [Bremerton, WA](https://nursingjobs.now/occupations/licensed-practical-nurse/in/bremerton-wa?utm_source=github&utm_medium=lpn-jobs-list) (9).
 
-**220 open in Washington. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $37.08 and $44.00, with $39.88 in the middle. The 44 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/licensed-practical-nurse/washington?utm_source=github&utm_medium=lpn-jobs-list).
+**218 open in Washington. Updated Jan 2, 2027.** Half of the hourly pay in these postings is between $37.08 and $44.00, with $40.00 in the middle. The 43 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/licensed-practical-nurse/washington?utm_source=github&utm_medium=lpn-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
 | Life Care Centers of America | [LPN Licensed Practical Nurse](https://nursingjobs.now/jobs/life-care-centers-of-america/lpn-licensed-practical-nurse?utm_source=github&utm_medium=lpn-jobs-list) | Spokane, Federal Way and 7 more, WA |  | Dec 30 |
 | UnitedHealth Group | [LPN, Home Health](https://nursingjobs.now/jobs/unitedhealth-group/lpn-home-health?utm_source=github&utm_medium=lpn-jobs-list) | Kennewick, WA | $21.11-$46.68/hr | Dec 30 |
 | Maxim Healthcare Services | [LPN Home Healthcare](https://nursingjobs.now/jobs/maxim-healthcare-services/lpn-home-healthcare?utm_source=github&utm_medium=lpn-jobs-list) | Tacoma, WA | $35 - $42 / Hour | Dec 22 |
-| Maxim Healthcare Services | [LPN 1.1 Homecare - Night Shift](https://nursingjobs.now/jobs/maxim-healthcare-services/lpn-1-1-homecare-night-shift?utm_source=github&utm_medium=lpn-jobs-list) | Joint Base Lewis McChord, WA | $35 - $42 / Hour | Dec 15 |
 | Maxim Healthcare Services | [LPN - Weekend Day Shift - 1.1 Pediatrics](https://nursingjobs.now/jobs/maxim-healthcare-services/lpn-weekend-day-shift-1-1-pediatrics?utm_source=github&utm_medium=lpn-jobs-list) | Renton, WA | $42-$46/hr | Dec 5 |
 | Providence | [Senior LPN LVN (Full/Part Time) - Long Term Care - Transitional Care - Float Pool](https://nursingjobs.now/jobs/providence/senior-lpn-lvn-full-part-time-long-term-care-transitional-care-float-pool?utm_source=github&utm_medium=lpn-jobs-list) | Seattle, WA | $35.1-$46.35/hr | Nov 19 |
-| TotalMed | [Travel LPN - Clinic](https://nursingjobs.now/jobs/totalmed/travel-lpn-clinic?utm_source=github&utm_medium=lpn-jobs-list) | Lacey, WA | $1,199-$1,921/wk | Jan 1 |
+| TotalMed | [Travel LPN - Clinic](https://nursingjobs.now/jobs/totalmed/travel-lpn-clinic?utm_source=github&utm_medium=lpn-jobs-list) | Lacey, WA | $1,199-$1,921/wk | Jan 2 |
+| Health Advocates Network | [LPN - Acute](https://nursingjobs.now/jobs/health-advocates-network/lpn-acute?utm_source=github&utm_medium=lpn-jobs-list) | Lacey and Bellingham, WA |  | Jan 2 |
+| TGL MedStaff | [Travel LVN/LPN - Acute Care](https://nursingjobs.now/jobs/tgl-medstaff/travel-lvn-lpn-acute-care?utm_source=github&utm_medium=lpn-jobs-list) | Lacey, WA | $1,020-$1,650/wk | Jan 2 |
+| TGL MedStaff | [Travel LVN/LPN - Home Health](https://nursingjobs.now/jobs/tgl-medstaff/travel-lvn-lpn-home-health?utm_source=github&utm_medium=lpn-jobs-list) | Tukwila, Lacey and 1 more, WA | $1,101-$1,795/wk | Jan 2 |
+| Silverado | [Licensed Practical Nurse, LPN - PRN (Multiple Shifts Available)](https://nursingjobs.now/jobs/silverado/licensed-practical-nurse-lpn-prn-multiple-shifts-available?utm_source=github&utm_medium=lpn-jobs-list) | Bellingham, WA | $40 - $47/hour | Jan 2 |
+| Advantis Medical | [LPN Travel](https://nursingjobs.now/jobs/advantis-medical/lpn-travel?utm_source=github&utm_medium=lpn-jobs-list) | Everett, WA | $1,088-$2,016/wk | Jan 1 |
 | Voca Healthcare | [Travel LPN / LVN - Home Health](https://nursingjobs.now/jobs/voca-healthcare/travel-lpn-lvn-home-health?utm_source=github&utm_medium=lpn-jobs-list) | Kent, WA | $43.60/hr | Jan 1 |
 | Voca Healthcare | [Travel LPN / LVN - Non Acute](https://nursingjobs.now/jobs/voca-healthcare/travel-lpn-lvn-non-acute?utm_source=github&utm_medium=lpn-jobs-list) | Lacey, WA | $44.58-$47.30/hr | Jan 1 |
-| Health Advocates Network | [LPN - Acute](https://nursingjobs.now/jobs/health-advocates-network/lpn-acute?utm_source=github&utm_medium=lpn-jobs-list) | Lacey and Bellingham, WA |  | Jan 1 |
 | Concentric Healthcare Solutions | [LPN/ LVN](https://nursingjobs.now/jobs/concentric-healthcare-solutions/lpn-lvn?utm_source=github&utm_medium=lpn-jobs-list) | Federal Way, WA |  | Jan 1 |
-| TGL MedStaff | [Travel LVN/LPN - Acute Care](https://nursingjobs.now/jobs/tgl-medstaff/travel-lvn-lpn-acute-care?utm_source=github&utm_medium=lpn-jobs-list) | Lacey, WA | $1,021-$1,650/wk | Jan 1 |
-| TGL MedStaff | [Travel LVN/LPN - Home Health](https://nursingjobs.now/jobs/tgl-medstaff/travel-lvn-lpn-home-health?utm_source=github&utm_medium=lpn-jobs-list) | Lacey and Kent, WA | $1,101-$1,795/wk | Jan 1 |
 | Skyline Med Staff | [Travel LPN - Clinic](https://nursingjobs.now/jobs/skyline-med-staff/travel-lpn-clinic?utm_source=github&utm_medium=lpn-jobs-list) | Lacey and Bellingham, WA | $1,353-$1,798/wk | Jan 1 |
 | Pulse Healthcare Services | [Licensed Practical Nurse, Outpatient](https://nursingjobs.now/jobs/pulse-healthcare-services/licensed-practical-nurse-outpatient?utm_source=github&utm_medium=lpn-jobs-list) | Lacey, WA |  | Dec 31 |
 | TotalMed | [Travel LPN - Home Health](https://nursingjobs.now/jobs/totalmed/travel-lpn-home-health?utm_source=github&utm_medium=lpn-jobs-list) | Everett, Tukwila and 2 more, WA | $1,365-$1,950/wk | Dec 31 |
-| Advantis Medical | [LPN Travel](https://nursingjobs.now/jobs/advantis-medical/lpn-travel?utm_source=github&utm_medium=lpn-jobs-list) | Everett, WA | $1,088-$2,016/wk | Dec 31 |
 | Atlas MedStaff | [LPN/LVN: Office/Clinic](https://nursingjobs.now/jobs/atlas-medstaff/lpn-lvn-office-clinic?utm_source=github&utm_medium=lpn-jobs-list) | Lacey, WA |  | Dec 31 |
 | CVS Health | [Licensed Practical Nurse (LPN)](https://nursingjobs.now/jobs/cvs-health/licensed-practical-nurse-lpn?utm_source=github&utm_medium=lpn-jobs-list) | Renton, WA | $21.10-$58.40/hr | Dec 31 |
 | GHR Healthcare | [LPN LTC - Lacey, WA](https://nursingjobs.now/jobs/ghr-healthcare-llc/lpn-ltc-lacey-wa?utm_source=github&utm_medium=lpn-jobs-list) | Lacey, WA | $1570-$1650/wk | Dec 31 |
@@ -74,5 +74,4 @@ Every open job by city area, with pay and employers: [Seattle, WA](https://nursi
 | Nursa | [Per Diem Licensed Practical Nurse LPN - Assisted Living, ESF $44.00 per hour - Spokane Nevada / Lidgerwood, WA](https://nursingjobs.now/jobs/nursa/per-diem-licensed-practical-nurse-lpn-assisted-living-esf-44-00-per-hour-spokane-nevada?utm_source=github&utm_medium=lpn-jobs-list) | Spokane Nevada / Lidgerwood, WA | $44/hr | Dec 29 |
 | Sunrise Senior Living | [Wellness Nurse LPN LVN](https://nursingjobs.now/jobs/sunrise-senior-living/wellness-nurse-lpn-lvn?utm_source=github&utm_medium=lpn-jobs-list) | Vancouver, WA |  | Dec 29 |
 | Life Care Centers of America | [MDS Nurse (Licensed Practical Nurse/LPN)](https://nursingjobs.now/jobs/life-care-centers-of-america/mds-nurse-licensed-practical-nurse-lpn?utm_source=github&utm_medium=lpn-jobs-list) | Federal Way, Gig Harbor and 1 more, WA |  | Dec 28 |
-| OneStaff Medical | [Travel Licensed Practical Nurse LPN Home Health - Everett, WA](https://nursingjobs.now/jobs/onestaff-medical/travel-licensed-practical-nurse-lpn-home-health-everett-wa?utm_source=github&utm_medium=lpn-jobs-list) | Everett, WA | $1466.8/wk | Dec 25 |
 

@@ -5,9 +5,9 @@ description: "5 open LPN and LVN jobs in Carson City, Nevada, with the pay each 
 
 # LPN and LVN Jobs in Carson City, NV (2027)
 
-**5 open LPN and LVN jobs in Carson City, NV, are on this list. Updated Jan 1, 2027.** It holds some of each state's jobs: [all 9 LPN and LVN jobs in the Carson City, NV area](https://nursingjobs.now/occupations/licensed-practical-nurse/in/carson-city-nv?utm_source=github&utm_medium=lpn-jobs-list).
+**5 open LPN and LVN jobs in Carson City, NV, are on this list. Updated Jan 2, 2027.** It holds some of each state's jobs: [all 9 LPN and LVN jobs in the Carson City, NV area](https://nursingjobs.now/occupations/licensed-practical-nurse/in/carson-city-nv?utm_source=github&utm_medium=lpn-jobs-list).
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 2, 2027.
 
 [This list in Nevada](../states/nevada.md) · [New ones by email, three times a week](https://nursingjobs.now/job-alerts?alert=licensed-practical-nurse%2Frole&state=NV&utm_source=github&utm_medium=lpn-jobs-list) · [All LPN and LVN jobs](../README.md)
 

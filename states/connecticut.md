@@ -1,29 +1,31 @@
 ---
 title: "LPN and LVN Jobs in Connecticut (2027)"
-description: "173 open LPN and LVN jobs in Connecticut, at Affirmed Home Care, Benchmark Senior Living, Cell Staff and others, with the pay each posting states. Updated every day."
+description: "172 open LPN and LVN jobs in Connecticut, at Affirmed Home Care, Benchmark Senior Living, Cell Staff and others, with the pay each posting states. Updated every day."
 ---
 
 # LPN and LVN Jobs in Connecticut (2027)
 
 Jobs whose page takes you straight to the application come first, then the newest.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 2, 2027.
 
 [New LPN and LVN jobs in Connecticut by email, three times a week](https://nursingjobs.now/job-alerts?alert=licensed-practical-nurse%2Frole&state=CT&utm_source=github&utm_medium=lpn-jobs-list) · [All LPN and LVN jobs](../README.md) · [Other states](../README.md#by-state)
 
 Every open job by city area, with pay and employers: [Hartford, CT](https://nursingjobs.now/occupations/licensed-practical-nurse/in/hartford-ct?utm_source=github&utm_medium=lpn-jobs-list) (70), [Bridgeport, CT](https://nursingjobs.now/occupations/licensed-practical-nurse/in/bridgeport-ct?utm_source=github&utm_medium=lpn-jobs-list) (38), [New Haven, CT](https://nursingjobs.now/occupations/licensed-practical-nurse/in/new-haven-ct?utm_source=github&utm_medium=lpn-jobs-list) (31), [Norwich, CT](https://nursingjobs.now/occupations/licensed-practical-nurse/in/norwich-ct?utm_source=github&utm_medium=lpn-jobs-list) (25), [Waterbury, CT](https://nursingjobs.now/occupations/licensed-practical-nurse/in/waterbury-ct?utm_source=github&utm_medium=lpn-jobs-list) (20).
 
-**173 open in Connecticut. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $33.50 and $37.08, with $35.00 in the middle. The 40 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/licensed-practical-nurse/connecticut?utm_source=github&utm_medium=lpn-jobs-list).
+**172 open in Connecticut. Updated Jan 2, 2027.** Half of the hourly pay in these postings is between $33.50 and $37.08, with $35.00 in the middle. The 40 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/licensed-practical-nurse/connecticut?utm_source=github&utm_medium=lpn-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| Benchmark Senior Living | [Licensed Practical Nurse (LPN)](https://nursingjobs.now/jobs/benchmark-senior-living/licensed-practical-nurse-lpn?utm_source=github&utm_medium=lpn-jobs-list) | Avon, CT |  | Jan 1 |
+| Benchmark Senior Living | [LPN - FT](https://nursingjobs.now/jobs/benchmark-senior-living/lpn-ft?utm_source=github&utm_medium=lpn-jobs-list) | Woodbridge, CT |  | Jan 1 |
+| Benchmark Senior Living | [Part Time LPN](https://nursingjobs.now/jobs/benchmark-senior-living/part-time-lpn?utm_source=github&utm_medium=lpn-jobs-list) | Niantic, Middletown and 1 more, CT |  | Jan 1 |
 | UnitedHealth Group | [Licensed Practical Nurse](https://nursingjobs.now/jobs/unitedhealth-group/licensed-practical-nurse?utm_source=github&utm_medium=lpn-jobs-list) | Southbury, CT |  | Dec 31 |
 | Concentric Healthcare Solutions | [McAuley Center LPN](https://nursingjobs.now/jobs/concentric-healthcare-solutions/mcauley-center-lpn?utm_source=github&utm_medium=lpn-jobs-list) | Connecticut, CT |  | Dec 30 |
 | Concentric Healthcare Solutions | [Johnson Memorial HCH LPN](https://nursingjobs.now/jobs/concentric-healthcare-solutions/johnson-memorial-hch-lpn?utm_source=github&utm_medium=lpn-jobs-list) | Connecticut, CT |  | Dec 30 |
 | Concentric Healthcare Solutions | [Trinity Health Of New England At Home LPN](https://nursingjobs.now/jobs/concentric-healthcare-solutions/trinity-health-of-new-england-at-home-lpn?utm_source=github&utm_medium=lpn-jobs-list) | Connecticut, CT |  | Dec 30 |
 | HarborChase | [Licensed Practical Nurse](https://nursingjobs.now/jobs/harborchase/licensed-practical-nurse?utm_source=github&utm_medium=lpn-jobs-list) | Madison, CT |  | Dec 30 |
 | CareOne | [Licensed Practical Nurse](https://nursingjobs.now/jobs/careone/licensed-practical-nurse?utm_source=github&utm_medium=lpn-jobs-list) | Southbury, CT | $20-$49/hr | Dec 30 |
-| Benchmark Senior Living | [Part Time LPN - 3p-9p](https://nursingjobs.now/jobs/benchmark-senior-living/part-time-lpn-3p-9p?utm_source=github&utm_medium=lpn-jobs-list) | Hamden, CT |  | Dec 30 |
 | DaVita | [Licensed Practical Nurse](https://nursingjobs.now/jobs/davita/licensed-practical-nurse?utm_source=github&utm_medium=lpn-jobs-list) | Hartford, CT |  | Dec 30 |
 | Humana | [Home Health Licensed Practical Nurse](https://nursingjobs.now/jobs/humana/home-health-licensed-practical-nurse?utm_source=github&utm_medium=lpn-jobs-list) | Mystic, CT | $47,700-$87,600/yr | Dec 30 |
 | Hartford HealthCare | [HomeCare LPN](https://nursingjobs.now/jobs/hartford-healthcare/homecare-lpn?utm_source=github&utm_medium=lpn-jobs-list) | Southington, CT |  | Dec 29 |
@@ -47,8 +49,6 @@ Every open job by city area, with pay and employers: [Hartford, CT](https://nurs
 | Hartford HealthCare | [LPN Emergency Department](https://nursingjobs.now/jobs/hartford-healthcare/lpn-emergency-department?utm_source=github&utm_medium=lpn-jobs-list) | Hartford, CT |  | Dec 28 |
 | Elara Caring | [Licensed Practical Nurse LPN](https://nursingjobs.now/jobs/elara-caring/licensed-practical-nurse-lpn?utm_source=github&utm_medium=lpn-jobs-list) | Danbury, CT |  | Dec 28 |
 | Trinity Health | [Licensed Practical Nurse (LPN) Home Care](https://nursingjobs.now/jobs/trinity-health/licensed-practical-nurse-lpn-home-care?utm_source=github&utm_medium=lpn-jobs-list) | Hartford, CT |  | Dec 28 |
-| Benchmark Senior Living | [Licensed Practical Nurse (LPN)](https://nursingjobs.now/jobs/benchmark-senior-living/licensed-practical-nurse-lpn?utm_source=github&utm_medium=lpn-jobs-list) | Avon, CT |  | Dec 27 |
-| Benchmark Senior Living | [LPN - Part-time Assisted Living](https://nursingjobs.now/jobs/benchmark-senior-living/lpn-part-time-assisted-living?utm_source=github&utm_medium=lpn-jobs-list) | Mystic, Stonington and 5 more, CT |  | Dec 27 |
 | Civita Care Center at Milford | [(LPN) Licensed Practical Nurse](https://nursingjobs.now/jobs/civita-care-center-at-milford/lpn-licensed-practical-nurse?utm_source=github&utm_medium=lpn-jobs-list) | Milford, CT | $32-$37/hr | Dec 27 |
 | Complete Care at Middlebury | [LPN Licensed Practical Nurse](https://nursingjobs.now/jobs/complete-care-at-middlebury/lpn-licensed-practical-nurse?utm_source=github&utm_medium=lpn-jobs-list) | Middlebury, CT |  | Dec 27 |
 | Complete Care at Meriden | [LPN License Practical Nurse](https://nursingjobs.now/jobs/complete-care-at-meriden/lpn-license-practical-nurse?utm_source=github&utm_medium=lpn-jobs-list) | Meriden, CT |  | Dec 27 |

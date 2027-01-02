@@ -7,7 +7,7 @@ description: "40 open LPN and LVN jobs in Idaho, at Life Care Centers of America
 
 Jobs whose page takes you straight to the application come first, then the newest.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 2, 2027.
 
 [New LPN and LVN jobs in Idaho by email, three times a week](https://nursingjobs.now/job-alerts?alert=licensed-practical-nurse%2Frole&state=ID&utm_source=github&utm_medium=lpn-jobs-list) · [All LPN and LVN jobs](../README.md) · [Other states](../README.md#by-state)
 
@@ -15,7 +15,7 @@ By city: [Boise](../cities/boise-id.md) (7), [Coeur d'Alene](../cities/coeur-d-a
 
 Every open job by city area, with pay and employers: [Boise, ID](https://nursingjobs.now/occupations/licensed-practical-nurse/in/boise-id?utm_source=github&utm_medium=lpn-jobs-list) (12), [Pocatello, ID](https://nursingjobs.now/occupations/licensed-practical-nurse/in/pocatello-id?utm_source=github&utm_medium=lpn-jobs-list) (10), [Coeur d'Alene, ID](https://nursingjobs.now/occupations/licensed-practical-nurse/in/coeur-dalene-id?utm_source=github&utm_medium=lpn-jobs-list) (9).
 
-**40 open in Idaho. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $29.88 and $33.33, with $32.00 in the middle. The 36 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/licensed-practical-nurse/idaho?utm_source=github&utm_medium=lpn-jobs-list).
+**40 open in Idaho. Updated Jan 2, 2027.** Half of the hourly pay in these postings is between $29.88 and $33.33, with $32.00 in the middle. The 36 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/licensed-practical-nurse/idaho?utm_source=github&utm_medium=lpn-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|

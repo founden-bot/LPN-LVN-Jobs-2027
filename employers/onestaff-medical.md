@@ -5,14 +5,15 @@ description: "Open LPN and LVN jobs at OneStaff Medical, with the pay each posti
 
 # OneStaff Medical: LPN and LVN jobs (2027)
 
-**28 open LPN and LVN jobs at OneStaff Medical, from its own job site. Updated Jan 1, 2027.** [OneStaff Medical on NursingJobs.Now](https://nursingjobs.now/employers/onestaff-medical?utm_source=github&utm_medium=lpn-jobs-list) has all of its jobs.
+**29 open LPN and LVN jobs at OneStaff Medical, from its own job site. Updated Jan 2, 2027.** [OneStaff Medical on NursingJobs.Now](https://nursingjobs.now/employers/onestaff-medical?utm_source=github&utm_medium=lpn-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 2, 2027.
 
 [All LPN and LVN jobs](../README.md)
 
 | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|
+| [Travel Licensed Practical Nurse LPN Skilled Nursing - Berlin, NH](https://nursingjobs.now/jobs/onestaff-medical/travel-licensed-practical-nurse-lpn-skilled-nursing-berlin-nh?utm_source=github&utm_medium=lpn-jobs-list) | Berlin, NH | $1504.27/wk | Jan 1 |
 | [Travel Licensed Practical Nurse LPN Medical Surgical - Havre, MT](https://nursingjobs.now/jobs/onestaff-medical/travel-licensed-practical-nurse-lpn-medical-surgical-havre-mt?utm_source=github&utm_medium=lpn-jobs-list) | Havre, MT | $1627.19/wk | Dec 31 |
 | [Travel Licensed Practical Nurse LPN Skilled Nursing - Asheville, NC](https://nursingjobs.now/jobs/onestaff-medical/travel-licensed-practical-nurse-lpn-skilled-nursing-asheville-nc?utm_source=github&utm_medium=lpn-jobs-list) | Asheville, NC | $1285.02/wk | Dec 31 |
 | [Travel Licensed Practical Nurse LPN Ambulatory Care Unit ACU - Columbia, MO](https://nursingjobs.now/jobs/onestaff-medical/travel-licensed-practical-nurse-lpn-ambulatory-care-unit-acu-columbia-mo?utm_source=github&utm_medium=lpn-jobs-list) | Columbia, MO | $1,227-$1,358/wk | Dec 30 |
@@ -31,10 +32,10 @@ description: "Open LPN and LVN jobs at OneStaff Medical, with the pay each posti
 | [Travel Licensed Practical Nurse LPN Skilled Nursing - Claremont, NH](https://nursingjobs.now/jobs/onestaff-medical/travel-licensed-practical-nurse-lpn-skilled-nursing-claremont-nh?utm_source=github&utm_medium=lpn-jobs-list) | Claremont, NH | $1417.26/wk | Dec 28 |
 | [Travel Licensed Practical Nurse LPN Skilled Nursing - Pagosa Springs, CO](https://nursingjobs.now/jobs/onestaff-medical/travel-licensed-practical-nurse-lpn-skilled-nursing-pagosa-springs-co?utm_source=github&utm_medium=lpn-jobs-list) | Pagosa Springs, CO | $1359.09/wk | Dec 28 |
 | [Travel Licensed Practical Nurse LPN Skilled Nursing - Sanford, ME](https://nursingjobs.now/jobs/onestaff-medical/travel-licensed-practical-nurse-lpn-skilled-nursing-sanford-me?utm_source=github&utm_medium=lpn-jobs-list) | Sanford, ME | $1,662-$1,994/wk | Dec 28 |
-| [Travel Licensed Practical Nurse LPN Home Health - Everett, WA](https://nursingjobs.now/jobs/onestaff-medical/travel-licensed-practical-nurse-lpn-home-health-everett-wa?utm_source=github&utm_medium=lpn-jobs-list) | Everett, WA | $1466.8/wk | Dec 25 |
 | [Travel Licensed Practical Nurse LPN Skilled Nursing - Lakota, ND](https://nursingjobs.now/jobs/onestaff-medical/travel-licensed-practical-nurse-lpn-skilled-nursing-lakota-nd?utm_source=github&utm_medium=lpn-jobs-list) | Lakota, ND | $1308.19/wk | Dec 25 |
 | [Travel Licensed Practical Nurse LPN Skilled Nursing - Larimore, ND](https://nursingjobs.now/jobs/onestaff-medical/travel-licensed-practical-nurse-lpn-skilled-nursing-larimore-nd?utm_source=github&utm_medium=lpn-jobs-list) | Larimore, ND | $1419.77/wk | Dec 25 |
 | [Travel Licensed Practical Nurse LPN Medical Surgical - Alexandria, LA](https://nursingjobs.now/jobs/onestaff-medical/travel-licensed-practical-nurse-lpn-medical-surgical-alexandria-la?utm_source=github&utm_medium=lpn-jobs-list) | Alexandria, LA | $1,165-$1,760/wk | Dec 24 |
+| [Travel Licensed Practical Nurse LPN Rehabilitation - Elizabethtown, KY](https://nursingjobs.now/jobs/onestaff-medical/travel-licensed-practical-nurse-lpn-rehabilitation-elizabethtown-ky?utm_source=github&utm_medium=lpn-jobs-list) | Elizabethtown, KY | $705.35/wk | Dec 23 |
 | [Travel Licensed Practical Nurse LPN Skilled Nursing - Portland, ME](https://nursingjobs.now/jobs/onestaff-medical/travel-licensed-practical-nurse-lpn-skilled-nursing-portland-me?utm_source=github&utm_medium=lpn-jobs-list) | Portland, ME | $1,695-$2,034/wk | Dec 23 |
 | [Travel Licensed Practical Nurse LPN Skilled Nursing - Skowhegan, ME](https://nursingjobs.now/jobs/onestaff-medical/travel-licensed-practical-nurse-lpn-skilled-nursing-skowhegan-me?utm_source=github&utm_medium=lpn-jobs-list) | Skowhegan, ME | $1,503-$1,617/wk | Dec 23 |
 | [Travel Licensed Practical Nurse LPN Skilled Nursing - Gillette, WY](https://nursingjobs.now/jobs/onestaff-medical/travel-licensed-practical-nurse-lpn-skilled-nursing-gillette-wy?utm_source=github&utm_medium=lpn-jobs-list) | Gillette, WY | $1330.17/wk | Dec 21 |

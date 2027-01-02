@@ -5,19 +5,18 @@ description: "Open LPN and LVN jobs at Pulse Healthcare Services, with the pay e
 
 # Pulse Healthcare Services: LPN and LVN jobs (2027)
 
-**8 open LPN and LVN jobs at Pulse Healthcare Services, from its own job site. Updated Jan 1, 2027.** [Pulse Healthcare Services on NursingJobs.Now](https://nursingjobs.now/employers/pulse-healthcare-services?utm_source=github&utm_medium=lpn-jobs-list) has all of its jobs.
+**7 open LPN and LVN jobs at Pulse Healthcare Services, from its own job site. Updated Jan 2, 2027.** [Pulse Healthcare Services on NursingJobs.Now](https://nursingjobs.now/employers/pulse-healthcare-services?utm_source=github&utm_medium=lpn-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 2, 2027.
 
 [All LPN and LVN jobs](../README.md)
 
 | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|
 | [Licensed Practical Nurse, Outpatient](https://nursingjobs.now/jobs/pulse-healthcare-services/licensed-practical-nurse-outpatient?utm_source=github&utm_medium=lpn-jobs-list) | Pasadena, CA |  | Dec 31 |
-| [Licensed Practical Nurse, Rehab](https://nursingjobs.now/jobs/pulse-healthcare-services/licensed-practical-nurse-rehab?utm_source=github&utm_medium=lpn-jobs-list) | Clive, IA |  | Dec 31 |
 | [Licensed Practical Nurse, LTAC](https://nursingjobs.now/jobs/pulse-healthcare-services/licensed-practical-nurse-ltac?utm_source=github&utm_medium=lpn-jobs-list) | Salem, OR |  | Dec 30 |
-| [Licensed Practical Nurse, LTC](https://nursingjobs.now/jobs/pulse-healthcare-services/licensed-practical-nurse-ltc?utm_source=github&utm_medium=lpn-jobs-list) | South Lake Tahoe, CA |  | Dec 30 |
+| [Licensed Practical Nurse, LTC](https://nursingjobs.now/jobs/pulse-healthcare-services/licensed-practical-nurse-ltc?utm_source=github&utm_medium=lpn-jobs-list) | Duluth and Atlanta, GA |  | Dec 30 |
 | [Licensed Practical Nurse, MS/Tele](https://nursingjobs.now/jobs/pulse-healthcare-services/licensed-practical-nurse-ms-tele?utm_source=github&utm_medium=lpn-jobs-list) | Coleman, TX |  | Dec 30 |
 | [Licensed Practical Nurse, Med/Surg](https://nursingjobs.now/jobs/pulse-healthcare-services/licensed-practical-nurse-med-surg?utm_source=github&utm_medium=lpn-jobs-list) | Enterprise, AL |  | Dec 30 |
-| [Licensed Practical Nurse, Skilled Nursing](https://nursingjobs.now/jobs/pulse-healthcare-services/licensed-practical-nurse-skilled-nursing?utm_source=github&utm_medium=lpn-jobs-list) | Tabor, IA |  | Dec 28 |
-| [Licensed Practical Nurse, Licensed Practical Nurse](https://nursingjobs.now/jobs/pulse-healthcare-services/licensed-practical-nurse-licensed-practical-nurse?utm_source=github&utm_medium=lpn-jobs-list) | Fairfield, ME |  | Dec 9 |
+| [Licensed Practical Nurse, Rehab](https://nursingjobs.now/jobs/pulse-healthcare-services/licensed-practical-nurse-rehab?utm_source=github&utm_medium=lpn-jobs-list) | Clive, IA |  | Dec 29 |
+| [Licensed Practical Nurse, Skilled Nursing](https://nursingjobs.now/jobs/pulse-healthcare-services/licensed-practical-nurse-skilled-nursing?utm_source=github&utm_medium=lpn-jobs-list) | Hiawatha, KS |  | Dec 28 |

@@ -1,20 +1,22 @@
 ---
 title: "LPN and LVN Jobs in Oklahoma City, OK (2027)"
-description: "21 open LPN and LVN jobs in Oklahoma City, Oklahoma, with the pay each posting states. Updated every day."
+description: "18 open LPN and LVN jobs in Oklahoma City, Oklahoma, with the pay each posting states. Updated every day."
 ---
 
 # LPN and LVN Jobs in Oklahoma City, OK (2027)
 
-**21 open LPN and LVN jobs in Oklahoma City, OK, are on this list. Updated Jan 1, 2027.** It holds some of each state's jobs: [all 68 LPN and LVN jobs in the Oklahoma City, OK area](https://nursingjobs.now/occupations/licensed-practical-nurse/in/oklahoma-city-ok?utm_source=github&utm_medium=lpn-jobs-list).
+**18 open LPN and LVN jobs in Oklahoma City, OK, are on this list. Updated Jan 2, 2027.** It holds some of each state's jobs: [all 69 LPN and LVN jobs in the Oklahoma City, OK area](https://nursingjobs.now/occupations/licensed-practical-nurse/in/oklahoma-city-ok?utm_source=github&utm_medium=lpn-jobs-list).
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 2, 2027.
 
 [This list in Oklahoma](../states/oklahoma.md) · [New ones by email, three times a week](https://nursingjobs.now/job-alerts?alert=licensed-practical-nurse%2Frole&state=OK&utm_source=github&utm_medium=lpn-jobs-list) · [All LPN and LVN jobs](../README.md)
 
 | Employer | Job | Pay in the posting | Posted on |
 |---|---|---|---|
 | UnitedHealth Group | [Licensed Practical Nurse](https://nursingjobs.now/jobs/unitedhealth-group/licensed-practical-nurse?utm_source=github&utm_medium=lpn-jobs-list) |  | Dec 31 |
+| Mercy | [Licensed Practical Nurse II (Non-Exempt) (32003N)](https://nursingjobs.now/jobs/mercy/licensed-practical-nurse-ii-non-exempt-32003n?utm_source=github&utm_medium=lpn-jobs-list) |  | Dec 14 |
 | Mercy | [Primary Care Assistant MA or LPN - Crimson Spire](https://nursingjobs.now/jobs/mercy/primary-care-assistant-ma-or-lpn-crimson-spire?utm_source=github&utm_medium=lpn-jobs-list) |  | Dec 11 |
+| Malone Healthcare | [Rehab - LVN / LPN](https://nursingjobs.now/jobs/malone-healthcare/rehab-lvn-lpn?utm_source=github&utm_medium=lpn-jobs-list) | $1,520-$1,694/wk | Jan 1 |
 | Openwork Health | [Travel LPN - Rehab](https://nursingjobs.now/jobs/openwork-health/travel-lpn-rehab?utm_source=github&utm_medium=lpn-jobs-list) | $1,200-$1,604/wk | Jan 1 |
 | AMN Healthcare | [Licensed Practical Nurse - Rehabilitation](https://nursingjobs.now/jobs/amn-healthcare/licensed-practical-nurse-rehabilitation?utm_source=github&utm_medium=lpn-jobs-list) | $1,217-$2,050/wk | Dec 31 |
 | Favorite Healthcare Staffing | [Licensed Vocational Nurse - Oklahoma City, OK](https://nursingjobs.now/jobs/favorite-staffing/licensed-vocational-nurse-oklahoma-city-ok?utm_source=github&utm_medium=lpn-jobs-list) | $1376-$1671/wk | Dec 31 |
@@ -28,9 +30,4 @@ description: "21 open LPN and LVN jobs in Oklahoma City, Oklahoma, with the pay 
 | Elara Caring | [PRN LPN Home Health](https://nursingjobs.now/jobs/elara-caring/prn-lpn-home-health?utm_source=github&utm_medium=lpn-jobs-list) |  | Dec 29 |
 | Octapharma Plasma | [Medical Professional, LPN](https://nursingjobs.now/jobs/octapharma-plasma/medical-professional-lpn?utm_source=github&utm_medium=lpn-jobs-list) |  | Dec 29 |
 | OneStaff Medical | [Travel Licensed Practical Nurse LPN Medical Surgical - Oklahoma City, OK](https://nursingjobs.now/jobs/onestaff-medical/travel-licensed-practical-nurse-lpn-medical-surgical-oklahoma-city-ok?utm_source=github&utm_medium=lpn-jobs-list) | $1484.31/wk | Dec 29 |
-| SSM Health | [Licensed Practical Nurse (LPN)](https://nursingjobs.now/jobs/ssm-health/licensed-practical-nurse-lpn?utm_source=github&utm_medium=lpn-jobs-list) |  | Dec 29 |
 | Supplemental Health Care | [Travel Lpn/lvn - Rehab Facility - Oklahoma City, OK](https://nursingjobs.now/jobs/supplemental-healthcare/travel-lpn-lvn-rehab-facility-oklahoma-city-ok?utm_source=github&utm_medium=lpn-jobs-list) | $1399-$1534/wk | Dec 29 |
-| Triage Staffing | [Travel Licensed Practical/Vocational Nurse LPN/LVN - Oklahoma City, OK](https://nursingjobs.now/jobs/triage-staffing/travel-licensed-practical-vocational-nurse-lpn-lvn-oklahoma-city-ok?utm_source=github&utm_medium=lpn-jobs-list) | $1412/wk | Dec 29 |
-| Ventura MedStaff | [Travel LPN - Oklahoma City, OK](https://nursingjobs.now/jobs/ventura-medstaff/travel-lpn-oklahoma-city-ok?utm_source=github&utm_medium=lpn-jobs-list) | $1499/wk | Dec 29 |
-| Sono Bello | [Licensed Practical Nurse](https://nursingjobs.now/jobs/sono-bello/licensed-practical-nurse?utm_source=github&utm_medium=lpn-jobs-list) |  | Dec 28 |
-| Trustaff | [Travel LPN/LVN - Oklahoma City, OK](https://nursingjobs.now/jobs/trustaff/travel-lpn-lvn-oklahoma-city-ok?utm_source=github&utm_medium=lpn-jobs-list) | $1,582/wk | Dec 28 |

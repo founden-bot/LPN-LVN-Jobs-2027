@@ -1,13 +1,13 @@
 ---
 title: "LPN and LVN Jobs in Topeka, KS (2027)"
-description: "7 open LPN and LVN jobs in Topeka, Kansas, with the pay each posting states. Updated every day."
+description: "6 open LPN and LVN jobs in Topeka, Kansas, with the pay each posting states. Updated every day."
 ---
 
 # LPN and LVN Jobs in Topeka, KS (2027)
 
-**7 open LPN and LVN jobs in Topeka, KS, are on this list. Updated Jan 1, 2027.** It holds some of each state's jobs: [all 33 LPN and LVN jobs in the Topeka, KS area](https://nursingjobs.now/occupations/licensed-practical-nurse/in/topeka-ks?utm_source=github&utm_medium=lpn-jobs-list).
+**6 open LPN and LVN jobs in Topeka, KS, are on this list. Updated Jan 2, 2027.** It holds some of each state's jobs: [all 33 LPN and LVN jobs in the Topeka, KS area](https://nursingjobs.now/occupations/licensed-practical-nurse/in/topeka-ks?utm_source=github&utm_medium=lpn-jobs-list).
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 2, 2027.
 
 [This list in Kansas](../states/kansas.md) · [New ones by email, three times a week](https://nursingjobs.now/job-alerts?alert=licensed-practical-nurse%2Frole&state=KS&utm_source=github&utm_medium=lpn-jobs-list) · [All LPN and LVN jobs](../README.md)
 
@@ -19,4 +19,3 @@ description: "7 open LPN and LVN jobs in Topeka, Kansas, with the pay each posti
 | VitalCore Health Strategies | [Licensed Practical Nurse (LPN)](https://nursingjobs.now/jobs/vitalcore-health-strategies/licensed-practical-nurse-lpn?utm_source=github&utm_medium=lpn-jobs-list) |  | Dec 30 |
 | BAART Programs | [Dispensing Nurse - LPN](https://nursingjobs.now/jobs/baart-programs/dispensing-nurse-lpn?utm_source=github&utm_medium=lpn-jobs-list) |  | Dec 29 |
 | CSL Plasma | [Licensed Practical Nurse, LPN - Topeka, KS](https://nursingjobs.now/jobs/csl-plasma/licensed-practical-nurse-lpn-topeka-ks?utm_source=github&utm_medium=lpn-jobs-list) |  | Dec 28 |
-| Prime Time Healthcare | [Travel LPN LTC - Topeka, KS](https://nursingjobs.now/jobs/prime-time-healthcare/travel-lpn-ltc-topeka-ks?utm_source=github&utm_medium=lpn-jobs-list) | $1480.7-$1654.9/wk | Dec 25 |

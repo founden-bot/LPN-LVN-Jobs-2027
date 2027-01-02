@@ -5,9 +5,9 @@ description: "5 open LPN and LVN jobs in Cape Girardeau, Missouri, with the pay 
 
 # LPN and LVN Jobs in Cape Girardeau, MO (2027)
 
-**5 open LPN and LVN jobs in Cape Girardeau, MO, are on this list. Updated Jan 1, 2027.** It holds some of each state's jobs: [all 21 LPN and LVN jobs in the Cape Girardeau, MO area](https://nursingjobs.now/occupations/licensed-practical-nurse/in/cape-girardeau-mo?utm_source=github&utm_medium=lpn-jobs-list).
+**5 open LPN and LVN jobs in Cape Girardeau, MO, are on this list. Updated Jan 2, 2027.** It holds some of each state's jobs: [all 21 LPN and LVN jobs in the Cape Girardeau, MO area](https://nursingjobs.now/occupations/licensed-practical-nurse/in/cape-girardeau-mo?utm_source=github&utm_medium=lpn-jobs-list).
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 2, 2027.
 
 [This list in Missouri](../states/missouri.md) · [New ones by email, three times a week](https://nursingjobs.now/job-alerts?alert=licensed-practical-nurse%2Frole&state=MO&utm_source=github&utm_medium=lpn-jobs-list) · [All LPN and LVN jobs](../README.md)
 

@@ -1,13 +1,13 @@
 ---
 title: "LPN and LVN Jobs in Missouri (2027)"
-description: "493 open LPN and LVN jobs in Missouri, at Mercy, Maxim Healthcare Services, Bethesda Health Group and others, with the pay each posting states. Updated every day."
+description: "495 open LPN and LVN jobs in Missouri, at Mercy, Maxim Healthcare Services, Bethesda Health Group and others, with the pay each posting states. Updated every day."
 ---
 
 # LPN and LVN Jobs in Missouri (2027)
 
 Jobs whose page takes you straight to the application come first, then the newest.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 2, 2027.
 
 [New LPN and LVN jobs in Missouri by email, three times a week](https://nursingjobs.now/job-alerts?alert=licensed-practical-nurse%2Frole&state=MO&utm_source=github&utm_medium=lpn-jobs-list) · [All LPN and LVN jobs](../README.md) · [Other states](../README.md#by-state)
 
@@ -15,17 +15,17 @@ Jobs whose page takes you straight to the application come first, then the newes
 
 Choose a first day of work. Confirm the onboarding deadline with the agency.
 
-- [Jan 1 to Jan 15, 2027](https://nursingjobs.now/nursing-jobs-by-start-date?type=travel&license=lpn&state=MO&from=2027-01-01&to=2027-01-15&utm_campaign=license-starts&utm_source=github&utm_medium=lpn-jobs-list) · 3 contracts
+- [Jan 2 to Jan 15, 2027](https://nursingjobs.now/nursing-jobs-by-start-date?type=travel&license=lpn&state=MO&from=2027-01-01&to=2027-01-15&utm_campaign=license-starts&utm_source=github&utm_medium=lpn-jobs-list) · 3 contracts
 
 One schedule from these dates
 
 - [2 LPN contracts starting Jan 4, 2027 at 36 hours a week](https://nursingjobs.now/nursing-jobs-by-start-date?type=travel&license=lpn&from=2027-01-04&hours=36&state=MO&utm_campaign=travel-hours&utm_source=github&utm_medium=lpn-jobs-list#results)
 
-By city: [Springfield](../cities/springfield-mo.md) (17), [St. Louis](../cities/st-louis-mo.md) (17), [Cape Girardeau](../cities/cape-girardeau-mo.md) (5)
+By city: [Springfield](../cities/springfield-mo.md) (17), [St. Louis](../cities/st-louis-mo.md) (16), [Cape Girardeau](../cities/cape-girardeau-mo.md) (5)
 
-Every open job by city area, with pay and employers: [St. Louis, MO](https://nursingjobs.now/occupations/licensed-practical-nurse/in/st-louis-mo?utm_source=github&utm_medium=lpn-jobs-list) (180), [Kansas City, MO](https://nursingjobs.now/occupations/licensed-practical-nurse/in/kansas-city-mo?utm_source=github&utm_medium=lpn-jobs-list) (130), [Springfield, MO](https://nursingjobs.now/occupations/licensed-practical-nurse/in/springfield-mo?utm_source=github&utm_medium=lpn-jobs-list) (89), [Columbia, MO](https://nursingjobs.now/occupations/licensed-practical-nurse/in/columbia-mo?utm_source=github&utm_medium=lpn-jobs-list) (41), [St. Joseph, MO](https://nursingjobs.now/occupations/licensed-practical-nurse/in/st-joseph-mo?utm_source=github&utm_medium=lpn-jobs-list) (26), [Joplin, MO](https://nursingjobs.now/occupations/licensed-practical-nurse/in/joplin-mo?utm_source=github&utm_medium=lpn-jobs-list) (25), [Cape Girardeau, MO](https://nursingjobs.now/occupations/licensed-practical-nurse/in/cape-girardeau-mo?utm_source=github&utm_medium=lpn-jobs-list) (21), [Jefferson City, MO](https://nursingjobs.now/occupations/licensed-practical-nurse/in/jefferson-city-mo?utm_source=github&utm_medium=lpn-jobs-list) (14).
+Every open job by city area, with pay and employers: [St. Louis, MO](https://nursingjobs.now/occupations/licensed-practical-nurse/in/st-louis-mo?utm_source=github&utm_medium=lpn-jobs-list) (180), [Kansas City, MO](https://nursingjobs.now/occupations/licensed-practical-nurse/in/kansas-city-mo?utm_source=github&utm_medium=lpn-jobs-list) (133), [Springfield, MO](https://nursingjobs.now/occupations/licensed-practical-nurse/in/springfield-mo?utm_source=github&utm_medium=lpn-jobs-list) (89), [Columbia, MO](https://nursingjobs.now/occupations/licensed-practical-nurse/in/columbia-mo?utm_source=github&utm_medium=lpn-jobs-list) (41), [St. Joseph, MO](https://nursingjobs.now/occupations/licensed-practical-nurse/in/st-joseph-mo?utm_source=github&utm_medium=lpn-jobs-list) (27), [Joplin, MO](https://nursingjobs.now/occupations/licensed-practical-nurse/in/joplin-mo?utm_source=github&utm_medium=lpn-jobs-list) (25), [Cape Girardeau, MO](https://nursingjobs.now/occupations/licensed-practical-nurse/in/cape-girardeau-mo?utm_source=github&utm_medium=lpn-jobs-list) (21), [Jefferson City, MO](https://nursingjobs.now/occupations/licensed-practical-nurse/in/jefferson-city-mo?utm_source=github&utm_medium=lpn-jobs-list) (14).
 
-**493 open in Missouri. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $29.20 and $35.11, with $32.50 in the middle. The 73 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/licensed-practical-nurse/missouri?utm_source=github&utm_medium=lpn-jobs-list).
+**495 open in Missouri. Updated Jan 2, 2027.** Half of the hourly pay in these postings is between $29.30 and $35.19, with $32.50 in the middle. The 72 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/licensed-practical-nurse/missouri?utm_source=github&utm_medium=lpn-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -44,7 +44,6 @@ Every open job by city area, with pay and employers: [St. Louis, MO](https://nur
 | Mercy | [Specialty-LPN Heartcare Clinic](https://nursingjobs.now/jobs/mercy/specialty-lpn-heartcare-clinic?utm_source=github&utm_medium=lpn-jobs-list) | Joplin, MO |  | Dec 16 |
 | Mercy | [LPN- Surgical Stepdown- PT, Nights](https://nursingjobs.now/jobs/mercy/lpn-surgical-stepdown-pt-nights?utm_source=github&utm_medium=lpn-jobs-list) | St. Louis, MO |  | Dec 15 |
 | Mercy | [LPN - Branson Clinic (Weekdays, Full Time)](https://nursingjobs.now/jobs/mercy/lpn-branson-clinic-weekdays-full-time?utm_source=github&utm_medium=lpn-jobs-list) | Springfield, MO |  | Dec 14 |
-| Maxim Healthcare Services | [LPN - Homecare - Day Shift - $33 - $38 / Per Hour](https://nursingjobs.now/jobs/maxim-healthcare-services/lpn-homecare-day-shift-33-38-per-hour?utm_source=github&utm_medium=lpn-jobs-list) | Webster Groves, MO | $33 - $38 / Hour | Dec 11 |
 | Mercy | [LPN - 7 Medical Cardiac](https://nursingjobs.now/jobs/mercy/lpn-7-medical-cardiac?utm_source=github&utm_medium=lpn-jobs-list) | Joplin, MO |  | Dec 9 |
 | Mercy | [LPN, Med Surg, General Surgery, Nights, 36hr.](https://nursingjobs.now/jobs/mercy/lpn-med-surg-general-surgery-nights-36hr?utm_source=github&utm_medium=lpn-jobs-list) | St. Louis, MO |  | Dec 8 |
 | Maxim Healthcare Services | [LPN Homecare - Night Shift - $35 - $40 / Per Hour](https://nursingjobs.now/jobs/maxim-healthcare-services/lpn-homecare-night-shift-35-40-per-hour?utm_source=github&utm_medium=lpn-jobs-list) | Florissant, MO | $35-$40/hr | Dec 7 |
@@ -67,7 +66,10 @@ Every open job by city area, with pay and employers: [St. Louis, MO](https://nur
 | Mercy | [Primary Care Assistant-LPN - Mountain Grove Family Med (Full Time, Weekdays)](https://nursingjobs.now/jobs/mercy/primary-care-assistant-lpn-mountain-grove-family-med-full-time-weekdays?utm_source=github&utm_medium=lpn-jobs-list) | Springfield, MO |  | Nov 12 |
 | Mercy | [LPN GN - Ortho 3C part time nights](https://nursingjobs.now/jobs/mercy/lpn-gn-ortho-3c-part-time-nights?utm_source=github&utm_medium=lpn-jobs-list) | Springfield, MO |  | Nov 11 |
 | Mercy | [LPN GN-Neuro- PT Days](https://nursingjobs.now/jobs/mercy/lpn-gn-neuro-pt-days?utm_source=github&utm_medium=lpn-jobs-list) | St. Louis, MO |  | Nov 6 |
-| TotalMed | [Travel LPN - Clinic](https://nursingjobs.now/jobs/totalmed/travel-lpn-clinic?utm_source=github&utm_medium=lpn-jobs-list) | Columbia, MO | $1,199-$1,921/wk | Jan 1 |
+| TotalMed | [Travel LPN - Clinic](https://nursingjobs.now/jobs/totalmed/travel-lpn-clinic?utm_source=github&utm_medium=lpn-jobs-list) | Columbia, MO | $1,199-$1,921/wk | Jan 2 |
+| Ignite Medical Resorts | [Licensed Practical Nurse / Registered Nurse](https://nursingjobs.now/jobs/ignite-medical-resorts/licensed-practical-nurse-registered-nurse?utm_source=github&utm_medium=lpn-jobs-list) | Blue Springs, MO | $26-$44/hr | Jan 1 |
+| Malone Healthcare | [Ambulatory Care/Clinic/Outpatient - LVN / LPN](https://nursingjobs.now/jobs/malone-healthcare/ambulatory-care-clinic-outpatient-lvn-lpn?utm_source=github&utm_medium=lpn-jobs-list) | Columbia, MO |  | Jan 1 |
+| Malone Healthcare | [Rehab - LVN / LPN](https://nursingjobs.now/jobs/malone-healthcare/rehab-lvn-lpn?utm_source=github&utm_medium=lpn-jobs-list) | Springfield, MO | $1,520-$1,694/wk | Jan 1 |
 | Openwork Health | [Travel LPN - Rehab](https://nursingjobs.now/jobs/openwork-health/travel-lpn-rehab?utm_source=github&utm_medium=lpn-jobs-list) | Springfield, MO | $1,200-$1,604/wk | Jan 1 |
 | Cooperative Home Care | [LPN, Licensed Practical Nurse - Wentzville](https://nursingjobs.now/jobs/cooperative-home-care/lpn-licensed-practical-nurse-wentzville?utm_source=github&utm_medium=lpn-jobs-list) | Wentzville, MO | $32-$35/hr | Dec 31 |
 | BAYADA Home Health Care | [Licensed Practical Nurse, LPN - Homecare](https://nursingjobs.now/jobs/bayada/licensed-practical-nurse-lpn-homecare?utm_source=github&utm_medium=lpn-jobs-list) | Warrensburg, Dora and 14 more, MO |  | Dec 31 |
@@ -76,7 +78,6 @@ Every open job by city area, with pay and employers: [St. Louis, MO](https://nur
 | Bethesda Health Group | [Licensed Practical Nurse (LPN) │Full-Time │6:45am - 7:15pm](https://nursingjobs.now/jobs/bethesda-health-group/licensed-practical-nurse-lpn-full-time-6-45am-7-15pm?utm_source=github&utm_medium=lpn-jobs-list) | St. Louis, MO | $26.96- $43.25 per hour | Dec 31 |
 | TotalMed | [Travel LPN - Rehabilitation](https://nursingjobs.now/jobs/totalmed/travel-lpn-rehabilitation?utm_source=github&utm_medium=lpn-jobs-list) | Springfield and Chesterfield, MO | $1,203-$1,455/wk | Dec 31 |
 | AMN Healthcare | [Licensed Practical Nurse - Rehabilitation](https://nursingjobs.now/jobs/amn-healthcare/licensed-practical-nurse-rehabilitation?utm_source=github&utm_medium=lpn-jobs-list) | Springfield, MO | $1,217-$2,050/wk | Dec 31 |
-| Pulse Healthcare Services | [Licensed Practical Nurse, Rehab](https://nursingjobs.now/jobs/pulse-healthcare-services/licensed-practical-nurse-rehab?utm_source=github&utm_medium=lpn-jobs-list) | Springfield, MO |  | Dec 31 |
 | Atlas MedStaff | [LPN/LVN: Office/Clinic](https://nursingjobs.now/jobs/atlas-medstaff/lpn-lvn-office-clinic?utm_source=github&utm_medium=lpn-jobs-list) | Columbia, MO |  | Dec 31 |
 | CVS Health | [Licensed Practical Nurse (LPN)](https://nursingjobs.now/jobs/cvs-health/licensed-practical-nurse-lpn?utm_source=github&utm_medium=lpn-jobs-list) | O'Fallon, MO | $21.10-$58.40/hr | Dec 31 |
 | Favorite Healthcare Staffing | [Licensed Practical Nurse - Lees Summit, MO](https://nursingjobs.now/jobs/favorite-staffing/licensed-practical-nurse-lees-summit-mo?utm_source=github&utm_medium=lpn-jobs-list) | Lee's Summit, MO | $25-$27/hr | Dec 31 |
@@ -100,6 +101,4 @@ Every open job by city area, with pay and employers: [St. Louis, MO](https://nur
 | DaVita | [Licensed Practical Nurse](https://nursingjobs.now/jobs/davita/licensed-practical-nurse?utm_source=github&utm_medium=lpn-jobs-list) | Hazelwood, MO |  | Dec 30 |
 | Hannibal Regional Hospital | [LPN - $10,000 Sign on Bonus](https://nursingjobs.now/jobs/hannibal-regional-hospital/lpn-10-000-sign-on-bonus?utm_source=github&utm_medium=lpn-jobs-list) | Moberly, Kirksville and 1 more, MO |  | Dec 30 |
 | Humana | [Home Health Licensed Practical Nurse](https://nursingjobs.now/jobs/humana/home-health-licensed-practical-nurse?utm_source=github&utm_medium=lpn-jobs-list) | Rolla, Farmington and 1 more, MO | $47,700-$87,600/yr | Dec 30 |
-| Saint Luke's Health System | [Licensed Practical Nurse - Clinic Float](https://nursingjobs.now/jobs/saint-lukes-health-system/licensed-practical-nurse-clinic-float?utm_source=github&utm_medium=lpn-jobs-list) | Kansas City, MO |  | Dec 30 |
-| Stone Harbor Staffing Group (Tidepoint) | [Travel LPN/LVN](https://nursingjobs.now/jobs/stone-harbor-staffing/travel-lpn-lvn?utm_source=github&utm_medium=lpn-jobs-list) | Excelsior Springs and St. Louis, MO | $957-$2,677/wk | Dec 30 |
 

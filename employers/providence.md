@@ -5,9 +5,9 @@ description: "Open LPN and LVN jobs at Providence, with the pay each posting sta
 
 # Providence: LPN and LVN jobs (2027)
 
-**12 open LPN and LVN jobs at Providence, from its own job site. Updated Jan 1, 2027.** [Providence on NursingJobs.Now](https://nursingjobs.now/employers/providence?utm_source=github&utm_medium=lpn-jobs-list) has all of its jobs.
+**12 open LPN and LVN jobs at Providence, from its own job site. Updated Jan 2, 2027.** [Providence on NursingJobs.Now](https://nursingjobs.now/employers/providence?utm_source=github&utm_medium=lpn-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 2, 2027.
 
 [All LPN and LVN jobs](../README.md)
 

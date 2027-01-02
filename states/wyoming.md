@@ -7,7 +7,7 @@ description: "28 open LPN and LVN jobs in Wyoming, at CorrHealth, Campbell Count
 
 Jobs whose page takes you straight to the application come first, then the newest.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 2, 2027.
 
 [New LPN and LVN jobs in Wyoming by email, three times a week](https://nursingjobs.now/job-alerts?alert=licensed-practical-nurse%2Frole&state=WY&utm_source=github&utm_medium=lpn-jobs-list) · [All LPN and LVN jobs](../README.md) · [Other states](../README.md#by-state)
 
@@ -15,7 +15,7 @@ Jobs whose page takes you straight to the application come first, then the newes
 
 Choose a first day of work. Confirm the onboarding deadline with the agency.
 
-- [Jan 1 to Jan 15, 2027](https://nursingjobs.now/nursing-jobs-by-start-date?type=travel&license=lpn&state=WY&from=2027-01-01&to=2027-01-15&utm_campaign=license-starts&utm_source=github&utm_medium=lpn-jobs-list) · 1 contract
+- [Jan 2 to Jan 15, 2027](https://nursingjobs.now/nursing-jobs-by-start-date?type=travel&license=lpn&state=WY&from=2027-01-01&to=2027-01-15&utm_campaign=license-starts&utm_source=github&utm_medium=lpn-jobs-list) · 1 contract
 
 One schedule from these dates
 
@@ -25,12 +25,12 @@ By city: [Gillette](../cities/gillette-wy.md) (7), [Cheyenne](../cities/cheyenne
 
 Every open job by city area, with pay and employers: [Cheyenne, WY](https://nursingjobs.now/occupations/licensed-practical-nurse/in/cheyenne-wy?utm_source=github&utm_medium=lpn-jobs-list) (5).
 
-**28 open in Wyoming. Updated Jan 1, 2027.** The 28 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/licensed-practical-nurse/wyoming?utm_source=github&utm_medium=lpn-jobs-list).
+**28 open in Wyoming. Updated Jan 2, 2027.** The 28 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/licensed-practical-nurse/wyoming?utm_source=github&utm_medium=lpn-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
 | Life Care Centers of America | [LPN Licensed Practical Nurse](https://nursingjobs.now/jobs/life-care-centers-of-america/lpn-licensed-practical-nurse?utm_source=github&utm_medium=lpn-jobs-list) | Sheridan, Cheyenne and 1 more, WY |  | Dec 30 |
-| TotalMed | [Travel LPN - Long-Term Care (LTC)](https://nursingjobs.now/jobs/totalmed/travel-lpn-long-term-care-ltc?utm_source=github&utm_medium=lpn-jobs-list) | Jackson, WY | $718-$2,221/wk | Jan 1 |
+| TotalMed | [Travel LPN - Long-Term Care (LTC)](https://nursingjobs.now/jobs/totalmed/travel-lpn-long-term-care-ltc?utm_source=github&utm_medium=lpn-jobs-list) | Jackson, WY | $718-$2,221/wk | Jan 2 |
 | Pulse Healthcare Services | [Licensed Practical Nurse, LTC](https://nursingjobs.now/jobs/pulse-healthcare-services/licensed-practical-nurse-ltc?utm_source=github&utm_medium=lpn-jobs-list) | Worland, WY |  | Dec 30 |
 | Ventura MedStaff | [Travel LPN - Worland, WY](https://nursingjobs.now/jobs/ventura-medstaff/travel-lpn-worland-wy?utm_source=github&utm_medium=lpn-jobs-list) | Worland, WY | $1401/wk | Dec 30 |
 | Advantis Medical | [LPN LPN Travel](https://nursingjobs.now/jobs/advantis-medical/lpn-lpn-travel?utm_source=github&utm_medium=lpn-jobs-list) | Worland, WY | $1,051-$1,977/wk | Dec 29 |
@@ -44,10 +44,10 @@ Every open job by city area, with pay and employers: [Cheyenne, WY](https://nurs
 | TRS Healthcare | [Travel Licensed Practical/Vocational Nurse - LTC/SNF/Rehab - Gillette, WY](https://nursingjobs.now/jobs/trs-healthcare/travel-licensed-practical-vocational-nurse-ltc-snf-rehab-gillette-wy?utm_source=github&utm_medium=lpn-jobs-list) | Gillette, WY | $1509.12/wk | Dec 21 |
 | Prime Time Healthcare | [Travel LPN LTC - Gillette, WY](https://nursingjobs.now/jobs/prime-time-healthcare/travel-lpn-ltc-gillette-wy?utm_source=github&utm_medium=lpn-jobs-list) | Gillette, WY | $1480.7-$1654.9/wk | Dec 20 |
 | Triage Staffing | [Travel Licensed Practical/Vocational Nurse LPN/LVN - Douglas, WY](https://nursingjobs.now/jobs/triage-staffing/travel-licensed-practical-vocational-nurse-lpn-lvn-douglas-wy?utm_source=github&utm_medium=lpn-jobs-list) | Douglas, WY | $1619/wk | Dec 19 |
+| Lucid Staffing Solutions | [Travel Licensed Practical Nurse (LPN/LVN): Long Term Care/Skilled](https://nursingjobs.now/jobs/lucid-staffing-solutions/travel-licensed-practical-nurse-lpn-lvn-long-term-care-skilled?utm_source=github&utm_medium=lpn-jobs-list) | Lovell, WY | $2,232.52 Per Week | Dec 18 |
 | Enhabit Home Health & Hospice | [Licensed Practical Nurse (LPN) - Home Health - Full Time](https://nursingjobs.now/jobs/enhabit-home-health-and-hospice/licensed-practical-nurse-lpn-home-health-full-time?utm_source=github&utm_medium=lpn-jobs-list) | Lander, WY |  | Dec 16 |
 | GHR Healthcare | [LPN-Homecare - Riverton, WY](https://nursingjobs.now/jobs/ghr-healthcare-llc/lpn-homecare-riverton-wy?utm_source=github&utm_medium=lpn-jobs-list) | Riverton, WY |  | Dec 16 |
 | GHR Healthcare | [Travel LPN-Homecare-Riverton, WY - Riverton, WY](https://nursingjobs.now/jobs/ghr-healthcare/travel-lpn-homecare-riverton-wy-riverton-wy?utm_source=github&utm_medium=lpn-jobs-list) | Riverton, WY |  | Dec 16 |
-| Lucid Staffing Solutions | [Travel Licensed Practical Nurse (LPN/LVN): Long Term Care/Skilled](https://nursingjobs.now/jobs/lucid-staffing-solutions/travel-licensed-practical-nurse-lpn-lvn-long-term-care-skilled?utm_source=github&utm_medium=lpn-jobs-list) | Lovell, WY | $2,232.52 Per Week | Dec 3 |
 | Eden Health | [Home Health & Hospice Clinical Coordinator (LPN)](https://nursingjobs.now/jobs/eden-health/home-health-hospice-clinical-coordinator-lpn?utm_source=github&utm_medium=lpn-jobs-list) | Cheyenne, WY |  | Nov 24 |
 | Proactive MD | [Licensed Practical Nurse (LPN)](https://nursingjobs.now/jobs/proactive-md/licensed-practical-nurse-lpn?utm_source=github&utm_medium=lpn-jobs-list) | Sinclair, WY |  | Nov 16 |
 | ScionHealth | [LPN/LVN ENT Clinic](https://nursingjobs.now/jobs/scionhealth/lpn-lvn-ent-clinic?utm_source=github&utm_medium=lpn-jobs-list) | Riverton, WY |  | Oct 19 |

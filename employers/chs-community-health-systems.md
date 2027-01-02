@@ -5,9 +5,9 @@ description: "Open LPN and LVN jobs at CHS (Community Health Systems), with the 
 
 # CHS (Community Health Systems): LPN and LVN jobs (2027)
 
-**8 open LPN and LVN jobs at CHS (Community Health Systems), from its own job site. Updated Jan 1, 2027.** [CHS (Community Health Systems) on NursingJobs.Now](https://nursingjobs.now/employers/chs-community-health-systems?utm_source=github&utm_medium=lpn-jobs-list) has all of its jobs.
+**8 open LPN and LVN jobs at CHS (Community Health Systems), from its own job site. Updated Jan 2, 2027.** [CHS (Community Health Systems) on NursingJobs.Now](https://nursingjobs.now/employers/chs-community-health-systems?utm_source=github&utm_medium=lpn-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 2, 2027.
 
 [All LPN and LVN jobs](../README.md)
 

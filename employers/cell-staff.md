@@ -5,9 +5,9 @@ description: "Open LPN and LVN jobs at Cell Staff, with the pay each posting sta
 
 # Cell Staff: LPN and LVN jobs (2027)
 
-**30 open LPN and LVN jobs at Cell Staff, from its own job site. Updated Jan 1, 2027.** [Cell Staff on NursingJobs.Now](https://nursingjobs.now/employers/cell-staff?utm_source=github&utm_medium=lpn-jobs-list) has all of its jobs.
+**30 open LPN and LVN jobs at Cell Staff, from its own job site. Updated Jan 2, 2027.** [Cell Staff on NursingJobs.Now](https://nursingjobs.now/employers/cell-staff?utm_source=github&utm_medium=lpn-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 2, 2027.
 
 [All LPN and LVN jobs](../README.md)
 
@@ -15,13 +15,13 @@ description: "Open LPN and LVN jobs at Cell Staff, with the pay each posting sta
 |---|---|---|---|
 | [Licensed Practical / Vocational Nurse - Correctional Health / Correctional Nursing - Jamestown, North Dakota - Please apply for details - Job ID: 76005](https://nursingjobs.now/jobs/cell-staff/licensed-practical-vocational-nurse-correctional-health-correctional-nursing-jamestown?utm_source=github&utm_medium=lpn-jobs-list) | Jamestown, ND |  | Dec 31 |
 | [Licensed Practical / Vocational Nurse - Correctional Health / Correctional Nursing - Sioux Falls, SD - $1,663.00 - Job ID: 75984](https://nursingjobs.now/jobs/cell-staff/licensed-practical-vocational-nurse-correctional-health-correctional-nursing-sioux-falls?utm_source=github&utm_medium=lpn-jobs-list) | Sioux Falls, SD |  | Dec 31 |
+| [Licensed Practical / Vocational Nurse - Corrections - Bennington, VT - Job ID: 75594](https://nursingjobs.now/jobs/cell-staff/licensed-practical-vocational-nurse-corrections-bennington-vt-job-id-75594?utm_source=github&utm_medium=lpn-jobs-list) | Bennington, VT |  | Dec 31 |
 | [Licensed Practical / Vocational Nurse - Corrections - Columbia, SC - $1,362.00 - Job ID: 75990](https://nursingjobs.now/jobs/cell-staff/licensed-practical-vocational-nurse-corrections-columbia-sc-1-362-00-job-id-75990?utm_source=github&utm_medium=lpn-jobs-list) | Columbia, SC |  | Dec 31 |
 | [Licensed Practical / Vocational Nurse - Corrections - Enoree, SC - $1,362.00 - Job ID: 75992](https://nursingjobs.now/jobs/cell-staff/licensed-practical-vocational-nurse-corrections-enoree-sc-1-362-00-job-id-75992?utm_source=github&utm_medium=lpn-jobs-list) | Enoree, SC |  | Dec 31 |
 | [Licensed Practical / Vocational Nurse - Corrections - Gallipolis, OH - Job ID: 74949](https://nursingjobs.now/jobs/cell-staff/licensed-practical-vocational-nurse-corrections-gallipolis-oh-job-id-74949?utm_source=github&utm_medium=lpn-jobs-list) | Gallipolis, OH |  | Dec 31 |
 | [Licensed Practical / Vocational Nurse - Corrections - Waverly, VA - $1,398.00 - Job ID: 75985](https://nursingjobs.now/jobs/cell-staff/licensed-practical-vocational-nurse-corrections-waverly-va-1-398-00-job-id-75985?utm_source=github&utm_medium=lpn-jobs-list) | Waverly, VA |  | Dec 31 |
 | [Licensed Practical / Vocational Nurse - General - Salem, OR - Job ID: 75908](https://nursingjobs.now/jobs/cell-staff/licensed-practical-vocational-nurse-general-salem-or-job-id-75908?utm_source=github&utm_medium=lpn-jobs-list) | Salem, OR |  | Dec 31 |
 | [Licensed Practical / Vocational Nurse - Acute - Belen, NM - Job ID: 75924](https://nursingjobs.now/jobs/cell-staff/licensed-practical-vocational-nurse-acute-belen-nm-job-id-75924?utm_source=github&utm_medium=lpn-jobs-list) | Belen, NM |  | Dec 30 |
-| [Licensed Practical / Vocational Nurse - Corrections - Bennington, VT - Job ID: 75594](https://nursingjobs.now/jobs/cell-staff/licensed-practical-vocational-nurse-corrections-bennington-vt-job-id-75594?utm_source=github&utm_medium=lpn-jobs-list) | Bennington, VT |  | Dec 30 |
 | [Licensed Practical / Vocational Nurse - Corrections - Franconia, NH - Job ID: 75960](https://nursingjobs.now/jobs/cell-staff/licensed-practical-vocational-nurse-corrections-franconia-nh-job-id-75960?utm_source=github&utm_medium=lpn-jobs-list) | Franconia, NH |  | Dec 30 |
 | [Licensed Practical / Vocational Nurse - Corrections - McLoud, OK - $1,542.00 - Job ID: 75917](https://nursingjobs.now/jobs/cell-staff/licensed-practical-vocational-nurse-corrections-mcloud-ok-1-542-00-job-id-75917?utm_source=github&utm_medium=lpn-jobs-list) | McLoud, OK |  | Dec 30 |
 | [Licensed Practical / Vocational Nurse - General - Bridgeton, NJ - Job ID: 74286](https://nursingjobs.now/jobs/cell-staff/licensed-practical-vocational-nurse-general-bridgeton-nj-job-id-74286?utm_source=github&utm_medium=lpn-jobs-list) | Bridgeton, NJ |  | Dec 30 |

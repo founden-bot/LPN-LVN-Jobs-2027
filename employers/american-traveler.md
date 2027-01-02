@@ -5,14 +5,17 @@ description: "Open LPN and LVN jobs at American Traveler, with the pay each post
 
 # American Traveler: LPN and LVN jobs (2027)
 
-**16 open LPN and LVN jobs at American Traveler, from its own job site. Updated Jan 1, 2027.** [American Traveler on NursingJobs.Now](https://nursingjobs.now/employers/american-traveler?utm_source=github&utm_medium=lpn-jobs-list) has all of its jobs.
+**19 open LPN and LVN jobs at American Traveler, from its own job site. Updated Jan 2, 2027.** [American Traveler on NursingJobs.Now](https://nursingjobs.now/employers/american-traveler?utm_source=github&utm_medium=lpn-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 2, 2027.
 
 [All LPN and LVN jobs](../README.md)
 
 | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|
+| [Travel LPN - Davenport, IA](https://nursingjobs.now/jobs/american-traveler/travel-lpn-davenport-ia?utm_source=github&utm_medium=lpn-jobs-list) | Davenport, IA | $1012.98/wk | Jan 2 |
+| [Travel LPN - Med/Surg - Long Term Care - Freehold, NJ](https://nursingjobs.now/jobs/american-traveler/travel-lpn-med-surg-long-term-care-freehold-nj?utm_source=github&utm_medium=lpn-jobs-list) | Freehold, NJ | $1811.77/wk | Jan 1 |
+| [Travel LPN - West Union, IA](https://nursingjobs.now/jobs/american-traveler/travel-lpn-west-union-ia?utm_source=github&utm_medium=lpn-jobs-list) | West Union, IA | $1,690-$1,848/wk | Jan 1 |
 | [Travel LPN - Med/Surg - Hospice/Palliative Care - Lubbock, TX](https://nursingjobs.now/jobs/american-traveler/travel-lpn-med-surg-hospice-palliative-care-lubbock-tx?utm_source=github&utm_medium=lpn-jobs-list) | Lubbock, TX | $1355.95/wk | Dec 31 |
 | [Travel LPN - Rehab - In Patient - Longview, TX](https://nursingjobs.now/jobs/american-traveler/travel-lpn-rehab-in-patient-longview-tx?utm_source=github&utm_medium=lpn-jobs-list) | Longview, TX | $1477.01/wk | Dec 31 |
 | [Travel LPN - Telemetry - Asheville, NC](https://nursingjobs.now/jobs/american-traveler/travel-lpn-telemetry-asheville-nc?utm_source=github&utm_medium=lpn-jobs-list) | Asheville, NC | $1184.69/wk | Dec 31 |

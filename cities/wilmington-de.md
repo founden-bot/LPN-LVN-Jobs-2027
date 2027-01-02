@@ -5,9 +5,9 @@ description: "6 open LPN and LVN jobs in Wilmington, Delaware, with the pay each
 
 # LPN and LVN Jobs in Wilmington, DE (2027)
 
-**6 open LPN and LVN jobs in Wilmington, DE, are on this list. Updated Jan 1, 2027.** It holds some of each state's jobs: [all 297 LPN and LVN jobs in the Philadelphia, PA area](https://nursingjobs.now/occupations/licensed-practical-nurse/in/philadelphia-pa?utm_source=github&utm_medium=lpn-jobs-list).
+**6 open LPN and LVN jobs in Wilmington, DE, are on this list. Updated Jan 2, 2027.** It holds some of each state's jobs: [all 299 LPN and LVN jobs in the Philadelphia, PA area](https://nursingjobs.now/occupations/licensed-practical-nurse/in/philadelphia-pa?utm_source=github&utm_medium=lpn-jobs-list).
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 2, 2027.
 
 [This list in Delaware](../states/delaware.md) · [New ones by email, three times a week](https://nursingjobs.now/job-alerts?alert=licensed-practical-nurse%2Frole&state=DE&utm_source=github&utm_medium=lpn-jobs-list) · [All LPN and LVN jobs](../README.md)
 
@@ -15,7 +15,7 @@ description: "6 open LPN and LVN jobs in Wilmington, Delaware, with the pay each
 |---|---|---|---|
 | HarborChase | [Licensed Practical Nurse](https://nursingjobs.now/jobs/harborchase/licensed-practical-nurse?utm_source=github&utm_medium=lpn-jobs-list) |  | Dec 30 |
 | Complete Care at Hillside | [Licensed Practical Nurse LPN](https://nursingjobs.now/jobs/complete-care-at-hillside/licensed-practical-nurse-lpn?utm_source=github&utm_medium=lpn-jobs-list) |  | Dec 27 |
+| Coral Springs Rehabilitation And Nursing Center | [Licensed Practical Nurse (LPN)](https://nursingjobs.now/jobs/coral-springs-rehabilitation-and-nursing-center/licensed-practical-nurse-lpn?utm_source=github&utm_medium=lpn-jobs-list) | $30-$41/hr | Dec 17 |
 | Nationwide Healthcare Services | [Licensed Practical Nurse (LPN)](https://nursingjobs.now/jobs/nationwide-healthcare-services/licensed-practical-nurse-lpn?utm_source=github&utm_medium=lpn-jobs-list) |  | Dec 17 |
 | VitalCore Health Strategies | [Full-Time Day & Night Shift Licensed Practical Nurse (LPN)-](https://nursingjobs.now/jobs/vitalcore-health-strategies/full-time-day-night-shift-licensed-practical-nurse-lpn?utm_source=github&utm_medium=lpn-jobs-list) | $29-$37/hr | Dec 14 |
-| Coral Springs Rehabilitation And Nursing Center | [Licensed Practical Nurse (LPN)](https://nursingjobs.now/jobs/coral-springs-rehabilitation-and-nursing-center/licensed-practical-nurse-lpn?utm_source=github&utm_medium=lpn-jobs-list) | $30-$41/hr | Dec 13 |
 | Encore at Wilmington | [Licensed Practical Nurses LPN](https://nursingjobs.now/jobs/encore-at-wilmington/licensed-practical-nurses-lpn?utm_source=github&utm_medium=lpn-jobs-list) | $32-$37/hr | Dec 5 |

@@ -1,13 +1,13 @@
 ---
 title: "LPN and LVN Jobs in Michigan (2027)"
-description: "250 open LPN and LVN jobs in Michigan, at AdvisaCare, Concentric Healthcare Solutions, Maxim Healthcare Services and others, with the pay each posting states. Updated every day."
+description: "251 open LPN and LVN jobs in Michigan, at AdvisaCare, Concentric Healthcare Solutions, Addus HomeCare and others, with the pay each posting states. Updated every day."
 ---
 
 # LPN and LVN Jobs in Michigan (2027)
 
 Jobs whose page takes you straight to the application come first, then the newest.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 2, 2027.
 
 [New LPN and LVN jobs in Michigan by email, three times a week](https://nursingjobs.now/job-alerts?alert=licensed-practical-nurse%2Frole&state=MI&utm_source=github&utm_medium=lpn-jobs-list) · [All LPN and LVN jobs](../README.md) · [Other states](../README.md#by-state)
 
@@ -15,34 +15,32 @@ Jobs whose page takes you straight to the application come first, then the newes
 
 Choose a first day of work. Confirm the onboarding deadline with the agency.
 
-- [Jan 1 to Jan 15, 2027](https://nursingjobs.now/nursing-jobs-by-start-date?type=travel&license=lpn&state=MI&from=2027-01-01&to=2027-01-15&utm_campaign=license-starts&utm_source=github&utm_medium=lpn-jobs-list) · 1 contract
+- [Jan 2 to Jan 15, 2027](https://nursingjobs.now/nursing-jobs-by-start-date?type=travel&license=lpn&state=MI&from=2027-01-01&to=2027-01-15&utm_campaign=license-starts&utm_source=github&utm_medium=lpn-jobs-list) · 1 contract
 
 One schedule from these dates
 
 - [1 LPN contract starting Jan 11, 2027 at 36 hours a week](https://nursingjobs.now/nursing-jobs-by-start-date?type=travel&license=lpn&from=2027-01-11&hours=36&state=MI&utm_campaign=travel-hours&utm_source=github&utm_medium=lpn-jobs-list#results)
 
-By city: [Petoskey](../cities/petoskey-mi.md) (9), [Grand Rapids](../cities/grand-rapids-mi.md) (5)
+By city: [Petoskey](../cities/petoskey-mi.md) (9)
 
-Every open job by city area, with pay and employers: [Grand Rapids, MI](https://nursingjobs.now/occupations/licensed-practical-nurse/in/grand-rapids-mi?utm_source=github&utm_medium=lpn-jobs-list) (60), [Detroit, MI](https://nursingjobs.now/occupations/licensed-practical-nurse/in/detroit-mi?utm_source=github&utm_medium=lpn-jobs-list) (58), [Lansing, MI](https://nursingjobs.now/occupations/licensed-practical-nurse/in/lansing-mi?utm_source=github&utm_medium=lpn-jobs-list) (20), [South Bend, IN](https://nursingjobs.now/occupations/licensed-practical-nurse/in/south-bend-in?utm_source=github&utm_medium=lpn-jobs-list) (16), [Kalamazoo, MI](https://nursingjobs.now/occupations/licensed-practical-nurse/in/kalamazoo-mi?utm_source=github&utm_medium=lpn-jobs-list) (15), [Battle Creek, MI](https://nursingjobs.now/occupations/licensed-practical-nurse/in/battle-creek-mi?utm_source=github&utm_medium=lpn-jobs-list) (10), [Muskegon, MI](https://nursingjobs.now/occupations/licensed-practical-nurse/in/muskegon-mi?utm_source=github&utm_medium=lpn-jobs-list) (10), [Niles, MI](https://nursingjobs.now/occupations/licensed-practical-nurse/in/niles-mi?utm_source=github&utm_medium=lpn-jobs-list) (10), [Flint, MI](https://nursingjobs.now/occupations/licensed-practical-nurse/in/flint-mi?utm_source=github&utm_medium=lpn-jobs-list) (9), [Jackson, MI](https://nursingjobs.now/occupations/licensed-practical-nurse/in/jackson-mi?utm_source=github&utm_medium=lpn-jobs-list) (9), [Saginaw, MI](https://nursingjobs.now/occupations/licensed-practical-nurse/in/saginaw-mi?utm_source=github&utm_medium=lpn-jobs-list) (8).
+Every open job by city area, with pay and employers: [Grand Rapids, MI](https://nursingjobs.now/occupations/licensed-practical-nurse/in/grand-rapids-mi?utm_source=github&utm_medium=lpn-jobs-list) (59), [Detroit, MI](https://nursingjobs.now/occupations/licensed-practical-nurse/in/detroit-mi?utm_source=github&utm_medium=lpn-jobs-list) (58), [Lansing, MI](https://nursingjobs.now/occupations/licensed-practical-nurse/in/lansing-mi?utm_source=github&utm_medium=lpn-jobs-list) (20), [South Bend, IN](https://nursingjobs.now/occupations/licensed-practical-nurse/in/south-bend-in?utm_source=github&utm_medium=lpn-jobs-list) (16), [Kalamazoo, MI](https://nursingjobs.now/occupations/licensed-practical-nurse/in/kalamazoo-mi?utm_source=github&utm_medium=lpn-jobs-list) (14), [Battle Creek, MI](https://nursingjobs.now/occupations/licensed-practical-nurse/in/battle-creek-mi?utm_source=github&utm_medium=lpn-jobs-list) (10), [Muskegon, MI](https://nursingjobs.now/occupations/licensed-practical-nurse/in/muskegon-mi?utm_source=github&utm_medium=lpn-jobs-list) (10), [Flint, MI](https://nursingjobs.now/occupations/licensed-practical-nurse/in/flint-mi?utm_source=github&utm_medium=lpn-jobs-list) (9), [Jackson, MI](https://nursingjobs.now/occupations/licensed-practical-nurse/in/jackson-mi?utm_source=github&utm_medium=lpn-jobs-list) (9), [Niles, MI](https://nursingjobs.now/occupations/licensed-practical-nurse/in/niles-mi?utm_source=github&utm_medium=lpn-jobs-list) (9), [Saginaw, MI](https://nursingjobs.now/occupations/licensed-practical-nurse/in/saginaw-mi?utm_source=github&utm_medium=lpn-jobs-list) (8).
 
-**250 open in Michigan. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $29.00 and $36.08, with $33.28 in the middle. The 47 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/licensed-practical-nurse/michigan?utm_source=github&utm_medium=lpn-jobs-list).
+**251 open in Michigan. Updated Jan 2, 2027.** Half of the hourly pay in these postings is between $29.00 and $36.08, with $33.50 in the middle. The 45 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/licensed-practical-nurse/michigan?utm_source=github&utm_medium=lpn-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| Maxim Healthcare Services | [LPN - Novice Nurse](https://nursingjobs.now/jobs/maxim-healthcare-services/lpn-novice-nurse?utm_source=github&utm_medium=lpn-jobs-list) | Grand Rapids, MI | $25-$33/hr | Dec 29 |
-| Maxim Healthcare Services | [LPN](https://nursingjobs.now/jobs/maxim-healthcare-services/lpn?utm_source=github&utm_medium=lpn-jobs-list) | Saginaw, Pinconning and 14 more, MI |  | Dec 23 |
+| Maxim Healthcare Services | [LPN](https://nursingjobs.now/jobs/maxim-healthcare-services/lpn?utm_source=github&utm_medium=lpn-jobs-list) | Saginaw, Pinconning and 9 more, MI |  | Dec 23 |
 | Residential Home Health and Hospice | [Home Health LPN $10,000 Bonus](https://nursingjobs.now/jobs/residential-home-health-and-hospice/home-health-lpn-10-000-bonus?utm_source=github&utm_medium=lpn-jobs-list) | Alpena, MI |  | Dec 18 |
 | Maxim Healthcare Services | [LPN School](https://nursingjobs.now/jobs/maxim-healthcare-services/lpn-school?utm_source=github&utm_medium=lpn-jobs-list) | Grand Rapids, MI | $33 - 37 / hr | Dec 9 |
 | Sanford Health | [Licensed Practical Nurse - LPN - Med/Surg/Peds](https://nursingjobs.now/jobs/sanford-health/licensed-practical-nurse-lpn-med-surg-peds?utm_source=github&utm_medium=lpn-jobs-list) | Iron Mountain, MI | $24.72 - $32.42/hour | Dec 1 |
-| Fresh Perspective Home Care | [Licensed Practical Nurse (LPN) - Care Services Coordinator](https://nursingjobs.now/jobs/fresh-perspective-home-care/licensed-practical-nurse-lpn-care-services-coordinator?utm_source=github&utm_medium=lpn-jobs-list) | Portage, MI | $28-$30/hr | Nov 6 |
-| Fresh Perspective Home Care | [Licensed Practical Nurse (LPN)](https://nursingjobs.now/jobs/fresh-perspective-home-care/licensed-practical-nurse-lpn?utm_source=github&utm_medium=lpn-jobs-list) | Portage, MI | $28-$30/hr | Nov 6 |
 | Sanford Health | [Licensed Practical Nurse - Orthopedics](https://nursingjobs.now/jobs/sanford-health/licensed-practical-nurse-orthopedics?utm_source=github&utm_medium=lpn-jobs-list) | Iron Mountain, MI |  | Oct 23 |
-| TotalMed | [Travel LPN - Long-Term Care (LTC)](https://nursingjobs.now/jobs/totalmed/travel-lpn-long-term-care-ltc?utm_source=github&utm_medium=lpn-jobs-list) | Grand Rapids and Charlevoix, MI | $718-$2,221/wk | Jan 1 |
-| Converdia Health Staffing | [Travel LPN - LTC](https://nursingjobs.now/jobs/converdia-health-staffing/travel-lpn-ltc?utm_source=github&utm_medium=lpn-jobs-list) | Petoskey, MI | $1,030-$2,229/wk | Jan 1 |
+| TotalMed | [Travel LPN - Long-Term Care (LTC)](https://nursingjobs.now/jobs/totalmed/travel-lpn-long-term-care-ltc?utm_source=github&utm_medium=lpn-jobs-list) | Grand Rapids and Charlevoix, MI | $718-$2,221/wk | Jan 2 |
+| Converdia Health Staffing | [Travel LPN - LTC](https://nursingjobs.now/jobs/converdia-health-staffing/travel-lpn-ltc?utm_source=github&utm_medium=lpn-jobs-list) | Petoskey, MI | $1,030-$2,229/wk | Jan 2 |
+| Malone Healthcare | [LTC/SNF - LVN / LPN](https://nursingjobs.now/jobs/malone-healthcare/ltc-snf-lvn-lpn?utm_source=github&utm_medium=lpn-jobs-list) | Charlevoix, MI |  | Jan 1 |
 | Modern Healthcare Solutions | [LPN](https://nursingjobs.now/jobs/modern-healthcare-solutions/lpn?utm_source=github&utm_medium=lpn-jobs-list) | Petoskey, MI |  | Jan 1 |
 | Modern Healthcare Solutions | [Travel LPN](https://nursingjobs.now/jobs/modern-healthcare-solutions/travel-lpn?utm_source=github&utm_medium=lpn-jobs-list) | Petoskey, MI | $980-$1,987/wk | Jan 1 |
 | Openwork Health | [Travel LPN - Long Term Care](https://nursingjobs.now/jobs/openwork-health/travel-lpn-long-term-care?utm_source=github&utm_medium=lpn-jobs-list) | Charlevoix, MI | $962-$1,859/wk | Jan 1 |
-| Malone Healthcare | [LTC/SNF - LVN / LPN](https://nursingjobs.now/jobs/malone-healthcare/ltc-snf-lvn-lpn?utm_source=github&utm_medium=lpn-jobs-list) | Charlevoix, MI |  | Jan 1 |
+| Wayward Medical | [Travel LVN/LPN: LTC - Negaunee, MI](https://nursingjobs.now/jobs/wayward/travel-lvn-lpn-ltc-negaunee-mi?utm_source=github&utm_medium=lpn-jobs-list) | Negaunee, MI | $1516/wk | Jan 1 |
 | Otterbein SeniorLife | [Licensed Practical Nurses (LPN) - Otterbein Staffing Agency](https://nursingjobs.now/jobs/otterbein-seniorlife/licensed-practical-nurses-lpn-otterbein-staffing-agency?utm_source=github&utm_medium=lpn-jobs-list) | Jackson, MI | $32-$34/hr | Dec 31 |
 | LifePoint Health | [Licensed Practical Nurse (LPN) Doctors Park Clinic](https://nursingjobs.now/jobs/lifepoint-health/licensed-practical-nurse-lpn-doctors-park-clinic?utm_source=github&utm_medium=lpn-jobs-list) | Escanaba, MI |  | Dec 31 |
 | Addus HomeCare | [Licensed Practical Nurse](https://nursingjobs.now/jobs/addus-homecare/licensed-practical-nurse?utm_source=github&utm_medium=lpn-jobs-list) | Okemos, MI |  | Dec 31 |
